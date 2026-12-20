@@ -28,7 +28,9 @@
     </a>`;
   }).join("");
 
-  const tile = (val, unit, label, hi) => `<div class="tile${hi ? " hi" : ""}"><div class="v${val == null ? " na" : ""}">${val == null ? "—" : esc(val)}${val != null && unit ? `<small>${unit}</small>` : ""}</div><div class="l">${esc(label)}</div></div>`;
+  const tile = (val, unit, label, hi) => `<div class="tile${hi ? " hi" : ""}"><div class="v${val == null ? " na" : ""}">${val == null ? "—" : val.html ?? esc(val)}${val != null && unit ? `<small>${unit}</small>` : ""}</div><div class="l">${esc(label)}</div></div>`;
+  // £129.99 → £129 with the pence set small, so prices fit their tile.
+  const money = v => v == null ? null : { html: Number.isInteger(v) ? `£${v}` : `£${Math.trunc(v)}<span class="p">.${v.toFixed(2).split(".")[1]}</span>` };
   const saOk = L.forefootSa != null && L.forefootSa >= D.rules.minForefootSa;
 
   main.innerHTML = `
@@ -96,18 +98,18 @@
   <section class="sec"><div class="wrap">
     <div class="sec-head"><h2>Price history</h2><p>Every reading is kept: the history is what tells a real discount from the usual price.</p></div>
     <div class="tiles" style="margin-bottom:24px">
-      ${tile(p.current != null ? gbp(p.current) : null, "", p.currentSource === "rrp" ? "Now (RRP, no reading)" : "Now", p.goodDeal || p.lowestSeen)}
-      ${tile(p.lowest != null ? gbp(p.lowest) : null, "", "Lowest seen")}
-      ${tile(p.median != null ? gbp(p.median) : null, "", `${D.badges.medianWindowDays}-day median`)}
-      ${tile(s.rrpGbp ? gbp(s.rrpGbp) : null, "", "UK RRP")}
+      ${tile(money(p.current), "", p.currentSource === "rrp" ? "Now (RRP, no reading)" : "Now", p.goodDeal || p.lowestSeen)}
+      ${tile(money(p.lowest), "", "Lowest seen")}
+      ${tile(money(p.median), "", `${D.badges.medianWindowDays}-day median`)}
+      ${tile(money(s.rrpGbp || null), "", "UK RRP")}
       ${tile(p.offRrpPct ? p.offRrpPct : null, "%", "Off RRP")}
       ${tile(p.readings, "", "Readings")}
     </div>
     <p class="eyebrow" style="margin-bottom:8px">Best price each day</p>
     <div id="price-chart" data-label="Best price each day for ${esc(s.model)}"></div>
-    ${v.priceHistory.length ? `<div class="table-scroll" style="margin-top:20px"><table>
+    ${v.priceHistory.length ? `<div class="table-scroll" style="margin-top:20px"><table class="readings">
       <thead><tr><th>Date</th><th>Retailer</th><th>Size</th><th class="num">Price</th><th>Note</th></tr></thead>
-      <tbody>${[...v.priceHistory].reverse().map(r => `<tr><td>${esc(r.date)}</td><td>${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.retailer)}</a>` : esc(r.retailer)}</td><td>${esc(r.size ?? "—")}</td><td class="num">${gbp(r.gbp)}</td><td>${esc(r.note ?? "")}</td></tr>`).join("")}</tbody>
+      <tbody>${[...v.priceHistory].reverse().map(r => `<tr><td class="d">${esc(shortDate(r.date))}</td><td>${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.retailer)}</a>` : esc(r.retailer)}</td><td class="sz">${r.size ? "UK " + esc(r.size) : "—"}</td><td class="num">${gbp(r.gbp)}</td><td class="rnote">${r.size ? `<span class="m-size">UK ${esc(r.size)} · </span>` : ""}${esc(r.note ?? "")}</td></tr>`).join("")}</tbody>
     </table></div>` : ""}
   </div></section>
 

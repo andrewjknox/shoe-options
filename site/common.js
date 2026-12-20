@@ -47,6 +47,38 @@ const buyLink = (p, cls = "buy") => p && p.url && p.currentSource === "reading"
   ? `<a class="${cls}" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Buy at ${esc(p.retailer)} <span aria-hidden="true">↗</span><span class="skip"> (opens in a new tab)</span></a>` : "";
 
 // ---- Header, ticker, footer ------------------------------------------------
+function tickerItems() {
+  return `<span>Chart week <b>${weekNo(D.week)}</b> · ${D.week.slice(0, 4)}</span>
+      <span>Published <b>${esc(fmtDate(D.generated))}</b></span>
+      <span>${D.previousWeek ? `Previous chart <b>W${weekNo(D.previousWeek)}</b>` : "<b>First chart</b>: every entry is new"}</span>
+      <span>Runner <b>${D.runner.weightKg} kg · ${D.runner.heightCm} cm · ${esc(D.runner.strike)}</b></span>
+      <span>Road shoes · <b>UK prices${D.runner.shoeSizeUk ? ` · size ${D.runner.shoeSizeUk}` : ""}</b></span>`;
+}
+
+// The ticker scrolls on its own whenever it's wider than the screen (always on a phone).
+// Hold a finger (or the mouse, or keyboard focus) on it to pause. Reduced motion: it stays still and swipeable.
+function ticker(el) {
+  const wrap = el.querySelector(".wrap"), grp = el.querySelector(".grp");
+  const still = matchMedia("(prefers-reduced-motion: reduce)");
+  const fit = () => {
+    el.classList.remove("moving");
+    const move = !still.matches && grp.scrollWidth > wrap.clientWidth;
+    el.classList.toggle("moving", move);
+    el.tabIndex = move ? 0 : -1;
+    if (move) el.style.setProperty("--dur", `${Math.round(grp.offsetWidth / 45)}s`); // ~45 px a second
+  };
+  const pause = on => el.classList.toggle("paused", on);
+  el.addEventListener("pointerdown", () => pause(true));
+  ["pointerup", "pointercancel", "pointerleave"].forEach(t => el.addEventListener(t, () => pause(false)));
+  el.addEventListener("focus", () => pause(true));
+  el.addEventListener("blur", () => pause(false));
+  el.addEventListener("contextmenu", e => { if (el.classList.contains("moving")) e.preventDefault(); });
+  addEventListener("resize", fit);
+  still.addEventListener("change", fit);
+  document.fonts?.ready.then(fit);
+  fit();
+}
+
 (function chrome() {
   const here = location.pathname.split("/").pop() || "index.html";
   const nav = [["index.html", "Charts"], ...CATS.map(c => [`${c.key}.html`, c.label]), null, ["excluded.html", "Excluded"], ["rules.html", "Rules"]];
@@ -58,14 +90,11 @@ const buyLink = (p, cls = "buy") => p && p.url && p.currentSource === "reading"
       <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav"><i aria-hidden="true"></i>Menu</button>
       <nav class="nav" id="site-nav" aria-label="Pages">${nav.map((n, i) => n ? `<a href="${n[0]}"${n[0] === here ? ' aria-current="page"' : ""}${i > CATS.length ? ' class="small"' : ""}>${n[1]}</a>` : '<span class="sep" aria-hidden="true"></span>').join("")}</nav>
     </div></div>
-    <div class="ticker" role="note"><div class="wrap">
-      <span>Chart week <b>${weekNo(D.week)}</b> · ${D.week.slice(0, 4)}</span>
-      <span>Published <b>${esc(fmtDate(D.generated))}</b></span>
-      <span>${D.previousWeek ? `Previous chart <b>W${weekNo(D.previousWeek)}</b>` : "<b>First chart</b>: every entry is new"}</span>
-      <span>Runner <b>${D.runner.weightKg} kg · ${D.runner.heightCm} cm · ${esc(D.runner.strike)}</b></span>
-      <span>Road shoes · <b>UK prices${D.runner.shoeSizeUk ? ` · size ${D.runner.shoeSizeUk}` : ""}</b></span>
-    </div></div>`;
+    <div class="ticker" role="note" aria-label="Chart facts"><div class="wrap"><div class="track">
+      <div class="grp">${tickerItems()}</div><div class="grp" aria-hidden="true">${tickerItems()}</div>
+    </div></div></div>`;
   document.body.prepend(head);
+  ticker(head.querySelector(".ticker"));
   const burger = head.querySelector(".burger"), menu = head.querySelector(".nav");
   const setOpen = open => { burger.setAttribute("aria-expanded", open); menu.classList.toggle("open", open); };
   burger.addEventListener("click", () => setOpen(burger.getAttribute("aria-expanded") !== "true"));

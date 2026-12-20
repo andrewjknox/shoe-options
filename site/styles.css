@@ -72,7 +72,26 @@ a:hover { text-decoration-thickness: 3px; }
   font-family: var(--mono); font-size: 12.5px; letter-spacing: .1em; text-transform: uppercase;
   overflow: hidden; white-space: nowrap;
 }
-.ticker .wrap { display: flex; gap: 28px; padding-top: 7px; padding-bottom: 7px; overflow-x: auto; scrollbar-width: none; }
+.ticker .wrap { padding-top: 7px; padding-bottom: 7px; overflow-x: auto; scrollbar-width: none; }
+.ticker .wrap::-webkit-scrollbar { display: none; }
+.ticker .track { display: flex; width: max-content; }
+.ticker .grp { display: flex; gap: 28px; }
+.ticker .grp + .grp { display: none; }
+/* Moving: two copies side by side, sliding left by one copy's width, forever. */
+.ticker.moving { cursor: grab; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.ticker.moving .wrap { overflow: hidden; padding-left: 0; padding-right: 0;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent); }
+.ticker.moving .grp { padding-right: 28px; }
+.ticker.moving .grp + .grp { display: flex; }
+.ticker.moving .track { animation: ticker var(--dur, 30s) linear infinite; }
+.ticker.moving.paused .track { animation-play-state: paused; }
+/* Hover pauses only with a real pointer: phones keep :hover after a tap. */
+@media (hover: hover) and (pointer: fine) { .ticker.moving:hover .track { animation-play-state: paused; } }
+.ticker.moving.paused { cursor: grabbing; }
+.ticker:focus-visible { outline: 2px solid var(--lime); outline-offset: -2px; background: var(--ink); }
+@keyframes ticker { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .ticker .track { animation: none !important; } }
 .ticker b { color: var(--lime); font-weight: 600; }
 
 /* Burger: only on small screens, where the menu folds away. */
@@ -329,6 +348,7 @@ details.why[open] summary::before { content: "− "; }
 .tile { border-right: 1.5px solid var(--rule); border-bottom: 1.5px solid var(--rule); padding: 14px 14px 12px; background: var(--tile); }
 .tile .v { font-weight: 900; font-variation-settings: "wdth" 75; font-size: clamp(30px, 2.6vw, 40px); line-height: 1; white-space: nowrap; }
 .tile .v small { font-size: 16px; font-weight: 600; font-family: var(--mono); margin-left: 2px; }
+.tile .v .p { font-family: var(--display); font-weight: 900; font-size: .55em; margin-left: 1px; letter-spacing: 0; }
 .tile .v.na { color: #c2bcab; }
 .tile .l { font-family: var(--mono); font-size: 11.5px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin-top: 6px; }
 .tile.hi { background: var(--lime); }
@@ -339,6 +359,16 @@ td { border-bottom: 1px solid var(--hair); padding: 9px 10px 9px 0; vertical-ali
 td.num, th.num { text-align: right; white-space: nowrap; }
 .nw { white-space: nowrap; }
 .table-scroll { overflow-x: auto; }
+.readings td.d { white-space: nowrap; }
+.readings .m-size { display: none; }
+@media (max-width: 560px) {
+  .readings thead { display: none; }
+  .readings tr { display: grid; grid-template-columns: auto 1fr auto; gap: 3px 12px; padding: 10px 0; border-bottom: 1px solid var(--hair); }
+  .readings td { border: 0; padding: 0; }
+  .readings td.sz { display: none; }
+  .readings td.rnote { grid-column: 1 / -1; color: var(--muted); font-size: 11.5px; }
+  .readings .m-size { display: inline; color: var(--ink); font-weight: 600; }
+}
 
 .stamp {
   display: inline-block; font-size: 11.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;
@@ -393,7 +423,7 @@ td.num, th.num { text-align: right; white-space: nowrap; }
 .placing.charted:hover { background: var(--lime); box-shadow: inset 0 0 0 2px var(--ink); }
 .placing.charted { background: var(--lime); }
 .placing small { font-family: var(--mono); font-size: 12px; color: var(--ink-2); display: block; }
-@media (max-width: 560px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } .tile .v { font-size: 30px; }
+@media (max-width: 560px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } .tile { padding: 12px 12px 10px; } .tile .v { font-size: clamp(24px, 8vw, 32px); }
   .placing .pp.none { font-size: 22px; min-height: 60px; } .placing .pp { font-size: 64px; } }
 @media (max-width: 760px) { .placings { grid-template-columns: repeat(2, minmax(0, 1fr)); } .placing:nth-child(2) { border-right: 0; } }
 
