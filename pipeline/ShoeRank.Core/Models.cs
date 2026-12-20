@@ -88,7 +88,7 @@ public sealed record Config(
     int BigMovePlaces,
     int ChartSize);
 
-public sealed record PriceReading(string Shoe, DateOnly Date, double Gbp, string Retailer, string? Size = null, string? Url = null, string? Note = null);
+public sealed record PriceReading(string Shoe, DateOnly Date, double Gbp, string Retailer, double? Size = null, string? Url = null, string? Note = null);
 
 public sealed record PriceBook(List<PriceReading> Readings);
 

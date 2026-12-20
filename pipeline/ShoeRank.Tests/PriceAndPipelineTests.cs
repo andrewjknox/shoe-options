@@ -45,6 +45,9 @@ public class PriceAndPipelineTests
     {
         Assert.False(Prices.Stats(F.Shoe("x"), [R("2027-02-25", 99)], B, Today).LowestSeen);
         Assert.True(Prices.Stats(F.Shoe("x"), [R("2027-02-01", 120), R("2027-02-25", 99)], B, Today).LowestSeen);
+        // Two shops on the same day are not history.
+        Assert.False(Prices.Stats(F.Shoe("x"), [R("2027-02-25", 120, "a"), R("2027-02-25", 99, "b")], B, Today).LowestSeen);
+        Assert.False(Prices.Stats(F.Shoe("x"), [R("2027-02-01", 90), R("2027-02-25", 99)], B, Today).LowestSeen);
     }
 
     [Fact]

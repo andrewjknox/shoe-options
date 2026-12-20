@@ -136,9 +136,99 @@
       "date": "2026-12-20",
       "gbp": 99.99,
       "retailer": "SportsShoes",
-      "size": null,
+      "size": 12,
       "url": "https://www.sportsshoes.com/store/adidas-hyperboost-edge",
-      "note": "One men's colourway; another is £135.99. UK 12 stock not confirmed"
+      "note": "One of two men's colourways in stock in UK 12 (owner checked)"
+    },
+    {
+      "shoe": "adidas-hyperboost-edge",
+      "date": "2026-12-20",
+      "gbp": 135.99,
+      "retailer": "SportsShoes",
+      "size": 12,
+      "url": "https://www.sportsshoes.com/store/adidas-hyperboost-edge",
+      "note": "The other men's colourway in stock in UK 12 (owner checked)"
+    },
+    {
+      "shoe": "saucony-triumph-24",
+      "date": "2026-12-20",
+      "gbp": 101.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/store/saucony-triumph",
+      "note": "AW26, from £101.99 on some colourways (others £152.99). SportsShoes listing via search; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "saucony-hurricane-26",
+      "date": "2026-12-20",
+      "gbp": 135.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/store/saucony-hurricane",
+      "note": "Standard width; some pages show £152.99. SportsShoes listing via search; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "nike-vomero-plus",
+      "date": "2026-12-20",
+      "gbp": 92.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/store/nike-vomero",
+      "note": "Store page, older colourway; current SP27 is £139.49. SportsShoes listing via search; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "saucony-endorphin-speed-6",
+      "date": "2026-12-20",
+      "gbp": 179.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/store/saucony-endorphin-speed",
+      "note": "SS27. SportsShoes listing via search; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "adidas-adizero-evo-sl-2",
+      "date": "2026-12-20",
+      "gbp": 129.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/store/adidas-adizero-evo-sl",
+      "note": "SS27, full price. SportsShoes listing via search; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "saucony-endorphin-azura",
+      "date": "2026-12-20",
+      "gbp": 111.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/sau5432/endorphin-azura-men's-running-shoes---aw26",
+      "note": "AW26 product page; some category listings show £83.99. SportsShoes listing via search; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "asics-megablast",
+      "date": "2026-12-20",
+      "gbp": 209.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/store/asics-megablast",
+      "note": "SS27, full price. SportsShoes listing via search; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "adidas-adizero-adios-pro-5",
+      "date": "2026-12-20",
+      "gbp": 219.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/adi19450/adizero-adios-pro-5-men's-running-shoes---ss27",
+      "note": "SS27, full price. SportsShoes listing via search; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "hoka-cielo-x1-3",
+      "date": "2026-12-20",
+      "gbp": 149.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/store/hoka-cielo",
+      "note": "SS26 colourway; AW26 is £249.99. SportsShoes listing via search; UK 12 stock not confirmed"
     }
   ]
 }

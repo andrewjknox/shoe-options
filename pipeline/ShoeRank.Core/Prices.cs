@@ -24,7 +24,10 @@ public static class Prices
         var lowest = mine.Min(r => r.Gbp);
 
         var goodDeal = median is { } m && current.Gbp <= m * (1 - badges.GoodDealBelowMedianPct / 100);
-        var lowestSeen = mine.Count >= badges.LowestSeenMinReadings && current.Gbp <= lowest;
+        // An all-time low needs history: readings on enough different days, and today at or under every earlier day.
+        var earlier = mine.Where(r => r.Date < lastDate).ToList();
+        var days = mine.Select(r => r.Date).Distinct().Count();
+        var lowestSeen = days >= badges.LowestSeenMinReadings && earlier.Count > 0 && current.Gbp <= earlier.Min(r => r.Gbp);
         double? offRrp = shoe.RrpGbp is { } rrp && rrp > 0 ? Math.Round((rrp - current.Gbp) / rrp * 100) : null;
 
         // Cheapest on the latest day wins; a tie goes to a reading with a link, so there's somewhere to buy.

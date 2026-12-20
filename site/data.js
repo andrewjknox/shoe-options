@@ -131,8 +131,73 @@ window.SHOES = {
           "fitSource": "RunRepeat daily 82"
         },
         {
-          "shoe": "asics-megablast",
+          "shoe": "saucony-triumph-24",
           "pos": 2,
+          "score": 70.1,
+          "coverage": 1,
+          "price": 101.99,
+          "priceSource": "reading",
+          "move": "NEW",
+          "moveKind": "new",
+          "reason": "First chart",
+          "target": {},
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 138,
+              "score": 69.56521739130434,
+              "weight": 35,
+              "share": 0.35
+            },
+            {
+              "key": "energy",
+              "raw": 78.5,
+              "score": 100,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "weight",
+              "raw": 258,
+              "score": 40.78947368421053,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "stability",
+              "raw": 80,
+              "score": 33.33333333333333,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "durability",
+              "raw": 3.5,
+              "score": 70,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "rocker",
+              "raw": 8.7,
+              "score": 0,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "price",
+              "raw": 101.99,
+              "score": 98.34166666666667,
+              "weight": 20,
+              "share": 0.2
+            }
+          ],
+          "fitSource": "RunRepeat daily 94"
+        },
+        {
+          "shoe": "asics-megablast",
+          "pos": 3,
           "score": 65.5,
           "coverage": 1,
           "price": 188.9,
@@ -196,71 +261,6 @@ window.SHOES = {
             }
           ],
           "fitSource": "RunRepeat daily 86"
-        },
-        {
-          "shoe": "saucony-triumph-24",
-          "pos": 3,
-          "score": 65.3,
-          "coverage": 1,
-          "price": 130.99,
-          "priceSource": "reading",
-          "move": "NEW",
-          "moveKind": "new",
-          "reason": "First chart",
-          "target": {},
-          "badges": [],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 138,
-              "score": 69.56521739130434,
-              "weight": 35,
-              "share": 0.35
-            },
-            {
-              "key": "energy",
-              "raw": 78.5,
-              "score": 100,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "weight",
-              "raw": 258,
-              "score": 40.78947368421053,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "raw": 80,
-              "score": 33.33333333333333,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "durability",
-              "raw": 3.5,
-              "score": 70,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "rocker",
-              "raw": 8.7,
-              "score": 0,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "price",
-              "raw": 130.99,
-              "score": 74.175,
-              "weight": 20,
-              "share": 0.2
-            }
-          ],
-          "fitSource": "RunRepeat daily 94"
         },
         {
           "shoe": "saucony-hurricane-26",
@@ -869,7 +869,7 @@ window.SHOES = {
           "pos": 5,
           "score": 46.3,
           "coverage": 1,
-          "price": 220,
+          "price": 219.99,
           "priceSource": "reading",
           "move": "NEW",
           "moveKind": "new",
@@ -923,8 +923,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "raw": 220,
-              "score": 0,
+              "raw": 219.99,
+              "score": 0.008333333333325754,
               "weight": 25,
               "share": 0.25
             }
@@ -934,14 +934,16 @@ window.SHOES = {
         {
           "shoe": "hoka-cielo-x1-3",
           "pos": 6,
-          "score": 38.1,
+          "score": 42.3,
           "coverage": 1,
-          "price": 169.99,
+          "price": 149.99,
           "priceSource": "reading",
           "target": {
             "forChart": 130
           },
-          "badges": [],
+          "badges": [
+            "lowest-seen"
+          ],
           "parts": [
             {
               "key": "sa",
@@ -987,8 +989,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "raw": 169.99,
-              "score": 41.67499999999999,
+              "raw": 149.99,
+              "score": 58.34166666666666,
               "weight": 25,
               "share": 0.25
             }
@@ -1149,7 +1151,7 @@ window.SHOES = {
           "pos": 2,
           "score": 53.1,
           "coverage": 1,
-          "price": 220,
+          "price": 219.99,
           "priceSource": "reading",
           "move": "NEW",
           "moveKind": "new",
@@ -1203,8 +1205,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "raw": 220,
-              "score": 23.076923076923077,
+              "raw": 219.99,
+              "score": 23.08461538461538,
               "weight": 20,
               "share": 0.2
             }
@@ -1279,15 +1281,17 @@ window.SHOES = {
         {
           "shoe": "hoka-cielo-x1-3",
           "pos": 4,
-          "score": 35.4,
+          "score": 38.5,
           "coverage": 1,
-          "price": 169.99,
+          "price": 149.99,
           "priceSource": "reading",
           "move": "NEW",
           "moveKind": "new",
           "reason": "First chart",
           "target": {},
-          "badges": [],
+          "badges": [
+            "lowest-seen"
+          ],
           "parts": [
             {
               "key": "sa",
@@ -1333,8 +1337,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "raw": 169.99,
-              "score": 61.54615384615384,
+              "raw": 149.99,
+              "score": 76.93076923076923,
               "weight": 20,
               "share": 0.2
             }
@@ -1496,9 +1500,9 @@ window.SHOES = {
         {
           "shoe": "saucony-triumph-24",
           "pos": 3,
-          "score": 58.3,
+          "score": 61.9,
           "coverage": 1,
-          "price": 130.99,
+          "price": 101.99,
           "priceSource": "reading",
           "move": "NEW",
           "moveKind": "new",
@@ -1550,8 +1554,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "raw": 130.99,
-              "score": 74.175,
+              "raw": 101.99,
+              "score": 98.34166666666667,
               "weight": 15,
               "share": 0.15
             }
@@ -1949,17 +1953,17 @@ window.SHOES = {
         }
       ],
       "price": {
-        "current": 130.99,
+        "current": 101.99,
         "currentSource": "reading",
         "currentDate": "2026-12-20",
-        "retailer": "PriceSpy UK",
-        "lowest": 130.99,
-        "median": 130.99,
-        "readings": 1,
+        "retailer": "SportsShoes",
+        "lowest": 101.99,
+        "median": 116.49000000000001,
+        "readings": 2,
         "goodDeal": false,
         "lowestSeen": false,
-        "offRrpPct": 23,
-        "url": "https://pricespy.co.uk/product.php?p=16620197"
+        "offRrpPct": 40,
+        "url": "https://www.sportsshoes.com/store/saucony-triumph"
       },
       "priceHistory": [
         {
@@ -1969,14 +1973,22 @@ window.SHOES = {
           "retailer": "PriceSpy UK",
           "url": "https://pricespy.co.uk/product.php?p=16620197",
           "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
+        },
+        {
+          "shoe": "saucony-triumph-24",
+          "date": "2026-12-20",
+          "gbp": 101.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/store/saucony-triumph",
+          "note": "AW26, from £101.99 on some colourways (others £152.99). SportsShoes listing via search; UK 12 stock not confirmed"
         }
       ],
       "rankHistory": {
         "easy": [
           {
             "week": "2026-W51",
-            "pos": 3,
-            "score": 65.3
+            "pos": 2,
+            "score": 70.1
           }
         ],
         "tempo": [],
@@ -1985,7 +1997,7 @@ window.SHOES = {
           {
             "week": "2026-W51",
             "pos": 3,
-            "score": 58.3
+            "score": 61.9
           }
         ]
       },
@@ -2074,7 +2086,7 @@ window.SHOES = {
         "retailer": "SportsShoes",
         "lowest": 135.99,
         "median": 135.99,
-        "readings": 1,
+        "readings": 2,
         "goodDeal": false,
         "lowestSeen": false,
         "offRrpPct": 20,
@@ -2088,6 +2100,14 @@ window.SHOES = {
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/store/saucony-hurricane",
           "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
+        },
+        {
+          "shoe": "saucony-hurricane-26",
+          "date": "2026-12-20",
+          "gbp": 135.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/store/saucony-hurricane",
+          "note": "Standard width; some pages show £152.99. SportsShoes listing via search; UK 12 stock not confirmed"
         }
       ],
       "rankHistory": {
@@ -2185,8 +2205,8 @@ window.SHOES = {
         "currentDate": "2026-12-20",
         "retailer": "JD Sports",
         "lowest": 90,
-        "median": 90,
-        "readings": 1,
+        "median": 91.495,
+        "readings": 2,
         "goodDeal": false,
         "lowestSeen": false,
         "offRrpPct": 45,
@@ -2200,6 +2220,14 @@ window.SHOES = {
           "retailer": "JD Sports",
           "url": "https://www.jdsports.co.uk/men/mens-footwear/collection/nike-vomero/brand/nike/sale/",
           "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
+        },
+        {
+          "shoe": "nike-vomero-plus",
+          "date": "2026-12-20",
+          "gbp": 92.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/store/nike-vomero",
+          "note": "Store page, older colourway; current SP27 is £139.49. SportsShoes listing via search; UK 12 stock not confirmed"
         }
       ],
       "rankHistory": {
@@ -2299,8 +2327,8 @@ window.SHOES = {
         "currentDate": "2026-12-20",
         "retailer": "Alpinetrek",
         "lowest": 171.95,
-        "median": 171.95,
-        "readings": 1,
+        "median": 175.97,
+        "readings": 2,
         "goodDeal": false,
         "lowestSeen": false,
         "offRrpPct": 4,
@@ -2314,6 +2342,14 @@ window.SHOES = {
           "retailer": "Alpinetrek",
           "url": "https://www.alpinetrek.co.uk/saucony-endorphin-speed-6-running-shoes/",
           "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
+        },
+        {
+          "shoe": "saucony-endorphin-speed-6",
+          "date": "2026-12-20",
+          "gbp": 179.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/store/saucony-endorphin-speed",
+          "note": "SS27. SportsShoes listing via search; UK 12 stock not confirmed"
         }
       ],
       "rankHistory": {
@@ -2422,7 +2458,7 @@ window.SHOES = {
         "retailer": "SportsShoes",
         "lowest": 129.99,
         "median": 129.99,
-        "readings": 1,
+        "readings": 2,
         "goodDeal": false,
         "lowestSeen": false,
         "offRrpPct": 0,
@@ -2436,6 +2472,14 @@ window.SHOES = {
           "retailer": "SportsShoes",
           "url": "https://www.runweekly.com/adidas-adizero-evo-sl-2-launches/",
           "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
+        },
+        {
+          "shoe": "adidas-adizero-evo-sl-2",
+          "date": "2026-12-20",
+          "gbp": 129.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/store/adidas-adizero-evo-sl",
+          "note": "SS27, full price. SportsShoes listing via search; UK 12 stock not confirmed"
         }
       ],
       "rankHistory": {
@@ -2539,8 +2583,8 @@ window.SHOES = {
         "currentDate": "2026-12-20",
         "retailer": "Cotswold Outdoor",
         "lowest": 96.89,
-        "median": 96.89,
-        "readings": 1,
+        "median": 104.44,
+        "readings": 2,
         "goodDeal": false,
         "lowestSeen": false,
         "offRrpPct": 31,
@@ -2554,6 +2598,14 @@ window.SHOES = {
           "retailer": "Cotswold Outdoor",
           "url": "https://www.cotswoldoutdoor.com/p/saucony-mens-endorphin-azura-shoes-C22AGA0306.html",
           "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
+        },
+        {
+          "shoe": "saucony-endorphin-azura",
+          "date": "2026-12-20",
+          "gbp": 111.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/sau5432/endorphin-azura-men's-running-shoes---aw26",
+          "note": "AW26 product page; some category listings show £83.99. SportsShoes listing via search; UK 12 stock not confirmed"
         }
       ],
       "rankHistory": {
@@ -2657,8 +2709,8 @@ window.SHOES = {
         "currentDate": "2026-12-20",
         "retailer": "SportsShoes",
         "lowest": 99.99,
-        "median": 103,
-        "readings": 3,
+        "median": 119.42,
+        "readings": 4,
         "goodDeal": false,
         "lowestSeen": true,
         "offRrpPct": 41,
@@ -2685,8 +2737,18 @@ window.SHOES = {
           "date": "2026-12-20",
           "gbp": 99.99,
           "retailer": "SportsShoes",
+          "size": 12,
           "url": "https://www.sportsshoes.com/store/adidas-hyperboost-edge",
-          "note": "One men's colourway; another is £135.99. UK 12 stock not confirmed"
+          "note": "One of two men's colourways in stock in UK 12 (owner checked)"
+        },
+        {
+          "shoe": "adidas-hyperboost-edge",
+          "date": "2026-12-20",
+          "gbp": 135.99,
+          "retailer": "SportsShoes",
+          "size": 12,
+          "url": "https://www.sportsshoes.com/store/adidas-hyperboost-edge",
+          "note": "The other men's colourway in stock in UK 12 (owner checked)"
         }
       ],
       "rankHistory": {
@@ -2790,8 +2852,8 @@ window.SHOES = {
         "currentDate": "2026-12-20",
         "retailer": "Start Fitness",
         "lowest": 188.9,
-        "median": 188.9,
-        "readings": 1,
+        "median": 199.445,
+        "readings": 2,
         "goodDeal": false,
         "lowestSeen": false,
         "offRrpPct": 10,
@@ -2805,13 +2867,21 @@ window.SHOES = {
           "retailer": "Start Fitness",
           "url": "https://startfitness.co.uk/products/asics-megablast-running-shoes-blue",
           "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
+        },
+        {
+          "shoe": "asics-megablast",
+          "date": "2026-12-20",
+          "gbp": 209.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/store/asics-megablast",
+          "note": "SS27, full price. SportsShoes listing via search; UK 12 stock not confirmed"
         }
       ],
       "rankHistory": {
         "easy": [
           {
             "week": "2026-W51",
-            "pos": 2,
+            "pos": 3,
             "score": 65.5
           }
         ],
@@ -3018,17 +3088,17 @@ window.SHOES = {
         }
       ],
       "price": {
-        "current": 220,
+        "current": 219.99,
         "currentSource": "reading",
         "currentDate": "2026-12-20",
-        "retailer": "adidas UK",
+        "retailer": "SportsShoes",
         "lowest": 198,
-        "median": 209,
-        "readings": 2,
+        "median": 219.99,
+        "readings": 3,
         "goodDeal": false,
         "lowestSeen": false,
         "offRrpPct": 0,
-        "url": "https://www.adidas.co.uk/adizero-adios-pro-5-shoes/KJ7039.html"
+        "url": "https://www.sportsshoes.com/product/adi19450/adizero-adios-pro-5-men's-running-shoes---ss27"
       },
       "priceHistory": [
         {
@@ -3045,6 +3115,14 @@ window.SHOES = {
           "retailer": "adidas UK",
           "url": "https://www.adidas.co.uk/adizero-adios-pro-5-shoes/KJ7039.html",
           "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
+        },
+        {
+          "shoe": "adidas-adizero-adios-pro-5",
+          "date": "2026-12-20",
+          "gbp": 219.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/adi19450/adizero-adios-pro-5-men's-running-shoes---ss27",
+          "note": "SS27, full price. SportsShoes listing via search; UK 12 stock not confirmed"
         }
       ],
       "rankHistory": {
@@ -3138,17 +3216,17 @@ window.SHOES = {
         }
       ],
       "price": {
-        "current": 169.99,
+        "current": 149.99,
         "currentSource": "reading",
         "currentDate": "2026-12-20",
-        "retailer": "Run Northwest",
+        "retailer": "SportsShoes",
         "lowest": 149.99,
-        "median": 159.99,
-        "readings": 2,
+        "median": 149.99,
+        "readings": 3,
         "goodDeal": false,
-        "lowestSeen": false,
-        "offRrpPct": 32,
-        "url": "https://www.runnorthwest.co.uk/products/hoka-cielo-x1-3-0-alabaster-yellow-gold-ss26"
+        "lowestSeen": true,
+        "offRrpPct": 40,
+        "url": "https://www.sportsshoes.com/store/hoka-cielo"
       },
       "priceHistory": [
         {
@@ -3165,6 +3243,14 @@ window.SHOES = {
           "retailer": "Run Northwest",
           "url": "https://www.runnorthwest.co.uk/products/hoka-cielo-x1-3-0-alabaster-yellow-gold-ss26",
           "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
+        },
+        {
+          "shoe": "hoka-cielo-x1-3",
+          "date": "2026-12-20",
+          "gbp": 149.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/store/hoka-cielo",
+          "note": "SS26 colourway; AW26 is £249.99. SportsShoes listing via search; UK 12 stock not confirmed"
         }
       ],
       "rankHistory": {
@@ -3173,14 +3259,14 @@ window.SHOES = {
           {
             "week": "2026-W51",
             "pos": 6,
-            "score": 38.1
+            "score": 42.3
           }
         ],
         "race": [
           {
             "week": "2026-W51",
             "pos": 4,
-            "score": 35.4
+            "score": 38.5
           }
         ],
         "long": []

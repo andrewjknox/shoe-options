@@ -24,7 +24,7 @@ const PARTS = {
 
 const BADGES = {
   "good-deal":         ["deal", "Good deal", `At least ${D.badges.goodDealBelowMedianPct}% under its ${D.badges.medianWindowDays}-day median`],
-  "lowest-seen":       ["low", "Lowest seen", "All-time low in the stored price history"],
+  "lowest-seen":       ["low", "Lowest seen", "At or below every earlier day in the stored price history"],
   "rrp-assumed":       ["gap", "RRP, no reading", "No price reading yet: scored at its UK RRP"],
   "no-price":          ["alert", "No UK price", "No UK price logged: scored as if £220+ until one is"],
   "data-gaps":         ["gap", "Data gaps", "Some lab numbers are missing: those parts are left out and the rest re-weighted"],
