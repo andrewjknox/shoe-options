@@ -32,18 +32,18 @@
 
   <section class="sec"><div class="wrap">
     <div class="sec-head"><h2>Price watch</h2><p>What each shoe would have to cost to take #1 in its chart, everything else held. Closest first.</p></div>
-    ${watch.length ? `<div class="table-scroll"><table>
+    ${watch.length ? `<div class="table-scroll"><table class="watch">
       <thead><tr><th>Shoe</th><th>Chart</th><th class="num">Now</th><th class="num">#1 at</th><th class="num">Gap</th></tr></thead>
-      <tbody>${watch.map(e => `<tr><td><a href="${link(e.shoe)}">${esc(shoeOf(e.shoe).shoe.brand)} ${esc(shoeOf(e.shoe).shoe.model)}</a></td>
-        <td><a href="${e.cat.key}.html">${esc(e.cat.label)}</a> #${e.pos}</td>
-        <td class="num">${gbp(e.price)}${e.priceSource === "rrp" ? " RRP" : ""}</td>
-        <td class="num"><span class="mark">${gbp(e.target.forNumberOne)}</span></td>
-        <td class="num">−${gbp(Math.round(e.gap))}</td></tr>`).join("")}</tbody></table></div>`
+      <tbody>${watch.map(e => `<tr><td class="nm"><a href="${link(e.shoe)}">${esc(shoeOf(e.shoe).shoe.brand)} ${esc(shoeOf(e.shoe).shoe.model)}</a></td>
+        <td class="ct"><a href="${e.cat.key}.html">${esc(e.cat.label)}</a> #${e.pos}</td>
+        <td class="num now">${gbp(e.price)}${e.priceSource === "rrp" ? " RRP" : ""}</td>
+        <td class="num at"><span class="mark">${gbp(e.target.forNumberOne)}</span></td>
+        <td class="num gap">−${gbp(Math.round(e.gap))}</td></tr>`).join("")}</tbody></table></div>`
       : `<p class="empty">Nothing priced can reach #1 yet</p>`}
   </div></section>
 
   <section class="sec"><div class="wrap">
-    <div class="sec-head"><h2>Deals this week</h2><p>“Good deal” means ${D.badges.goodDealBelowMedianPct}% or more under the shoe’s own ${D.badges.medianWindowDays}-day median; “lowest seen” is an all-time low in the stored history.</p></div>
+    <div class="sec-head"><h2>Deals this week</h2><p>“Good deal” means ${D.badges.goodDealBelowMedianPct}% or more under the shoe’s own ${D.badges.medianWindowDays}-day median; “lowest seen” means at or below every earlier day’s price on record.</p></div>
     ${deals.length ? `<ol class="list">${deals.map(e => `<li><span class="n">${gbp(e.price)}</span><span class="nm"><a href="${link(e.shoe)}">${esc(shoeOf(e.shoe).shoe.brand)} ${esc(shoeOf(e.shoe).shoe.model)}</a></span><span class="r">${e.badges.filter(b => b === "good-deal" || b === "lowest-seen").map(badge).join(" ")}</span></li>`).join("")}</ol>`
       : `<p class="empty">No deals flagged yet · the badges need price history, and the first readings were logged ${esc(fmtDate(D.generated))}</p>`}
   </div></section>

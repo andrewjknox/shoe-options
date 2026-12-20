@@ -59,7 +59,7 @@
          ${p.retailer && e.priceSource === "reading" ? `<div class="was">${esc(p.retailer)} · ${esc(shortDate(p.currentDate))}</div>` : ""}`;
     const target = no1 ? `<div class="target">Holds #1 this week</div>`
       : e.target.forNumberOne != null ? `<div class="target">At <b>${gbp(e.target.forNumberOne)}</b> it goes #1</div>`
-      : `<div class="target">No price takes it to #1</div>`;
+      : `<div class="target">No price takes it to&nbsp;#1</div>`;
     const parts = e.parts.filter(x => x.weight > 0);
     return `<li class="row${no1 ? " no1" : ""}">
       <div class="pos" aria-label="Position ${e.pos}">${e.pos}</div>
@@ -92,6 +92,6 @@
 
   function vacant(pos) {
     return `<li class="row vacant"><div class="pos">${pos}</div>
-      <div class="what">Vacant · no other shoe passes the rules for ${esc(cat.label.toLowerCase())} yet</div></li>`;
+      <div class="what">Vacant · no fifth shoe qualifies for ${esc(cat.label)} yet</div></li>`;
   }
 })();

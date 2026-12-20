@@ -12,11 +12,11 @@
     <h1 class="title cond">Ex<span class="out">cluded</span></h1>
     <p class="lede">Shoes that break a hard rule. Price and lab numbers move a shoe up and down the charts; they never let one of these in. Most are caught by the data itself (an EVA layer, a forefoot SA under ${D.rules.minForefootSa}); a few are judgement calls from RunRepeat’s reviews.</p>
   </div></section>
-  <section class="sec"><div class="wrap"><div class="table-scroll"><table>
+  <section class="sec"><div class="wrap"><div class="table-scroll"><table class="stack-m">
     <thead><tr><th>Shoe</th><th>Rule</th><th>Why</th></tr></thead>
     <tbody>${out.map(o => `<tr>
-      <td><a href="${link(o.id)}" style="font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:16px">${esc(o.v.shoe.brand)} ${esc(o.v.shoe.model)}</a></td>
-      <td>${o.fails.map(f => `<span class="stamp fail" style="margin:0 4px 4px 0">${esc(RULE[f.rule] || f.rule)}</span>`).join("")}</td>
+      <td class="nm"><a href="${link(o.id)}" style="font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:16px">${esc(o.v.shoe.brand)} ${esc(o.v.shoe.model)}</a></td>
+      <td class="st">${o.fails.map(f => `<span class="stamp fail" style="margin:0 4px 4px 0">${esc(RULE[f.rule] || f.rule)}</span>`).join("")}</td>
       <td>${o.fails.map(f => esc(f.detail)).join("<br>")}${o.v.shoe.supersededBy && shoeOf(o.v.shoe.supersededBy) ? ` · see the <a href="${link(o.v.shoe.supersededBy)}">${esc(shoeOf(o.v.shoe.supersededBy).shoe.model)}</a>` : ""}</td>
     </tr>`).join("")}</tbody>
   </table></div></div></section>`;

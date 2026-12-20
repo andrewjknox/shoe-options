@@ -580,7 +580,9 @@ window.SHOES = {
           ],
           "fitSource": "RunRepeat daily 80"
         }
-      ]
+      ],
+      "fit": "daily",
+      "minFit": 80
     },
     {
       "key": "tempo",
@@ -1061,7 +1063,9 @@ window.SHOES = {
           ],
           "fitSource": "RunRepeat tempo 91"
         }
-      ]
+      ],
+      "fit": "tempo",
+      "minFit": 85
     },
     {
       "key": "race",
@@ -1345,7 +1349,9 @@ window.SHOES = {
           ],
           "fitSource": "RunRepeat race 91"
         }
-      ]
+      ],
+      "fit": "race",
+      "minFit": 85
     },
     {
       "key": "long",
@@ -1880,7 +1886,9 @@ window.SHOES = {
           ],
           "fitSource": "RunRepeat daily 90"
         }
-      ]
+      ],
+      "fit": "daily",
+      "minFit": 80
     }
   ],
   "shoes": {
@@ -3181,7 +3189,7 @@ window.SHOES = {
         {
           "rule": "foam",
           "status": "pass",
-          "detail": "PEBA (two layers) (PEBA)"
+          "detail": "PEBA (two layers)"
         },
         {
           "rule": "layers",
@@ -3385,7 +3393,7 @@ window.SHOES = {
         {
           "rule": "foam",
           "status": "pass",
-          "detail": "A-TPU top layer (A-TPU)"
+          "detail": "A-TPU top layer"
         },
         {
           "rule": "layers",
@@ -3441,7 +3449,7 @@ window.SHOES = {
         {
           "rule": "foam",
           "status": "fail",
-          "detail": "EVA-based main foam (EVA) under the foot"
+          "detail": "EVA-based main foam under the foot"
         },
         {
           "rule": "layers",
@@ -3497,7 +3505,7 @@ window.SHOES = {
         {
           "rule": "foam",
           "status": "fail",
-          "detail": "EVA-based main foam (EVA) under the foot"
+          "detail": "EVA-based main foam under the foot"
         },
         {
           "rule": "layers",
@@ -3553,7 +3561,7 @@ window.SHOES = {
         {
           "rule": "foam",
           "status": "fail",
-          "detail": "EVA main foam (EVA) under the foot"
+          "detail": "EVA main foam under the foot"
         },
         {
           "rule": "layers",

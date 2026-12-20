@@ -39,11 +39,13 @@ public static class RuleEngine
         if (main.Count == 0)
             checks.Add(new(Foam, CheckStatus.Unverified, "Main foam not recorded"));
         else if (main.FirstOrDefault(f => !Is(f, r.AllowedMainFoams) && f.Chemistry != "Unknown") is { } bad)
-            checks.Add(new(Foam, CheckStatus.Fail, $"{bad.Name} ({Chem(bad)}) under the foot"));
+            checks.Add(new(Foam, CheckStatus.Fail, bad.Name.Contains(Chem(bad), StringComparison.OrdinalIgnoreCase)
+                ? $"{bad.Name} under the foot" : $"{bad.Name} ({Chem(bad)}) under the foot"));
         else if (main.Any(f => f.Chemistry == "Unknown"))
             checks.Add(new(Foam, CheckStatus.Unverified, "Main foam chemistry not confirmed"));
         else
-            checks.Add(new(Foam, CheckStatus.Pass, string.Join(" + ", main.Select(f => $"{f.Name} ({Chem(f)})"))));
+            checks.Add(new(Foam, CheckStatus.Pass, string.Join(" + ", main.Select(f =>
+                f.Name.Contains(Chem(f), StringComparison.OrdinalIgnoreCase) ? f.Name : $"{f.Name} ({Chem(f)})"))));
 
         // Rules 2 and 3: no EVA / TPU / eTPU layer anywhere; an EVA frame is allowed.
         if (shoe.Foam.Count > 0)

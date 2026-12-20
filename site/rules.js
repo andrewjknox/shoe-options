@@ -37,7 +37,7 @@
     <h3>Price</h3>
     <p>Absolute pounds, not discount percentage: what you’d actually pay. Training charts: ${gbp(D.priceScales.training.best)} or less = 100, ${gbp(D.priceScales.training.worst)} or more = 0. Race: ${gbp(D.priceScales.race.best)} = 100, ${gbp(D.priceScales.race.worst)} = 0. With no reading, a UK RRP stands in; with no UK price at all the price part scores 0, so an unknown price never flatters a shoe.</p>
     <h3>Category fit</h3>
-    <p>A shoe is scored in a chart when RunRepeat’s matching sub-score (daily, tempo, race) is ${r.minCategoryFit} or more. Long uses the daily score plus the rocker. Until a sub-score is recorded, the catalogue’s category hints stand in.</p>
+    <p>A shoe is scored in a chart only when RunRepeat rates it for that kind of running: ${CATS.map(c => `<b>${esc(c.label)}</b> needs a ${esc(c.fit === "daily" ? "daily running" : c.fit)} score of ${c.minFit} or more`).join(", ")}. Long also scores the forefoot rocker. Until a shoe has a RunRepeat score, the catalogue’s category hints stand in.</p>
   </div></section>
 
   <section class="sec"><div class="wrap">
@@ -49,7 +49,6 @@
       <li><span class="n"><span class="chip new">NEW</span></span><span class="nm">Not in last week’s top ${D.chartSize}</span><span class="r">“Replaces the Speed 5”</span></li>
       <li><span class="n"><span class="chip re">RE</span></span><span class="nm">Back after dropping out</span><span class="r"></span></li>
     </ol>
-    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:22px">${Object.keys(BADGES).map(b => `<span title="">${badge(b)}</span>`).join("")}</div>
-    <div class="table-scroll" style="margin-top:12px"><table><tbody>${Object.entries(BADGES).map(([k, [, t, tip]]) => `<tr><td>${esc(t)}</td><td>${esc(tip)}</td></tr>`).join("")}</tbody></table></div>
+    <div class="table-scroll" style="margin-top:22px"><table class="key"><tbody>${Object.entries(BADGES).map(([k, [, , tip]]) => `<tr><td>${badge(k)}</td><td>${esc(tip)}</td></tr>`).join("")}</tbody></table></div>
   </div></section>`;
 })();

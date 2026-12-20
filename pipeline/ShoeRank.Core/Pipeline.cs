@@ -4,7 +4,8 @@ public sealed record ChartEntry(
     string Shoe, int Pos, double Score, double Coverage, double? Price, string PriceSource,
     string? Move, string? MoveKind, string? Reason, Target Target, List<string> Badges, List<Part> Parts, string FitSource);
 
-public sealed record CategoryView(string Key, string Label, string Blurb, Weights Weights, PriceScale PriceScale, List<ChartEntry> Ranking);
+public sealed record CategoryView(string Key, string Label, string Blurb, Weights Weights, PriceScale PriceScale, List<ChartEntry> Ranking,
+    string Fit = "", double MinFit = 0);
 
 public sealed record RankPoint(string Week, int Pos, double Score);
 
@@ -68,7 +69,7 @@ public static class Pipeline
                     mv?.Label, mv?.Kind.ToString().ToLowerInvariant(), mv?.Reason,
                     Scoring.TargetPrice(s, ranked, scale, config.ChartSize), badges, s.Parts, fit);
             }).ToList();
-            views.Add(new(key, cat.Label, cat.Blurb, cat.Weights, scale, entries));
+            views.Add(new(key, cat.Label, cat.Blurb, cat.Weights, scale, entries, cat.Fit, cat.MinFit ?? config.Rules.MinCategoryFit));
         }
 
         var snapshot = new Snapshot(week, today, charts);
