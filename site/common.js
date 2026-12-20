@@ -55,7 +55,8 @@ const buyLink = (p, cls = "buy") => p && p.url && p.currentSource === "reading"
     <a class="skip" href="#main">Skip to the chart</a>
     <div class="top"><div class="wrap">
       <a class="brand" href="index.html">The <span>Rotation</span></a>
-      <nav class="nav" aria-label="Pages">${nav.map(n => n ? `<a href="${n[0]}"${n[0] === here ? ' aria-current="page"' : ""}>${n[1]}</a>` : '<span class="sep" aria-hidden="true"></span>').join("")}</nav>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav"><i aria-hidden="true"></i>Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Pages">${nav.map((n, i) => n ? `<a href="${n[0]}"${n[0] === here ? ' aria-current="page"' : ""}${i > CATS.length ? ' class="small"' : ""}>${n[1]}</a>` : '<span class="sep" aria-hidden="true"></span>').join("")}</nav>
     </div></div>
     <div class="ticker" role="note"><div class="wrap">
       <span>Chart week <b>${weekNo(D.week)}</b> · ${D.week.slice(0, 4)}</span>
@@ -65,6 +66,12 @@ const buyLink = (p, cls = "buy") => p && p.url && p.currentSource === "reading"
       <span>Road shoes · <b>UK prices${D.runner.shoeSizeUk ? ` · size ${D.runner.shoeSizeUk}` : ""}</b></span>
     </div></div>`;
   document.body.prepend(head);
+  const burger = head.querySelector(".burger"), menu = head.querySelector(".nav");
+  const setOpen = open => { burger.setAttribute("aria-expanded", open); menu.classList.toggle("open", open); };
+  burger.addEventListener("click", () => setOpen(burger.getAttribute("aria-expanded") !== "true"));
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && menu.classList.contains("open")) { setOpen(false); burger.focus(); } });
+  document.addEventListener("click", e => { if (menu.classList.contains("open") && !head.querySelector(".top").contains(e.target)) setOpen(false); });
+  matchMedia("(min-width: 761px)").addEventListener("change", e => { if (e.matches) setOpen(false); });
   const foot = document.createElement("footer");
   foot.className = "foot-bar";
   foot.innerHTML = `<div class="wrap"><span>Lab data: RunRepeat · Prices: UK retailers</span><span>Built ${esc(D.generated)} · ${D.weeks.length} chart${D.weeks.length === 1 ? "" : "s"} on file</span></div>`;

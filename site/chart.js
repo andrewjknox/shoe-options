@@ -19,7 +19,7 @@
   <section class="hero"><div class="wrap">
     <p class="eyebrow">The ${esc(cat.label)} chart · week ${weekNo(D.week)} · ${esc(fmtDate(D.generated))}</p>
     <div class="hero-grid">
-      <h1 class="title cond"><span class="out">${esc(cat.label)}</span> Top ${D.chartSize}</h1>
+      <h1 class="title cond"><span class="out">${esc(cat.label)}</span> <span class="nw">Top ${D.chartSize}</span></h1>
       <div class="hero-facts">
         <div>${cat.ranking.length} eligible shoe${cat.ranking.length === 1 ? "" : "s"}</div>
         <div>Price scale <b>${gbp(cat.priceScale.best)}</b> = 100 · <b>${gbp(cat.priceScale.worst)}</b> = 0</div>
