@@ -103,7 +103,8 @@
       ${tile(p.offRrpPct ? p.offRrpPct : null, "%", "Off RRP")}
       ${tile(p.readings, "", "Readings")}
     </div>
-    <div id="price-chart" data-label="Price history for ${esc(s.model)}"></div>
+    <p class="eyebrow" style="margin-bottom:8px">Best price each day</p>
+    <div id="price-chart" data-label="Best price each day for ${esc(s.model)}"></div>
     ${v.priceHistory.length ? `<div class="table-scroll" style="margin-top:20px"><table>
       <thead><tr><th>Date</th><th>Retailer</th><th>Size</th><th class="num">Price</th><th>Note</th></tr></thead>
       <tbody>${[...v.priceHistory].reverse().map(r => `<tr><td>${esc(r.date)}</td><td>${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.retailer)}</a>` : esc(r.retailer)}</td><td>${esc(r.size ?? "—")}</td><td class="num">${gbp(r.gbp)}</td><td>${esc(r.note ?? "")}</td></tr>`).join("")}</tbody>
@@ -120,8 +121,14 @@
   const toT = iso => new Date(iso + "T12:00:00").getTime() / 864e5;
   const pc = document.getElementById("price-chart");
   if (v.priceHistory.length) {
-    historyChart(pc, v.priceHistory.map(r => ({ t: toT(r.date), y: r.gbp, date: r.date, tip: `${esc(shortDate(r.date))} · <b>${gbp(r.gbp)}</b> · ${esc(r.retailer)}` })), {
-      yFmt: v => "£" + v, xFmt: p => shortDate(p.date),
+    // One point per day: the best price that day (what you'd actually pay). The table lists every reading.
+    const daily = Object.values(v.priceHistory.reduce((acc, r) => {
+      const d = acc[r.date] ??= { date: r.date, best: r, n: 0 };
+      d.n++; if (r.gbp < d.best.gbp) d.best = r; return acc;
+    }, {})).sort((a, b) => a.date.localeCompare(b.date));
+    historyChart(pc, daily.map(d => ({ t: toT(d.date), y: d.best.gbp, date: d.date,
+      tip: `${esc(shortDate(d.date))} · <b>${gbp(d.best.gbp)}</b> · ${esc(d.best.retailer)}${d.n > 1 ? ` · best of ${d.n}` : ""}` })), {
+      yFmt: v => "£" + v, xFmt: p => shortDate(p.date), minRange: 40,
       refs: s.rrpGbp ? [{ y: s.rrpGbp, label: `RRP ${gbp(s.rrpGbp)}` }] : [],
     });
   } else pc.innerHTML = `<p class="empty">No price readings yet${p.currentSource === "rrp" ? " · scored at its UK RRP for now" : ""}</p>`;

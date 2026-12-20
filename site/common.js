@@ -80,7 +80,7 @@ const buyLink = (p, cls = "buy") => p && p.url && p.currentSource === "reading"
 
 // ---- History chart (one series, ink only) -----------------------------------
 // points: [{ x: "YYYY-MM-DD" | week index, y, tip }]. invert: rank charts (1 at the top).
-function historyChart(el, points, { invert = false, yMin, yMax, refs = [], yFmt = v => v, xFmt = v => v, height = 220 } = {}) {
+function historyChart(el, points, { invert = false, yMin, yMax, refs = [], yFmt = v => v, xFmt = v => v, height = 220, minRange = 0 } = {}) {
   if (!points.length) { el.innerHTML = `<p class="empty">No history yet</p>`; return; }
   const W = Math.max(320, Math.round(el.clientWidth || 640)), H = height, m = { t: 18, r: 18, b: 30, l: 46 };
   const xs = points.map(p => p.t);
@@ -88,7 +88,7 @@ function historyChart(el, points, { invert = false, yMin, yMax, refs = [], yFmt 
   if (x0 === x1) { x0 -= 1; x1 += 1; }
   const ys = points.map(p => p.y).concat(refs.map(r => r.y));
   let lo = yMin ?? Math.min(...ys), hi = yMax ?? Math.max(...ys);
-  if (lo === hi) { lo -= 10; hi += 10; }
+  if (hi - lo < Math.max(minRange, 1e-9)) { const mid = (lo + hi) / 2, half = Math.max(minRange, 20) / 2; lo = mid - half; hi = mid + half; }
   const pad = (hi - lo) * 0.08;
   if (yMin == null) lo -= pad; if (yMax == null) hi += pad;
   const X = t => m.l + (t - x0) / (x1 - x0) * (W - m.l - m.r);
@@ -101,8 +101,8 @@ function historyChart(el, points, { invert = false, yMin, yMax, refs = [], yFmt 
   el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(el.dataset.label || "History")}">
     <g class="grid">${ticks.map(v => `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}"/>`).join("")}</g>
     <g class="axis">${ticks.map(v => `<text x="${m.l - 8}" y="${Y(v) + 4}" text-anchor="end">${esc(yFmt(v))}</text>`).join("")}
-      <text x="${X(points[0].t)}" y="${H - 8}" text-anchor="${points.length > 1 ? "start" : "middle"}">${esc(xFmt(points[0]))}</text>
-      ${points.length > 1 ? `<text x="${X(points.at(-1).t)}" y="${H - 8}" text-anchor="end">${esc(xFmt(points.at(-1)))}</text>` : ""}</g>
+      <text x="${X(points[0].t)}" y="${H - 8}" text-anchor="${points.at(-1).t !== points[0].t ? "start" : "middle"}">${esc(xFmt(points[0]))}</text>
+      ${points.at(-1).t !== points[0].t ? `<text x="${X(points.at(-1).t)}" y="${H - 8}" text-anchor="end">${esc(xFmt(points.at(-1)))}</text>` : ""}</g>
     ${refs.map(r => `<line class="ref" x1="${m.l}" x2="${W - m.r}" y1="${Y(r.y)}" y2="${Y(r.y)}"/><text class="ref-l" x="${W - m.r}" y="${Y(r.y) - 6}" text-anchor="end">${esc(r.label)}</text>`).join("")}
     <path class="line" d="${stepPath}"/>
     ${points.map(p => `<circle class="dot" r="5" cx="${X(p.t)}" cy="${Y(p.y)}"/>`).join("")}

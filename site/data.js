@@ -2086,21 +2086,13 @@ window.SHOES = {
         "retailer": "SportsShoes",
         "lowest": 135.99,
         "median": 135.99,
-        "readings": 2,
+        "readings": 1,
         "goodDeal": false,
         "lowestSeen": false,
         "offRrpPct": 20,
         "url": "https://www.sportsshoes.com/store/saucony-hurricane"
       },
       "priceHistory": [
-        {
-          "shoe": "saucony-hurricane-26",
-          "date": "2026-12-20",
-          "gbp": 135.99,
-          "retailer": "SportsShoes",
-          "url": "https://www.sportsshoes.com/store/saucony-hurricane",
-          "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
-        },
         {
           "shoe": "saucony-hurricane-26",
           "date": "2026-12-20",
@@ -2458,21 +2450,13 @@ window.SHOES = {
         "retailer": "SportsShoes",
         "lowest": 129.99,
         "median": 129.99,
-        "readings": 2,
+        "readings": 1,
         "goodDeal": false,
         "lowestSeen": false,
         "offRrpPct": 0,
-        "url": "https://www.runweekly.com/adidas-adizero-evo-sl-2-launches/"
+        "url": "https://www.sportsshoes.com/store/adidas-adizero-evo-sl"
       },
       "priceHistory": [
-        {
-          "shoe": "adidas-adizero-evo-sl-2",
-          "date": "2026-12-20",
-          "gbp": 129.99,
-          "retailer": "SportsShoes",
-          "url": "https://www.runweekly.com/adidas-adizero-evo-sl-2-launches/",
-          "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
-        },
         {
           "shoe": "adidas-adizero-evo-sl-2",
           "date": "2026-12-20",
