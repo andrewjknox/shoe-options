@@ -66,15 +66,17 @@ window.SHOES = {
         {
           "shoe": "adidas-hyperboost-edge",
           "pos": 1,
-          "score": 65.7,
+          "score": 71.7,
           "coverage": 1,
-          "price": 135.84,
+          "price": 99.99,
           "priceSource": "reading",
           "move": "NEW",
           "moveKind": "new",
           "reason": "First chart",
           "target": {},
-          "badges": [],
+          "badges": [
+            "lowest-seen"
+          ],
           "parts": [
             {
               "key": "sa",
@@ -120,8 +122,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "raw": 135.84,
-              "score": 70.13333333333333,
+              "raw": 99.99,
+              "score": 100,
               "weight": 20,
               "share": 0.2
             }
@@ -139,7 +141,7 @@ window.SHOES = {
           "moveKind": "new",
           "reason": "First chart",
           "target": {
-            "forNumberOne": 187
+            "forNumberOne": 151
           },
           "badges": [],
           "parts": [
@@ -205,9 +207,7 @@ window.SHOES = {
           "move": "NEW",
           "moveKind": "new",
           "reason": "First chart",
-          "target": {
-            "forNumberOne": 128
-          },
+          "target": {},
           "badges": [],
           "parts": [
             {
@@ -603,15 +603,17 @@ window.SHOES = {
         {
           "shoe": "adidas-hyperboost-edge",
           "pos": 1,
-          "score": 54.4,
+          "score": 61.8,
           "coverage": 1,
-          "price": 135.84,
+          "price": 99.99,
           "priceSource": "reading",
           "move": "NEW",
           "moveKind": "new",
           "reason": "First chart",
           "target": {},
-          "badges": [],
+          "badges": [
+            "lowest-seen"
+          ],
           "parts": [
             {
               "key": "sa",
@@ -657,8 +659,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "raw": 135.84,
-              "score": 70.13333333333333,
+              "raw": 99.99,
+              "score": 100,
               "weight": 25,
               "share": 0.25
             }
@@ -676,7 +678,7 @@ window.SHOES = {
           "moveKind": "new",
           "reason": "First chart",
           "target": {
-            "forNumberOne": 183
+            "forNumberOne": 148
           },
           "badges": [],
           "parts": [
@@ -873,7 +875,7 @@ window.SHOES = {
           "moveKind": "new",
           "reason": "First chart",
           "target": {
-            "forNumberOne": 180
+            "forNumberOne": 145
           },
           "badges": [],
           "parts": [
@@ -1362,15 +1364,17 @@ window.SHOES = {
         {
           "shoe": "adidas-hyperboost-edge",
           "pos": 1,
-          "score": 73.1,
+          "score": 77.6,
           "coverage": 1,
-          "price": 135.84,
+          "price": 99.99,
           "priceSource": "reading",
           "move": "NEW",
           "moveKind": "new",
           "reason": "First chart",
           "target": {},
-          "badges": [],
+          "badges": [
+            "lowest-seen"
+          ],
           "parts": [
             {
               "key": "sa",
@@ -1416,8 +1420,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "raw": 135.84,
-              "score": 70.13333333333333,
+              "raw": 99.99,
+              "score": 100,
               "weight": 15,
               "share": 0.15
             }
@@ -1434,9 +1438,7 @@ window.SHOES = {
           "move": "NEW",
           "moveKind": "new",
           "reason": "First chart",
-          "target": {
-            "forNumberOne": 113
-          },
+          "target": {},
           "badges": [],
           "parts": [
             {
@@ -2644,16 +2646,16 @@ window.SHOES = {
         }
       ],
       "price": {
-        "current": 135.84,
+        "current": 99.99,
         "currentSource": "reading",
         "currentDate": "2026-12-20",
-        "retailer": "PriceSpy UK",
-        "lowest": 103,
-        "median": 119.42,
-        "readings": 2,
+        "retailer": "SportsShoes",
+        "lowest": 99.99,
+        "median": 103,
+        "readings": 3,
         "goodDeal": false,
-        "lowestSeen": false,
-        "offRrpPct": 20
+        "lowestSeen": true,
+        "offRrpPct": 41
       },
       "priceHistory": [
         {
@@ -2670,6 +2672,14 @@ window.SHOES = {
           "retailer": "PriceSpy UK",
           "url": "https://pricespy.co.uk/product.php?p=16326061",
           "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
+        },
+        {
+          "shoe": "adidas-hyperboost-edge",
+          "date": "2026-12-20",
+          "gbp": 99.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/store/adidas-hyperboost-edge",
+          "note": "One men's colourway; another is £135.99. UK 12 stock not confirmed"
         }
       ],
       "rankHistory": {
@@ -2677,14 +2687,14 @@ window.SHOES = {
           {
             "week": "2026-W51",
             "pos": 1,
-            "score": 65.7
+            "score": 71.7
           }
         ],
         "tempo": [
           {
             "week": "2026-W51",
             "pos": 1,
-            "score": 54.4
+            "score": 61.8
           }
         ],
         "race": [],
@@ -2692,7 +2702,7 @@ window.SHOES = {
           {
             "week": "2026-W51",
             "pos": 1,
-            "score": 73.1
+            "score": 77.6
           }
         ]
       },

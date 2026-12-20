@@ -20,7 +20,7 @@ Static site plus a C# pipeline. The handover that started it: rules, weights, se
 
 ## Prices
 
-Append a reading per retailer per check: `{ shoe, date, gbp, retailer, size, url }`. The runner is a UK 12 (`config.runner.shoeSizeUk`): a price only counts if it's for a 12; record `size: 12` once stock is confirmed, `null` if not. The site is public. Judge by what would actually be paid, not RRP.
+Append a reading per retailer per check: `{ shoe, date, gbp, retailer, size, url }`. The runner is a UK 12 (`config.runner.shoeSizeUk`): a price only counts if it's for a 12; record `size: 12` once stock is confirmed, `null` if not. The site is public. The owner usually buys from SportsShoes (sportsshoes.com): check it first on every price refresh. Record list prices only, not extra discount codes. Judge by what would actually be paid, not RRP.
 
 ## Refresh
 
