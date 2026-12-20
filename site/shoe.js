@@ -8,14 +8,22 @@
   document.title = `${s.brand} ${s.model} · The Rotation`;
   const RULE = { foam: "Main foam", layers: "Layers", stability: "Stability", "forefoot-sa": "Forefoot SA", superseded: "Superseded", manual: "Manual" };
 
+  // Three states per chart: in the top 5 (lime), scored but outside it (outlined number),
+  // or not in that chart at all (says so, with the reason).
   const placings = CATS.map(c => {
     const e = c.ranking.find(r => r.shoe === id);
     const charted = e && e.pos <= D.chartSize;
-    const txt = v.excluded ? "Excluded" : e ? `${e.score.toFixed(1)} / 100 · of ${c.ranking.length}` : (v.notIn[c.key] || "Not scored");
+    const state = v.excluded ? "Excluded" : charted ? `Top ${D.chartSize}` : e ? `Outside top ${D.chartSize}` : "Not in this chart";
+    const big = e && !v.excluded
+      ? `<div class="pp${charted ? "" : " out"}">#${e.pos}</div>`
+      : `<div class="pp none">${v.excluded ? "Excluded" : "Not in<br>this chart"}</div>`;
+    const detail = v.excluded ? "Fails a hard rule"
+      : e ? `${e.score.toFixed(1)} / 100 · #${e.pos} of ${c.ranking.length}${!charted && e.target.forChart != null ? ` · in at ${gbp(e.target.forChart)}` : ""}`
+      : (v.notIn[c.key] || "Not scored");
     return `<a class="placing${charted ? " charted" : ""}" href="${c.key}.html" style="text-decoration:none">
-      <div class="cat">${esc(c.label)}</div>
-      <div class="pp${e ? "" : " off"}">${e ? "#" + e.pos : "—"}</div>
-      <small>${esc(txt)}</small>
+      <div class="cat"><span>${esc(c.label)}</span>${e ? `<span class="st">${esc(state)}</span>` : ""}</div>
+      ${big}
+      <small>${esc(detail)}</small>
       ${e && e.move && charted ? `<small style="margin-top:6px">${chip(e)} ${esc(e.reason || "")}</small>` : ""}
     </a>`;
   }).join("");
@@ -40,7 +48,9 @@
     ${(s.notes || []).map(n => `<p class="note">${esc(n)}</p>`).join("")}
   </div></section>
 
-  <section class="sec" style="padding-top:0"><div class="wrap"><div class="placings">${placings}</div></div></section>
+  <section class="sec" style="padding-top:0"><div class="wrap">${v.excluded
+    ? `<a class="excluded-banner" href="excluded.html"><span class="eyebrow">Never charted</span><b>Excluded</b><span>${v.checks.filter(c => c.status === "fail").map(c => esc(c.detail)).join(" · ")}</span></a>`
+    : `<div class="placings">${placings}</div>`}</div></section>
 
   <section class="sec"><div class="wrap split">
     <div>
