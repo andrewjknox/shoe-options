@@ -2,7 +2,7 @@ namespace ShoeRank.Core;
 
 public sealed record PriceStats(
     double? Current, string CurrentSource, DateOnly? CurrentDate, string? Retailer,
-    double? Lowest, double? Median, int Readings, bool GoodDeal, bool LowestSeen, double? OffRrpPct);
+    double? Lowest, double? Median, int Readings, bool GoodDeal, bool LowestSeen, double? OffRrpPct, string? Url = null);
 
 public static class Prices
 {
@@ -27,7 +27,9 @@ public static class Prices
         var lowestSeen = mine.Count >= badges.LowestSeenMinReadings && current.Gbp <= lowest;
         double? offRrp = shoe.RrpGbp is { } rrp && rrp > 0 ? Math.Round((rrp - current.Gbp) / rrp * 100) : null;
 
-        return new(current.Gbp, "reading", current.Date, current.Retailer, lowest, median, mine.Count, goodDeal, lowestSeen, offRrp);
+        // Cheapest on the latest day wins; a tie goes to a reading with a link, so there's somewhere to buy.
+        current = mine.Where(r => r.Date == lastDate && r.Gbp == current.Gbp).OrderBy(r => r.Url is null).First();
+        return new(current.Gbp, "reading", current.Date, current.Retailer, lowest, median, mine.Count, goodDeal, lowestSeen, offRrp, current.Url);
     }
 
     public static double? Median(IReadOnlyList<double> xs)

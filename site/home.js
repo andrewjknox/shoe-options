@@ -15,7 +15,7 @@
   main.innerHTML = `
   <section class="hero"><div class="wrap">
     <p class="eyebrow">Road shoe chart · week ${weekNo(D.week)} · ${esc(fmtDate(D.generated))}</p>
-    <div class="hero-grid">
+    <div class="hero-grid stack-facts">
       <h1 class="title">The<br><span class="out">Rotation</span></h1>
       <div class="hero-facts">
         <div><b>${eligible}</b> shoes eligible</div>
@@ -68,7 +68,7 @@
         const s = shoeOf(e.shoe).shoe;
         return `<li><span class="bp">${e.pos}</span>
           <span class="bn"><a href="${link(e.shoe)}">${esc(s.model)}</a><small>${esc(s.brand)} · ${e.score.toFixed(1)}</small></span>
-          <span class="bc">${chip(e)}<div>${gbp(e.price)}</div></span></li>`;
+          <span class="bc">${chip(e)}<div>${gbp(e.price)}</div>${buyLink(shoeOf(e.shoe).price, "buy-sm")}</span></li>`;
       }).join("")}</ol>
       <a class="more" href="${c.key}.html">Full ${esc(c.label.toLowerCase())} chart →</a>
     </article>`;

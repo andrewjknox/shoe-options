@@ -31,7 +31,8 @@
       <div class="hero-facts">
         <div>Now <b>${p.current == null ? "no UK price" : gbp(p.current)}</b>${p.currentSource === "rrp" ? " (RRP)" : ""}</div>
         <div>RRP <b>${s.rrpGbp ? gbp(s.rrpGbp) : esc(s.rrpNote || "n/a")}</b></div>
-        ${s.url ? `<div><a href="${esc(s.url)}" rel="noopener">RunRepeat review ↗</a></div>` : ""}
+        ${buyLink(p, "buy big")}
+        ${s.url ? `<div><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">RunRepeat review ↗</a></div>` : ""}
       </div>
     </div>
     <div class="badges" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:18px">${favBadge(s)}${p.goodDeal ? badge("good-deal") : ""}${p.lowestSeen ? badge("lowest-seen") : ""}</div>
@@ -95,7 +96,7 @@
     <div id="price-chart" data-label="Price history for ${esc(s.model)}"></div>
     ${v.priceHistory.length ? `<div class="table-scroll" style="margin-top:20px"><table>
       <thead><tr><th>Date</th><th>Retailer</th><th>Size</th><th class="num">Price</th><th>Note</th></tr></thead>
-      <tbody>${[...v.priceHistory].reverse().map(r => `<tr><td>${esc(r.date)}</td><td>${r.url ? `<a href="${esc(r.url)}" rel="noopener">${esc(r.retailer)}</a>` : esc(r.retailer)}</td><td>${esc(r.size ?? "—")}</td><td class="num">${gbp(r.gbp)}</td><td>${esc(r.note ?? "")}</td></tr>`).join("")}</tbody>
+      <tbody>${[...v.priceHistory].reverse().map(r => `<tr><td>${esc(r.date)}</td><td>${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.retailer)}</a>` : esc(r.retailer)}</td><td>${esc(r.size ?? "—")}</td><td class="num">${gbp(r.gbp)}</td><td>${esc(r.note ?? "")}</td></tr>`).join("")}</tbody>
     </table></div>` : ""}
   </div></section>
 

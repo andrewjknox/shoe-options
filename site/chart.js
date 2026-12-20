@@ -77,7 +77,7 @@
       </div>
       <div class="price">
         <div class="now${e.price == null ? " unknown" : ""}">${e.price == null ? "£ ?" : gbp(e.price)}</div>
-        ${priceLine}${target}
+        ${priceLine}${target}${buyLink(p)}
       </div>
       <details class="why"><summary>Why #${e.pos}</summary>
         <div class="parts">${parts.map(x => `<div class="p${x.share ? "" : " off"}">

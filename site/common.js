@@ -42,6 +42,10 @@ function chip(e) {
   return `<span class="chip ${e.moveKind}" title="${e.moveKind === "new" ? "Not in the previous top " + D.chartSize : e.moveKind === "re" ? "Back after dropping out" : ""}">${esc(e.move)}</span>`;
 }
 
+// The retailer behind the current best price, opened in a new tab.
+const buyLink = (p, cls = "buy") => p && p.url && p.currentSource === "reading"
+  ? `<a class="${cls}" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Buy at ${esc(p.retailer)} <span aria-hidden="true">↗</span><span class="skip"> (opens in a new tab)</span></a>` : "";
+
 // ---- Header, ticker, footer ------------------------------------------------
 (function chrome() {
   const here = location.pathname.split("/").pop() || "index.html";

@@ -83,6 +83,8 @@ a:hover { text-decoration-thickness: 3px; }
 }
 .title .out { color: transparent; -webkit-text-stroke: clamp(1.5px, .22vw, 3px) var(--ink); }
 .title.cond { font-variation-settings: "wdth" 70; font-size: clamp(72px, 17vw, 260px); letter-spacing: -.01em; }
+.hero-grid.stack-facts { grid-template-columns: 1fr; }
+.hero-grid.stack-facts .hero-facts { text-align: left; display: flex; gap: 24px; flex-wrap: wrap; }
 .hero-grid { display: grid; grid-template-columns: 1fr auto; gap: 28px; align-items: end; }
 .hero-facts { font-family: var(--mono); font-size: 13px; text-align: right; white-space: nowrap; line-height: 1.7; text-transform: uppercase; letter-spacing: .06em; }
 .hero-facts b { font-weight: 600; }
@@ -124,7 +126,7 @@ a:hover { text-decoration-thickness: 3px; }
 .chart { border-top: 3px solid var(--rule); }
 .row {
   display: grid;
-  grid-template-columns: clamp(70px, 10vw, 150px) 84px minmax(0, 1fr) 200px 170px;
+  grid-template-columns: clamp(70px, 10vw, 150px) 84px minmax(0, 1fr) 190px 210px;
   gap: 0 clamp(12px, 2vw, 28px); align-items: center;
   border-bottom: 1.5px solid var(--rule);
   padding: 14px 0;
@@ -199,6 +201,19 @@ details.why[open] summary::before { content: "− "; }
   .row.no1 .pos { font-size: 80px; }
   .row .price { text-align: left; }
 }
+
+/* ---- Buy links ------------------------------------------------------ */
+.buy {
+  display: inline-block; margin-top: 10px; font-family: var(--mono); font-size: 12px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: .04em; text-decoration: none; white-space: nowrap;
+  background: var(--ink); color: var(--paper); padding: 6px 10px; border: 1.5px solid var(--ink);
+}
+.buy:hover { background: var(--lime); color: var(--ink); text-decoration: none; }
+.row.no1 .buy:hover { background: var(--paper); }
+.buy.big { font-size: 13px; padding: 9px 14px; margin: 4px 0 10px; }
+.buy-sm { display: block; font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; margin-top: 3px; text-decoration: none; white-space: nowrap; }
+.buy-sm:hover { text-decoration: underline; }
+.board .buy-sm { font-size: 0; } .board .buy-sm::before { content: "Buy ↗"; font-size: 10.5px; }
 
 /* ---- Bubbling under / not in chart ---------------------------------- */
 .list { border-top: 1.5px solid var(--rule); }

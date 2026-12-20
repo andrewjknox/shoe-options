@@ -1958,7 +1958,8 @@ window.SHOES = {
         "readings": 1,
         "goodDeal": false,
         "lowestSeen": false,
-        "offRrpPct": 23
+        "offRrpPct": 23,
+        "url": "https://pricespy.co.uk/product.php?p=16620197"
       },
       "priceHistory": [
         {
@@ -2076,7 +2077,8 @@ window.SHOES = {
         "readings": 1,
         "goodDeal": false,
         "lowestSeen": false,
-        "offRrpPct": 20
+        "offRrpPct": 20,
+        "url": "https://www.sportsshoes.com/store/saucony-hurricane"
       },
       "priceHistory": [
         {
@@ -2187,7 +2189,8 @@ window.SHOES = {
         "readings": 1,
         "goodDeal": false,
         "lowestSeen": false,
-        "offRrpPct": 45
+        "offRrpPct": 45,
+        "url": "https://www.jdsports.co.uk/men/mens-footwear/collection/nike-vomero/brand/nike/sale/"
       },
       "priceHistory": [
         {
@@ -2300,7 +2303,8 @@ window.SHOES = {
         "readings": 1,
         "goodDeal": false,
         "lowestSeen": false,
-        "offRrpPct": 4
+        "offRrpPct": 4,
+        "url": "https://www.alpinetrek.co.uk/saucony-endorphin-speed-6-running-shoes/"
       },
       "priceHistory": [
         {
@@ -2421,7 +2425,8 @@ window.SHOES = {
         "readings": 1,
         "goodDeal": false,
         "lowestSeen": false,
-        "offRrpPct": 0
+        "offRrpPct": 0,
+        "url": "https://www.runweekly.com/adidas-adizero-evo-sl-2-launches/"
       },
       "priceHistory": [
         {
@@ -2538,7 +2543,8 @@ window.SHOES = {
         "readings": 1,
         "goodDeal": false,
         "lowestSeen": false,
-        "offRrpPct": 31
+        "offRrpPct": 31,
+        "url": "https://www.cotswoldoutdoor.com/p/saucony-mens-endorphin-azura-shoes-C22AGA0306.html"
       },
       "priceHistory": [
         {
@@ -2655,7 +2661,8 @@ window.SHOES = {
         "readings": 3,
         "goodDeal": false,
         "lowestSeen": true,
-        "offRrpPct": 41
+        "offRrpPct": 41,
+        "url": "https://www.sportsshoes.com/store/adidas-hyperboost-edge"
       },
       "priceHistory": [
         {
@@ -2787,7 +2794,8 @@ window.SHOES = {
         "readings": 1,
         "goodDeal": false,
         "lowestSeen": false,
-        "offRrpPct": 10
+        "offRrpPct": 10,
+        "url": "https://startfitness.co.uk/products/asics-megablast-running-shoes-blue"
       },
       "priceHistory": [
         {
@@ -3019,7 +3027,8 @@ window.SHOES = {
         "readings": 2,
         "goodDeal": false,
         "lowestSeen": false,
-        "offRrpPct": 0
+        "offRrpPct": 0,
+        "url": "https://www.adidas.co.uk/adizero-adios-pro-5-shoes/KJ7039.html"
       },
       "priceHistory": [
         {
@@ -3138,7 +3147,8 @@ window.SHOES = {
         "readings": 2,
         "goodDeal": false,
         "lowestSeen": false,
-        "offRrpPct": 32
+        "offRrpPct": 32,
+        "url": "https://www.runnorthwest.co.uk/products/hoka-cielo-x1-3-0-alabaster-yellow-gold-ss26"
       },
       "priceHistory": [
         {

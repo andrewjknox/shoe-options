@@ -18,6 +18,14 @@ public class PriceAndPipelineTests
     }
 
     [Fact]
+    public void Buy_link_is_the_current_readings_url()
+    {
+        var s = Prices.Stats(F.Shoe("x"), [R("2027-02-20", 150) with { Url = "https://a" }, R("2027-02-20", 140, "q") with { Url = "https://q" }], B, Today);
+        Assert.Equal("https://q", s.Url);
+        Assert.Null(Prices.Stats(F.Shoe("x"), [R("2027-02-20", 150)], B, Today).Url);
+    }
+
+    [Fact]
     public void Good_deal_is_20_percent_under_the_90_day_median()
     {
         var hist = new[] { R("2027-01-10", 180), R("2027-01-20", 180), R("2027-02-01", 180) };
