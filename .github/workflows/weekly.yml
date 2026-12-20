@@ -1,0 +1,46 @@
+# Weekly chart: test the engine, take this week's snapshot, commit, deploy.
+# Monday 06:00 UTC, so the chart week is the new ISO week. Also on data/ pushes
+# (rebuilds the current week's snapshot in place) and by hand.
+name: weekly
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  push:
+    branches: [main]
+    paths: ["data/catalogue.json", "data/config.json", "data/prices.json", "pipeline/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: weekly
+  cancel-in-progress: false
+
+jobs:
+  chart:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Test
+        run: dotnet test pipeline/ShoeRank.sln --nologo
+      - name: Build the chart
+        run: dotnet run --project pipeline/ShoeRank.Cli -c Release
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/snapshots site/data.js
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          week=$(ls data/snapshots | sort | tail -1 | sed 's/.json//')
+          git commit -m "chart: $week"
+          git push
+  deploy:
+    needs: chart
+    uses: ./.github/workflows/pages.yml

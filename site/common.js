@@ -1,0 +1,119 @@
+// Shared helpers, header, ticker and footer. Data comes from data.js (window.SHOES),
+// written by the C# pipeline. Nothing here scores anything: it only displays.
+const D = window.SHOES;
+const CATS = D.categories;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const gbp = v => v == null ? "£?" : "£" + (Number.isInteger(v) ? v : v.toFixed(2));
+const shoeOf = id => D.shoes[id];
+const link = id => `shoe.html?id=${encodeURIComponent(id)}`;
+const weekNo = w => w ? +w.split("-W")[1] : null;
+const fmtDate = iso => new Date(iso + "T12:00:00").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" });
+const shortDate = iso => new Date(iso + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+const CHEM = { ATPU: "A-TPU", ETPU: "eTPU" };
+const chem = c => CHEM[c] || c;
+
+const PARTS = {
+  sa:         { label: "Forefoot SA",   fmt: v => `${v} SA` },
+  energy:     { label: "Energy return", fmt: v => `${v}%` },
+  weight:     { label: "Weight",        fmt: v => `${v} g` },
+  stability:  { label: "Stability",     fmt: v => `${v}` },
+  durability: { label: "Durability",    fmt: v => `${v}/5` },
+  rocker:     { label: "Rocker",        fmt: v => `${v} cm²` },
+  price:      { label: "Price",         fmt: v => gbp(v) },
+};
+
+const BADGES = {
+  "good-deal":         ["deal", "Good deal", `At least ${D.badges.goodDealBelowMedianPct}% under its ${D.badges.medianWindowDays}-day median`],
+  "lowest-seen":       ["low", "Lowest seen", "All-time low in the stored price history"],
+  "rrp-assumed":       ["gap", "RRP, no reading", "No price reading yet: scored at its UK RRP"],
+  "no-price":          ["alert", "No UK price", "No UK price logged: scored as if £220+ until one is"],
+  "data-gaps":         ["gap", "Data gaps", "Some lab numbers are missing: those parts are left out and the rest re-weighted"],
+  "unverified":        ["gap", "Rule unverified", "A hard rule couldn't be checked yet (missing lab number)"],
+  "stability-warning": ["warn", "Stability warning", `RunRepeat stability under ${D.rules.unstableBelow}`],
+};
+const badge = code => { const [cls, txt, tip] = BADGES[code] || ["gap", code, ""]; return `<span class="badge ${cls}" title="${esc(tip)}">${esc(txt)}</span>`; };
+const favBadge = s => s.favourite ? `<span class="badge fav" title="${esc(s.favourite)}">♥ ${s.favourite.startsWith("Lightstrike") ? "Fav foam" : "Fav line"}</span>` : "";
+
+const mainFoam = s => s.foam.filter(f => f.role === "main").map(f => `${f.name} · ${chem(f.chemistry)}`).join(" + ")
+  + s.foam.filter(f => f.role !== "main").map(f => ` + ${f.name} (${chem(f.chemistry)} ${f.role})`).join("");
+
+function chip(e) {
+  if (!e.move) return "";
+  return `<span class="chip ${e.moveKind}" title="${e.moveKind === "new" ? "Not in the previous top " + D.chartSize : e.moveKind === "re" ? "Back after dropping out" : ""}">${esc(e.move)}</span>`;
+}
+
+// ---- Header, ticker, footer ------------------------------------------------
+(function chrome() {
+  const here = location.pathname.split("/").pop() || "index.html";
+  const nav = [["index.html", "Charts"], ...CATS.map(c => [`${c.key}.html`, c.label]), null, ["excluded.html", "Excluded"], ["rules.html", "Rules"]];
+  const head = document.createElement("header");
+  head.innerHTML = `
+    <a class="skip" href="#main">Skip to the chart</a>
+    <div class="top"><div class="wrap">
+      <a class="brand" href="index.html">The <span>Rotation</span></a>
+      <nav class="nav" aria-label="Pages">${nav.map(n => n ? `<a href="${n[0]}"${n[0] === here ? ' aria-current="page"' : ""}>${n[1]}</a>` : '<span class="sep" aria-hidden="true"></span>').join("")}</nav>
+    </div></div>
+    <div class="ticker" role="note"><div class="wrap">
+      <span>Chart week <b>${weekNo(D.week)}</b> · ${D.week.slice(0, 4)}</span>
+      <span>Published <b>${esc(fmtDate(D.generated))}</b></span>
+      <span>${D.previousWeek ? `Previous chart <b>W${weekNo(D.previousWeek)}</b>` : "<b>First chart</b>: every entry is new"}</span>
+      <span>Runner <b>${D.runner.weightKg} kg · ${D.runner.heightCm} cm · ${esc(D.runner.strike)}</b></span>
+      <span>Road shoes · <b>UK prices${D.runner.shoeSizeUk ? ` · size ${D.runner.shoeSizeUk}` : ""}</b></span>
+    </div></div>`;
+  document.body.prepend(head);
+  const foot = document.createElement("footer");
+  foot.className = "foot-bar";
+  foot.innerHTML = `<div class="wrap"><span>Lab data: RunRepeat · Prices: UK retailers</span><span>Built ${esc(D.generated)} · ${D.weeks.length} chart${D.weeks.length === 1 ? "" : "s"} on file</span></div>`;
+  document.body.append(foot);
+})();
+
+// ---- History chart (one series, ink only) -----------------------------------
+// points: [{ x: "YYYY-MM-DD" | week index, y, tip }]. invert: rank charts (1 at the top).
+function historyChart(el, points, { invert = false, yMin, yMax, refs = [], yFmt = v => v, xFmt = v => v, height = 220 } = {}) {
+  if (!points.length) { el.innerHTML = `<p class="empty">No history yet</p>`; return; }
+  const W = Math.max(320, Math.round(el.clientWidth || 640)), H = height, m = { t: 18, r: 18, b: 30, l: 46 };
+  const xs = points.map(p => p.t);
+  let x0 = Math.min(...xs), x1 = Math.max(...xs);
+  if (x0 === x1) { x0 -= 1; x1 += 1; }
+  const ys = points.map(p => p.y).concat(refs.map(r => r.y));
+  let lo = yMin ?? Math.min(...ys), hi = yMax ?? Math.max(...ys);
+  if (lo === hi) { lo -= 10; hi += 10; }
+  const pad = (hi - lo) * 0.08;
+  if (yMin == null) lo -= pad; if (yMax == null) hi += pad;
+  const X = t => m.l + (t - x0) / (x1 - x0) * (W - m.l - m.r);
+  const Y = v => invert ? m.t + (v - lo) / (hi - lo) * (H - m.t - m.b) : H - m.b - (v - lo) / (hi - lo) * (H - m.t - m.b);
+  const ticks = invert ? Array.from({ length: hi - lo + 1 }, (_, i) => lo + i) : niceTicks(lo, hi, 4);
+  const path = points.map((p, i) => `${i ? "L" : "M"}${X(p.t).toFixed(1)},${Y(p.y).toFixed(1)}`).join("");
+  const step = !invert; // prices hold until the next reading: draw as steps
+  const stepPath = step ? points.map((p, i) => i ? `H${X(p.t).toFixed(1)}V${Y(p.y).toFixed(1)}` : `M${X(p.t).toFixed(1)},${Y(p.y).toFixed(1)}`).join("") : path;
+  el.classList.add("hist");
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(el.dataset.label || "History")}">
+    <g class="grid">${ticks.map(v => `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}"/>`).join("")}</g>
+    <g class="axis">${ticks.map(v => `<text x="${m.l - 8}" y="${Y(v) + 4}" text-anchor="end">${esc(yFmt(v))}</text>`).join("")}
+      <text x="${X(points[0].t)}" y="${H - 8}" text-anchor="${points.length > 1 ? "start" : "middle"}">${esc(xFmt(points[0]))}</text>
+      ${points.length > 1 ? `<text x="${X(points.at(-1).t)}" y="${H - 8}" text-anchor="end">${esc(xFmt(points.at(-1)))}</text>` : ""}</g>
+    ${refs.map(r => `<line class="ref" x1="${m.l}" x2="${W - m.r}" y1="${Y(r.y)}" y2="${Y(r.y)}"/><text class="ref-l" x="${W - m.r}" y="${Y(r.y) - 6}" text-anchor="end">${esc(r.label)}</text>`).join("")}
+    <path class="line" d="${stepPath}"/>
+    ${points.map(p => `<circle class="dot" r="5" cx="${X(p.t)}" cy="${Y(p.y)}"/>`).join("")}
+    <line class="cross" y1="${m.t}" y2="${H - m.b}" x1="0" x2="0" visibility="hidden"/>
+    <rect class="hit" x="${m.l}" y="0" width="${W - m.l - m.r}" height="${H}"/>
+  </svg><div class="tip" hidden></div>`;
+  const svg = el.querySelector("svg"), tip = el.querySelector(".tip"), cross = el.querySelector(".cross");
+  const show = clientX => {
+    const r = svg.getBoundingClientRect(), sx = (clientX - r.left) / r.width * W;
+    const p = points.reduce((a, b) => Math.abs(X(b.t) - sx) < Math.abs(X(a.t) - sx) ? b : a);
+    cross.setAttribute("x1", X(p.t)); cross.setAttribute("x2", X(p.t)); cross.setAttribute("visibility", "visible");
+    tip.hidden = false; tip.innerHTML = p.tip;
+    tip.style.left = `${X(p.t) / W * r.width}px`; tip.style.top = `${Y(p.y) / H * r.height}px`;
+  };
+  const hide = () => { tip.hidden = true; cross.setAttribute("visibility", "hidden"); };
+  svg.addEventListener("pointermove", e => show(e.clientX));
+  svg.addEventListener("pointerleave", hide);
+}
+function niceTicks(lo, hi, n) {
+  const raw = (hi - lo) / n, mag = 10 ** Math.floor(Math.log10(raw));
+  const step = [1, 2, 5, 10].map(s => s * mag).find(s => s >= raw);
+  const out = [];
+  for (let v = Math.ceil(lo / step) * step; v <= hi; v += step) out.push(+v.toFixed(6));
+  return out;
+}

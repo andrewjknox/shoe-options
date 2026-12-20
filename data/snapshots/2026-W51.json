@@ -1,0 +1,176 @@
+{
+  "week": "2026-W51",
+  "date": "2026-12-20",
+  "charts": {
+    "easy": [
+      {
+        "shoe": "adidas-hyperboost-edge",
+        "pos": 1,
+        "score": 65.7,
+        "price": 135.84
+      },
+      {
+        "shoe": "asics-megablast",
+        "pos": 2,
+        "score": 65.5,
+        "price": 188.9
+      },
+      {
+        "shoe": "saucony-triumph-24",
+        "pos": 3,
+        "score": 65.3,
+        "price": 130.99
+      },
+      {
+        "shoe": "saucony-hurricane-26",
+        "pos": 4,
+        "score": 59.1,
+        "price": 135.99
+      },
+      {
+        "shoe": "saucony-endorphin-azura",
+        "pos": 5,
+        "score": 54.3,
+        "price": 96.89
+      },
+      {
+        "shoe": "adidas-adizero-evo-sl-2",
+        "pos": 6,
+        "score": 44.2,
+        "price": 129.99
+      },
+      {
+        "shoe": "nike-vomero-plus",
+        "pos": 7,
+        "score": 42.9,
+        "price": 90
+      },
+      {
+        "shoe": "saucony-endorphin-speed-6",
+        "pos": 8,
+        "score": 42.8,
+        "price": 171.95
+      }
+    ],
+    "tempo": [
+      {
+        "shoe": "adidas-hyperboost-edge",
+        "pos": 1,
+        "score": 54.4,
+        "price": 135.84
+      },
+      {
+        "shoe": "asics-megablast",
+        "pos": 2,
+        "score": 53.4,
+        "price": 188.9
+      },
+      {
+        "shoe": "adidas-adizero-evo-sl-2",
+        "pos": 3,
+        "score": 47.6,
+        "price": 129.99
+      },
+      {
+        "shoe": "saucony-endorphin-azura",
+        "pos": 4,
+        "score": 47,
+        "price": 96.89
+      },
+      {
+        "shoe": "adidas-adizero-adios-pro-5",
+        "pos": 5,
+        "score": 46.3,
+        "price": 220
+      },
+      {
+        "shoe": "hoka-cielo-x1-3",
+        "pos": 6,
+        "score": 38.1,
+        "price": 169.99
+      },
+      {
+        "shoe": "saucony-endorphin-speed-6",
+        "pos": 7,
+        "score": 37.3,
+        "price": 171.95
+      }
+    ],
+    "race": [
+      {
+        "shoe": "asics-megablast",
+        "pos": 1,
+        "score": 59.4,
+        "price": 188.9
+      },
+      {
+        "shoe": "adidas-adizero-adios-pro-5",
+        "pos": 2,
+        "score": 53.1,
+        "price": 220
+      },
+      {
+        "shoe": "saucony-endorphin-speed-6",
+        "pos": 3,
+        "score": 41.8,
+        "price": 171.95
+      },
+      {
+        "shoe": "hoka-cielo-x1-3",
+        "pos": 4,
+        "score": 35.4,
+        "price": 169.99
+      }
+    ],
+    "long": [
+      {
+        "shoe": "adidas-hyperboost-edge",
+        "pos": 1,
+        "score": 73.1,
+        "price": 135.84
+      },
+      {
+        "shoe": "asics-megablast",
+        "pos": 2,
+        "score": 63.7,
+        "price": 188.9
+      },
+      {
+        "shoe": "saucony-triumph-24",
+        "pos": 3,
+        "score": 58.3,
+        "price": 130.99
+      },
+      {
+        "shoe": "adidas-adizero-evo-sl-2",
+        "pos": 4,
+        "score": 58.1,
+        "price": 129.99
+      },
+      {
+        "shoe": "saucony-endorphin-speed-6",
+        "pos": 5,
+        "score": 50.9,
+        "price": 171.95
+      },
+      {
+        "shoe": "saucony-endorphin-azura",
+        "pos": 6,
+        "score": 50.3,
+        "price": 96.89
+      },
+      {
+        "shoe": "saucony-hurricane-26",
+        "pos": 7,
+        "score": 48.9,
+        "price": 135.99
+      },
+      {
+        "shoe": "nike-vomero-plus",
+        "pos": 8,
+        "score": 33.4,
+        "price": 90
+      }
+    ]
+  }
+}

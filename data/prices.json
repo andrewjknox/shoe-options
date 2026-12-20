@@ -1,0 +1,135 @@
+{
+  "_about": "Append-only UK price readings, one per retailer per check. Never delete a reading: history drives the deal badges. size = UK size checked (null = not recorded).",
+  "readings": [
+    {
+      "shoe": "adidas-hyperboost-edge",
+      "date": "2026-12-19",
+      "gbp": 103.0,
+      "retailer": "handover research",
+      "size": null,
+      "note": "Lowest UK price seen in the 19-20 Dec research pass; source not recorded"
+    },
+    {
+      "shoe": "saucony-endorphin-elite-3",
+      "date": "2026-12-19",
+      "gbp": 209.0,
+      "retailer": "handover research",
+      "size": null,
+      "note": "Lowest UK price seen in the 19-20 Dec research pass; source not recorded"
+    },
+    {
+      "shoe": "adidas-adizero-adios-pro-5",
+      "date": "2026-12-19",
+      "gbp": 198.0,
+      "retailer": "handover research",
+      "size": null,
+      "note": "Lowest UK price seen in the 19-20 Dec research pass; source not recorded"
+    },
+    {
+      "shoe": "hoka-cielo-x1-3",
+      "date": "2026-12-19",
+      "gbp": 149.99,
+      "retailer": "handover research",
+      "size": null,
+      "note": "Lowest UK price seen in the 19-20 Dec research pass; source not recorded"
+    },
+    {
+      "shoe": "adidas-adizero-adios-pro-4",
+      "date": "2026-12-19",
+      "gbp": 143.0,
+      "retailer": "handover research",
+      "size": null,
+      "note": "Lowest UK price seen in the 19-20 Dec research pass; source not recorded"
+    },
+    {
+      "shoe": "adidas-hyperboost-edge",
+      "date": "2026-12-20",
+      "gbp": 135.84,
+      "retailer": "PriceSpy UK",
+      "size": null,
+      "url": "https://pricespy.co.uk/product.php?p=16326061",
+      "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "saucony-triumph-24",
+      "date": "2026-12-20",
+      "gbp": 130.99,
+      "retailer": "PriceSpy UK",
+      "size": null,
+      "url": "https://pricespy.co.uk/product.php?p=16620197",
+      "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "saucony-hurricane-26",
+      "date": "2026-12-20",
+      "gbp": 135.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/store/saucony-hurricane",
+      "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "nike-vomero-plus",
+      "date": "2026-12-20",
+      "gbp": 90.0,
+      "retailer": "JD Sports",
+      "size": null,
+      "url": "https://www.jdsports.co.uk/men/mens-footwear/collection/nike-vomero/brand/nike/sale/",
+      "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "saucony-endorphin-speed-6",
+      "date": "2026-12-20",
+      "gbp": 171.95,
+      "retailer": "Alpinetrek",
+      "size": null,
+      "url": "https://www.alpinetrek.co.uk/saucony-endorphin-speed-6-running-shoes/",
+      "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "adidas-adizero-evo-sl-2",
+      "date": "2026-12-20",
+      "gbp": 129.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.runweekly.com/adidas-adizero-evo-sl-2-launches/",
+      "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "saucony-endorphin-azura",
+      "date": "2026-12-20",
+      "gbp": 96.89,
+      "retailer": "Cotswold Outdoor",
+      "size": null,
+      "url": "https://www.cotswoldoutdoor.com/p/saucony-mens-endorphin-azura-shoes-C22AGA0306.html",
+      "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "asics-megablast",
+      "date": "2026-12-20",
+      "gbp": 188.9,
+      "retailer": "Start Fitness",
+      "size": null,
+      "url": "https://startfitness.co.uk/products/asics-megablast-running-shoes-blue",
+      "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "adidas-adizero-adios-pro-5",
+      "date": "2026-12-20",
+      "gbp": 220.0,
+      "retailer": "adidas UK",
+      "size": null,
+      "url": "https://www.adidas.co.uk/adizero-adios-pro-5-shoes/KJ7039.html",
+      "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "hoka-cielo-x1-3",
+      "date": "2026-12-20",
+      "gbp": 169.99,
+      "retailer": "Run Northwest",
+      "size": null,
+      "url": "https://www.runnorthwest.co.uk/products/hoka-cielo-x1-3-0-alabaster-yellow-gold-ss26",
+      "note": "Search listing, capture date unknown; UK 12 stock not confirmed"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "_about": "Scoring weights and thresholds. Tune here; no code changes needed. Weights per category need not sum to 100: parts with missing data are dropped and the rest re-weighted. minFit: the RunRepeat sub-score (daily/tempo/race) a shoe needs to be scored in that chart; rules.minCategoryFit is the fallback.",
+  "runner": {
+    "weightKg": 93,
+    "heightCm": 191,
+    "strike": "midfoot / forefoot",
+    "market": "UK",
+    "shoeSizeUk": 12
+  },
+  "categories": {
+    "easy": {
+      "label": "Easy",
+      "blurb": "Daily miles. Cushion first, at a price you'd pay for a workhorse.",
+      "fit": "daily",
+      "minFit": 80,
+      "price": "training",
+      "weights": {
+        "sa": 35,
+        "energy": 10,
+        "weight": 10,
+        "stability": 15,
+        "durability": 10,
+        "rocker": 0,
+        "price": 20
+      }
+    },
+    "tempo": {
+      "label": "Tempo",
+      "blurb": "Threshold and intervals. Bounce and a lighter shoe.",
+      "fit": "tempo",
+      "minFit": 85,
+      "price": "training",
+      "weights": {
+        "sa": 25,
+        "energy": 25,
+        "weight": 15,
+        "stability": 10,
+        "durability": 0,
+        "rocker": 0,
+        "price": 25
+      }
+    },
+    "race": {
+      "label": "Race",
+      "blurb": "Race day. Maximum return, stable enough for 93 kg late in a marathon.",
+      "fit": "race",
+      "minFit": 85,
+      "price": "race",
+      "weights": {
+        "sa": 20,
+        "energy": 30,
+        "weight": 15,
+        "stability": 15,
+        "durability": 0,
+        "rocker": 0,
+        "price": 20
+      }
+    },
+    "long": {
+      "label": "Long",
+      "blurb": "Long runs. Forefoot cushion, a rocker that rolls you on, low weight.",
+      "fit": "daily",
+      "minFit": 80,
+      "price": "training",
+      "weights": {
+        "sa": 30,
+        "energy": 15,
+        "weight": 15,
+        "stability": 5,
+        "durability": 5,
+        "rocker": 15,
+        "price": 15
+      }
+    }
+  },
+  "priceScales": {
+    "training": {
+      "best": 100,
+      "worst": 220
+    },
+    "race": {
+      "best": 120,
+      "worst": 250
+    }
+  },
+  "missingPriceScore": 0,
+  "rules": {
+    "allowedMainFoams": [
+      "PEBA",
+      "TPEE",
+      "ATPU"
+    ],
+    "bannedLayerFoams": [
+      "EVA",
+      "TPU",
+      "ETPU"
+    ],
+    "allowedFrameFoams": [
+      "EVA"
+    ],
+    "minForefootSa": 120,
+    "veryUnstableBelow": 25,
+    "unstableBelow": 40,
+    "minCategoryFit": 70
+  },
+  "badges": {
+    "goodDealBelowMedianPct": 20,
+    "medianWindowDays": 90,
+    "lowestSeenMinReadings": 2
+  },
+  "bigMovePlaces": 2,
+  "chartSize": 5
+}

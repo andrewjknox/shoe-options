@@ -1,0 +1,676 @@
+{
+  "_about": "Hand-maintained shoe catalogue. Lab numbers are RunRepeat's (individual review pages). null = not yet confirmed. Foam chemistry: PEBA, TPEE, ATPU (aliphatic TPU), EVA, TPU, ETPU, Unknown. Foam role: main (the foam under the foot), layer (any other stacked layer), frame (cradle/sidewall around the main foam). Durability ratings are 0-5. lab.forefootRockerAreaCm2 is RunRepeat's measured forefoot rocker area (bigger = more rocker).",
+  "seededOn": "2026-12-20",
+  "shoes": [
+    {
+      "id": "saucony-triumph-24",
+      "brand": "Saucony",
+      "model": "Triumph 24",
+      "url": "https://runrepeat.com/saucony-triumph-24",
+      "categoryHints": [
+        "easy",
+        "long"
+      ],
+      "successorOf": "saucony-triumph-23",
+      "foam": [
+        {
+          "name": "incrediLUX",
+          "chemistry": "ATPU",
+          "role": "main",
+          "note": "RunRepeat: 'this A-TPU compound'"
+        }
+      ],
+      "lab": {
+        "weightG": 258,
+        "forefootSa": 138,
+        "forefootEnergyReturnPct": 78.5,
+        "overall": 92,
+        "daily": 94,
+        "tempo": 83,
+        "race": 68,
+        "stability": 80,
+        "heelSa": 152,
+        "heelStackMm": 41.6,
+        "forefootStackMm": 33.6,
+        "forefootRockerAreaCm2": 8.7
+      },
+      "rrpGbp": 170,
+      "durability": {
+        "outsoleWearMm": 0.6,
+        "toebox": 3,
+        "heelPadding": 5
+      },
+      "labSource": "RunRepeat review, read 2026-12-20 (page dated Sep 20, 2026)",
+      "notes": [
+        "RunRepeat: 'Ideal for heavier runners'; slightly less stable than the Triumph 23."
+      ]
+    },
+    {
+      "id": "saucony-hurricane-26",
+      "brand": "Saucony",
+      "model": "Hurricane 26",
+      "categoryHints": [
+        "easy",
+        "long"
+      ],
+      "successorOf": "saucony-hurricane-25",
+      "foam": [
+        {
+          "name": "incrediLUX",
+          "chemistry": "ATPU",
+          "role": "main",
+          "note": "RunRepeat: 'incrediLUX (A-TPU)'"
+        },
+        {
+          "name": "PWRRUN frame",
+          "chemistry": "EVA",
+          "role": "frame",
+          "note": "RunRepeat: PWRRUN 'cradles the incrediLUX, mainly around the heel'"
+        }
+      ],
+      "lab": {
+        "weightG": 272,
+        "forefootSa": 132,
+        "forefootEnergyReturnPct": 76.2,
+        "overall": 91,
+        "daily": 93,
+        "tempo": 78,
+        "race": 54,
+        "stability": 88,
+        "heelSa": 145,
+        "heelStackMm": 38.3,
+        "forefootStackMm": 32.4,
+        "forefootRockerAreaCm2": 9.4
+      },
+      "favourite": "Successor to the Hurricane 25, a shoe you enjoy",
+      "url": "https://runrepeat.com/saucony-hurricane-26",
+      "durability": {
+        "outsoleWearMm": 0.6,
+        "toebox": 3,
+        "heelPadding": 5
+      },
+      "labSource": "RunRepeat review, read 2026-12-20 (page dated Sep 7, 2026)",
+      "rrpGbp": 170
+    },
+    {
+      "id": "nike-vomero-plus",
+      "brand": "Nike",
+      "model": "Vomero Plus",
+      "categoryHints": [
+        "easy"
+      ],
+      "foam": [
+        {
+          "name": "ZoomX",
+          "chemistry": "TPEE",
+          "role": "main",
+          "note": "RunRepeat: full ZoomX midsole, 'TPE-based foam (instead of Pebax)'"
+        }
+      ],
+      "lab": {
+        "stability": 79,
+        "overall": 91,
+        "daily": 90,
+        "tempo": 68,
+        "race": 49,
+        "weightG": 289,
+        "heelSa": 147,
+        "forefootSa": 131,
+        "forefootEnergyReturnPct": 68.8,
+        "heelStackMm": 42.3,
+        "forefootStackMm": 32.7,
+        "forefootRockerAreaCm2": 9.4
+      },
+      "url": "https://runrepeat.com/nike-vomero-plus",
+      "durability": {
+        "outsoleWearMm": 0.8,
+        "toebox": 3,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-20 (page dated Sep 11, 2025, updated Dec 10, 2026)",
+      "rrpGbp": 164.99,
+      "notes": [
+        "Heavy for its class at 289 g."
+      ]
+    },
+    {
+      "id": "saucony-endorphin-speed-6",
+      "brand": "Saucony",
+      "model": "Endorphin Speed 6",
+      "url": "https://runrepeat.com/saucony-endorphin-speed-6",
+      "categoryHints": [
+        "tempo",
+        "long"
+      ],
+      "successorOf": "saucony-endorphin-speed-5",
+      "foam": [
+        {
+          "name": "PWRRUN PBX",
+          "chemistry": "PEBA",
+          "role": "main",
+          "note": "RunRepeat: 'fused-bead PEBA', new lighter, softer formulation"
+        }
+      ],
+      "lab": {
+        "weightG": 238,
+        "forefootSa": 128,
+        "forefootEnergyReturnPct": 74.6,
+        "stability": 84,
+        "overall": 91,
+        "daily": 80,
+        "tempo": 91,
+        "race": 86,
+        "heelSa": 140,
+        "heelStackMm": 38.0,
+        "forefootStackMm": 32.2,
+        "forefootRockerAreaCm2": 12.0
+      },
+      "durability": {
+        "outsoleWearMm": 0.9,
+        "toebox": 1,
+        "heelPadding": 5
+      },
+      "labSource": "RunRepeat review, read 2026-12-20 (page dated Nov 25, 2026)",
+      "rrpGbp": 180,
+      "notes": [
+        "Nylon plate, SpeedRoll rocker. Toebox durability 1/5."
+      ]
+    },
+    {
+      "id": "adidas-adizero-evo-sl-2",
+      "brand": "adidas",
+      "model": "Adizero EVO SL 2",
+      "url": "https://runrepeat.com/adidas-adizero-evo-sl-2",
+      "categoryHints": [
+        "tempo"
+      ],
+      "foam": [
+        {
+          "name": "Lightstrike Pro",
+          "chemistry": "ATPU",
+          "role": "main",
+          "note": "RunRepeat: adidas 'traded the original TPEE formulation for aliphatic TPU'"
+        }
+      ],
+      "lab": {
+        "overall": 91,
+        "daily": 91,
+        "tempo": 90,
+        "race": 83,
+        "stability": 79,
+        "weightG": 213,
+        "heelSa": 149,
+        "forefootSa": 124,
+        "forefootEnergyReturnPct": 75.4,
+        "heelStackMm": 37.8,
+        "forefootStackMm": 28.4,
+        "forefootRockerAreaCm2": 12.5
+      },
+      "favourite": "Lightstrike Pro: the foam you love for durability and rebound",
+      "durability": {
+        "outsoleWearMm": 0.3,
+        "toebox": 2,
+        "heelPadding": 1
+      },
+      "labSource": "RunRepeat review, read 2026-12-20 (page dated Dec 2, 2026)",
+      "rrpGbp": 130,
+      "notes": [
+        "Launched in the UK 1 Dec 2026 at £130. Heel stays narrow; heel padding durability 1/5."
+      ]
+    },
+    {
+      "id": "saucony-endorphin-azura",
+      "brand": "Saucony",
+      "model": "Endorphin Azura",
+      "url": "https://runrepeat.com/saucony-endorphin-azura",
+      "categoryHints": [
+        "tempo",
+        "easy"
+      ],
+      "foam": [
+        {
+          "name": "PWRRUN PB",
+          "chemistry": "PEBA",
+          "role": "main",
+          "note": "RunRepeat: 'a beaded Pebax material'"
+        }
+      ],
+      "lab": {
+        "weightG": 241,
+        "forefootSa": 122,
+        "forefootEnergyReturnPct": 74.7,
+        "stability": 90,
+        "overall": 91,
+        "daily": 92,
+        "tempo": 89,
+        "race": 74,
+        "heelSa": 137,
+        "heelStackMm": 40.7,
+        "forefootStackMm": 32.7,
+        "forefootRockerAreaCm2": 10.8
+      },
+      "durability": {
+        "outsoleWearMm": 0.5,
+        "toebox": 2,
+        "heelPadding": 5
+      },
+      "labSource": "RunRepeat review, read 2026-12-20 (page dated Mar 8, 2026, updated Dec 10, 2026)",
+      "rrpGbp": 140,
+      "notes": [
+        "RunRepeat: 'Stable as a table!'"
+      ]
+    },
+    {
+      "id": "adidas-hyperboost-edge",
+      "brand": "adidas",
+      "model": "Hyperboost Edge",
+      "url": "https://runrepeat.com/adidas-hyperboost-edge",
+      "categoryHints": [
+        "long",
+        "easy"
+      ],
+      "foam": [
+        {
+          "name": "Hyperboost Pro",
+          "chemistry": "PEBA",
+          "role": "main",
+          "note": "expanded PEBA, not original Boost (eTPU)"
+        }
+      ],
+      "lab": {
+        "weightG": 247,
+        "forefootSa": 145,
+        "stability": 75,
+        "overall": 83,
+        "daily": 82,
+        "tempo": 87,
+        "race": 78,
+        "forefootEnergyReturnPct": 72.8,
+        "heelSa": 154,
+        "heelStackMm": 44.6,
+        "forefootStackMm": 38.1,
+        "forefootRockerAreaCm2": 12.4
+      },
+      "rrpGbp": 170,
+      "durability": {
+        "outsoleWearMm": 0.6,
+        "toebox": 3,
+        "heelPadding": 5
+      },
+      "labSource": "RunRepeat review, read 2026-12-20 (page dated Mar 5, 2026, updated Jun 29, 2026)",
+      "notes": [
+        "UK RRP is £170 (adidas UK); the $200 is the US price. No plate."
+      ]
+    },
+    {
+      "id": "asics-megablast",
+      "brand": "ASICS",
+      "model": "Megablast",
+      "url": "https://runrepeat.com/asics-megablast",
+      "categoryHints": [
+        "tempo",
+        "long"
+      ],
+      "foam": [
+        {
+          "name": "FF Turbo²",
+          "chemistry": "ATPU",
+          "role": "main",
+          "note": "RunRepeat: single slab of FF Turbo², an A-TPU foam"
+        }
+      ],
+      "lab": {
+        "weightG": 218,
+        "forefootSa": 144,
+        "forefootEnergyReturnPct": 73.8,
+        "stability": 84,
+        "overall": 95,
+        "daily": 86,
+        "tempo": 95,
+        "race": 87,
+        "heelSa": 160,
+        "heelStackMm": 45.1,
+        "forefootStackMm": 35.2,
+        "forefootRockerAreaCm2": 9.9
+      },
+      "notes": [
+        "Passes every rule but is rarely discounted; the price score keeps it low until it drops."
+      ],
+      "durability": {
+        "outsoleWearMm": 0.9,
+        "toebox": 1,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-20 (page dated Oct 19, 2025, updated Dec 3, 2026)",
+      "rrpGbp": 210
+    },
+    {
+      "id": "saucony-endorphin-elite-3",
+      "brand": "Saucony",
+      "model": "Endorphin Elite 3",
+      "categoryHints": [
+        "race"
+      ],
+      "successorOf": "saucony-endorphin-elite-2",
+      "foam": [
+        {
+          "name": "IncrediRUN (two layers)",
+          "chemistry": "TPEE",
+          "role": "main"
+        }
+      ],
+      "lab": {
+        "weightG": 210,
+        "forefootSa": 131,
+        "forefootEnergyReturnPct": 81.0,
+        "overall": 92,
+        "daily": 28,
+        "tempo": 81,
+        "race": 95,
+        "stability": 33,
+        "heelSa": 160,
+        "heelStackMm": 39.8,
+        "forefootStackMm": 34.1,
+        "forefootRockerAreaCm2": 11.8
+      },
+      "rrpGbp": 300,
+      "url": "https://runrepeat.com/saucony-endorphin-elite-3",
+      "durability": {
+        "outsoleWearMm": 0.5,
+        "toebox": 1,
+        "heelPadding": 3
+      },
+      "labSource": "RunRepeat review, read 2026-12-20 (page dated Jul 20, 2026, updated Dec 3, 2026)",
+      "exclusion": {
+        "rule": "unstable",
+        "reason": "Stability 33; RunRepeat: 'still a very unstable ride'"
+      },
+      "notes": [
+        "RunRepeat rates it great for bigger runners over the marathon, but 'a highly unstable super shoe'. Excluded under rule 4; remove the exclusion to let it back into Race with a stability warning."
+      ]
+    },
+    {
+      "id": "adidas-adizero-adios-pro-5",
+      "brand": "adidas",
+      "model": "Adios Pro 5",
+      "url": "https://runrepeat.com/adidas-adizero-adios-pro-5",
+      "categoryHints": [
+        "race"
+      ],
+      "successorOf": "adidas-adizero-adios-pro-4",
+      "foam": [
+        {
+          "name": "Lightstrike Pro",
+          "chemistry": "ATPU",
+          "role": "main",
+          "note": "RunRepeat: 'The main foam (A-TPU)'"
+        },
+        {
+          "name": "PEBA top layer",
+          "chemistry": "PEBA",
+          "role": "layer",
+          "note": "RunRepeat: 'a second PEBA-based layer on top'"
+        }
+      ],
+      "lab": {
+        "weightG": 176,
+        "forefootSa": 126,
+        "forefootEnergyReturnPct": 80.4,
+        "stability": 61,
+        "overall": 91,
+        "daily": 40,
+        "tempo": 87,
+        "race": 94,
+        "heelSa": 149,
+        "heelStackMm": 35.6,
+        "forefootStackMm": 30.0,
+        "forefootRockerAreaCm2": 18.0
+      },
+      "rrpGbp": 220,
+      "durability": {
+        "outsoleWearMm": 1.1,
+        "toebox": 3,
+        "heelPadding": 3
+      },
+      "labSource": "RunRepeat review, read 2026-12-20 (page dated Oct 6, 2026)",
+      "notes": [
+        "No full-length plate: ENERGYRIM instead. Less stable than v3/v4; stable enough for a marathon on a forefoot landing.",
+        "Dec 2026 update adds LIGHTTRAXION rubber where the outsole wore out."
+      ]
+    },
+    {
+      "id": "hoka-cielo-x1-3",
+      "brand": "HOKA",
+      "model": "Cielo X1 3.0",
+      "categoryHints": [
+        "race"
+      ],
+      "foam": [
+        {
+          "name": "PEBA (two layers)",
+          "chemistry": "PEBA",
+          "role": "main",
+          "note": "RunRepeat: 'updated formulation of the PEBA foam', two layers, one formulation"
+        }
+      ],
+      "lab": {
+        "weightG": 193,
+        "forefootSa": 137,
+        "overall": 91,
+        "daily": 48,
+        "tempo": 87,
+        "race": 91,
+        "stability": 54,
+        "heelSa": 170,
+        "forefootEnergyReturnPct": 70.4,
+        "heelStackMm": 44.5,
+        "forefootStackMm": 31.1,
+        "forefootRockerAreaCm2": 18.7
+      },
+      "durability": {
+        "outsoleWearMm": 1.3,
+        "toebox": 1,
+        "heelPadding": 1
+      },
+      "rrpGbp": 250,
+      "notes": [
+        "Poor durability (toebox and heel padding 1/5, 1.3 mm outsole wear): race day only.",
+        "RunRepeat measured a 44.5 mm heel stack, over World Athletics' 40 mm limit (brand claims 38 mm)."
+      ],
+      "url": "https://runrepeat.com/hoka-cielo-x-1-3-0",
+      "labSource": "RunRepeat review, read 2026-12-20 (page dated Mar 5, 2026, updated Dec 3, 2026)"
+    },
+    {
+      "id": "adidas-adizero-adios-pro-4",
+      "brand": "adidas",
+      "model": "Adios Pro 4",
+      "url": "https://runrepeat.com/adidas-adizero-adios-pro-4",
+      "categoryHints": [
+        "race"
+      ],
+      "foam": [
+        {
+          "name": "Lightstrike Pro",
+          "chemistry": "TPEE",
+          "role": "main",
+          "note": "RunRepeat: 'supercritical TPEE'"
+        }
+      ],
+      "lab": {
+        "weightG": 200,
+        "forefootEnergyReturnPct": 80.3,
+        "stability": 68,
+        "overall": 93,
+        "daily": 45,
+        "tempo": 88,
+        "race": 93,
+        "heelSa": 142,
+        "forefootSa": 117,
+        "heelStackMm": 36.6,
+        "forefootStackMm": 28.5
+      },
+      "durability": {
+        "outsoleWearMm": 0.8,
+        "toebox": 1,
+        "heelPadding": 5,
+        "foam": 1
+      },
+      "rrpGbp": 220,
+      "notes": [
+        "Forefoot SA 117 from RunRepeat's energy-return guide (the review shows heel only).",
+        "Foam loses its bounce around 100 miles, per RunRepeat."
+      ],
+      "favourite": "Lightstrike Pro: the foam you love for durability and rebound",
+      "labSource": "RunRepeat review, read 2026-12-20 (page dated Jan 19, 2025, updated Oct 6, 2026)"
+    },
+    {
+      "id": "asics-superblast-3",
+      "brand": "ASICS",
+      "model": "Superblast 3",
+      "foam": [
+        {
+          "name": "A-TPU top layer",
+          "chemistry": "ATPU",
+          "role": "main"
+        },
+        {
+          "name": "FF Blast+ lower layer",
+          "chemistry": "EVA",
+          "role": "layer"
+        }
+      ],
+      "lab": {}
+    },
+    {
+      "id": "asics-novablast-6",
+      "brand": "ASICS",
+      "model": "Novablast 6",
+      "foam": [
+        {
+          "name": "EVA-based main foam",
+          "chemistry": "EVA",
+          "role": "main"
+        }
+      ],
+      "lab": {}
+    },
+    {
+      "id": "asics-gel-nimbus-28",
+      "brand": "ASICS",
+      "model": "Gel Nimbus 28",
+      "foam": [
+        {
+          "name": "EVA-based main foam",
+          "chemistry": "EVA",
+          "role": "main"
+        }
+      ],
+      "lab": {}
+    },
+    {
+      "id": "hoka-bondi-9",
+      "brand": "HOKA",
+      "model": "Bondi 9",
+      "foam": [
+        {
+          "name": "EVA main foam",
+          "chemistry": "EVA",
+          "role": "main"
+        }
+      ],
+      "lab": {}
+    },
+    {
+      "id": "saucony-triumph-23",
+      "brand": "Saucony",
+      "model": "Triumph 23",
+      "supersededBy": "saucony-triumph-24",
+      "foam": [],
+      "lab": {}
+    },
+    {
+      "id": "saucony-endorphin-speed-5",
+      "brand": "Saucony",
+      "model": "Endorphin Speed 5",
+      "supersededBy": "saucony-endorphin-speed-6",
+      "foam": [],
+      "lab": {}
+    },
+    {
+      "id": "saucony-endorphin-elite-2",
+      "brand": "Saucony",
+      "model": "Endorphin Elite 2",
+      "url": "https://runrepeat.com/saucony-endorphin-elite-2",
+      "supersededBy": "saucony-endorphin-elite-3",
+      "foam": [],
+      "lab": {
+        "stability": 20
+      },
+      "notes": [
+        "Went from £280 to about £139 after the Elite 3 launched: previous-generation race shoes drop 35–50%."
+      ]
+    },
+    {
+      "id": "nike-alphafly-4",
+      "brand": "Nike",
+      "model": "Alphafly 4",
+      "foam": [
+        {
+          "name": "ZoomX",
+          "chemistry": "PEBA",
+          "role": "main"
+        }
+      ],
+      "lab": {
+        "forefootSa": 117
+      },
+      "notes": [
+        "RunRepeat itself flags it as light on forefoot cushioning for heavier runners."
+      ]
+    },
+    {
+      "id": "asics-metaspeed-sky-tokyo",
+      "brand": "ASICS",
+      "model": "Metaspeed Sky Tokyo",
+      "foam": [],
+      "lab": {},
+      "exclusion": {
+        "rule": "unstable",
+        "reason": "Rated very unstable by RunRepeat"
+      }
+    },
+    {
+      "id": "asics-metaspeed-ray",
+      "brand": "ASICS",
+      "model": "Metaspeed Ray",
+      "foam": [],
+      "lab": {},
+      "exclusion": {
+        "rule": "unstable",
+        "reason": "Rated very unstable by RunRepeat"
+      }
+    },
+    {
+      "id": "nike-vaporfly-4",
+      "brand": "Nike",
+      "model": "Vaporfly 4",
+      "foam": [],
+      "lab": {},
+      "exclusion": {
+        "rule": "unstable",
+        "reason": "Narrow heel and midfoot, less suited to the marathon"
+      }
+    },
+    {
+      "id": "puma-deviate-nitro-elite-4",
+      "brand": "PUMA",
+      "model": "Deviate Nitro Elite 4",
+      "foam": [],
+      "lab": {},
+      "exclusion": {
+        "rule": "unstable",
+        "reason": "Narrow heel limits stability"
+      }
+    }
+  ]
+}

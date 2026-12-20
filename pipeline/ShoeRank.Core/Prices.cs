@@ -1,0 +1,39 @@
+namespace ShoeRank.Core;
+
+public sealed record PriceStats(
+    double? Current, string CurrentSource, DateOnly? CurrentDate, string? Retailer,
+    double? Lowest, double? Median, int Readings, bool GoodDeal, bool LowestSeen, double? OffRrpPct);
+
+public static class Prices
+{
+    /// <summary>
+    /// What the runner would pay now: the cheapest reading on the latest date checked.
+    /// With no readings, a UK RRP stands in (flagged), else the price is unknown.
+    /// </summary>
+    public static PriceStats Stats(Shoe shoe, IEnumerable<PriceReading> all, Badges badges, DateOnly today)
+    {
+        var mine = all.Where(r => r.Shoe == shoe.Id && r.Date <= today).OrderBy(r => r.Date).ToList();
+        if (mine.Count == 0)
+            return new(shoe.RrpGbp, shoe.RrpGbp is null ? "unknown" : "rrp", null, null,
+                       null, null, 0, false, false, shoe.RrpGbp is null ? null : 0);
+
+        var lastDate = mine[^1].Date;
+        var current = mine.Where(r => r.Date == lastDate).MinBy(r => r.Gbp)!;
+        var window = mine.Where(r => r.Date > today.AddDays(-badges.MedianWindowDays)).Select(r => r.Gbp).ToList();
+        var median = Median(window);
+        var lowest = mine.Min(r => r.Gbp);
+
+        var goodDeal = median is { } m && current.Gbp <= m * (1 - badges.GoodDealBelowMedianPct / 100);
+        var lowestSeen = mine.Count >= badges.LowestSeenMinReadings && current.Gbp <= lowest;
+        double? offRrp = shoe.RrpGbp is { } rrp && rrp > 0 ? Math.Round((rrp - current.Gbp) / rrp * 100) : null;
+
+        return new(current.Gbp, "reading", current.Date, current.Retailer, lowest, median, mine.Count, goodDeal, lowestSeen, offRrp);
+    }
+
+    public static double? Median(IReadOnlyList<double> xs)
+    {
+        if (xs.Count == 0) return null;
+        var s = xs.Order().ToArray();
+        return s.Length % 2 == 1 ? s[s.Length / 2] : (s[s.Length / 2 - 1] + s[s.Length / 2]) / 2;
+    }
+}

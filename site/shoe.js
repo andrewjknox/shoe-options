@@ -1,0 +1,129 @@
+// One shoe: placings, hard-rule checks, foam stack, lab numbers, price and rank history.
+(function () {
+  const id = new URLSearchParams(location.search).get("id");
+  const v = shoeOf(id);
+  const main = document.getElementById("main");
+  if (!v) { main.innerHTML = `<section class="hero"><div class="wrap"><h1 class="title">Not<br><span class="out">found</span></h1><p class="lede">No shoe called “${esc(id)}”. <a href="index.html">Back to the charts</a>.</p></div></section>`; return; }
+  const s = v.shoe, p = v.price, L = s.lab;
+  document.title = `${s.brand} ${s.model} · The Rotation`;
+  const RULE = { foam: "Main foam", layers: "Layers", stability: "Stability", "forefoot-sa": "Forefoot SA", superseded: "Superseded", manual: "Manual" };
+
+  const placings = CATS.map(c => {
+    const e = c.ranking.find(r => r.shoe === id);
+    const charted = e && e.pos <= D.chartSize;
+    const txt = v.excluded ? "Excluded" : e ? `${e.score.toFixed(1)} / 100 · of ${c.ranking.length}` : (v.notIn[c.key] || "Not scored");
+    return `<a class="placing${charted ? " charted" : ""}" href="${c.key}.html" style="text-decoration:none">
+      <div class="cat">${esc(c.label)}</div>
+      <div class="pp${e ? "" : " off"}">${e ? "#" + e.pos : "—"}</div>
+      <small>${esc(txt)}</small>
+      ${e && e.move && charted ? `<small style="margin-top:6px">${chip(e)} ${esc(e.reason || "")}</small>` : ""}
+    </a>`;
+  }).join("");
+
+  const tile = (val, unit, label, hi) => `<div class="tile${hi ? " hi" : ""}"><div class="v${val == null ? " na" : ""}">${val == null ? "—" : esc(val)}${val != null && unit ? `<small>${unit}</small>` : ""}</div><div class="l">${esc(label)}</div></div>`;
+  const saOk = L.forefootSa != null && L.forefootSa >= D.rules.minForefootSa;
+
+  main.innerHTML = `
+  <section class="hero"><div class="wrap">
+    <p class="eyebrow">${esc(s.brand)} · ${v.excluded ? "Excluded" : "Eligible"}</p>
+    <div class="hero-grid">
+      <h1 class="title" style="font-size:clamp(44px,8vw,120px);font-variation-settings:'wdth' 100">${esc(s.model)}</h1>
+      <div class="hero-facts">
+        <div>Now <b>${p.current == null ? "no UK price" : gbp(p.current)}</b>${p.currentSource === "rrp" ? " (RRP)" : ""}</div>
+        <div>RRP <b>${s.rrpGbp ? gbp(s.rrpGbp) : esc(s.rrpNote || "n/a")}</b></div>
+        ${s.url ? `<div><a href="${esc(s.url)}" rel="noopener">RunRepeat review ↗</a></div>` : ""}
+      </div>
+    </div>
+    <div class="badges" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:18px">${favBadge(s)}${p.goodDeal ? badge("good-deal") : ""}${p.lowestSeen ? badge("lowest-seen") : ""}</div>
+    ${s.favourite ? `<p class="note">${esc(s.favourite)}</p>` : ""}
+    ${(s.notes || []).map(n => `<p class="note">${esc(n)}</p>`).join("")}
+  </div></section>
+
+  <section class="sec" style="padding-top:0"><div class="wrap"><div class="placings">${placings}</div></div></section>
+
+  <section class="sec"><div class="wrap split">
+    <div>
+      <div class="sec-head"><h2>Hard rules</h2></div>
+      <ol class="checks">${v.checks.map(c => `<li><span class="stamp ${c.status}">${c.status === "unverified" ? "Unchecked" : c.status}</span><span class="rn">${esc(RULE[c.rule] || c.rule)}</span><span>${esc(c.detail)}</span></li>`).join("")}</ol>
+      ${v.excluded ? `<p class="note">Excluded shoes never enter a chart, whatever the price or lab numbers.</p>` : ""}
+    </div>
+    <div>
+      <div class="sec-head"><h2>Foam stack</h2></div>
+      ${s.foam.length ? `<div class="stack">
+        <div class="foot">Foot</div>
+        ${[...s.foam].sort((a, b) => order(a) - order(b)).map(f => {
+          const ok = f.role === "main" ? D.rules.allowedMainFoams.includes(f.chemistry)
+            : f.role === "frame" ? D.rules.allowedFrameFoams.includes(f.chemistry) || !D.rules.bannedLayerFoams.includes(f.chemistry)
+            : !D.rules.bannedLayerFoams.includes(f.chemistry);
+          return `<div class="layer ${f.role === "frame" ? "frame" : ok ? "ok" : "bad"}"><span><b>${esc(f.name)}</b><br>${esc(f.role)}${f.note ? " · " + esc(f.note) : ""}</span><span>${esc(chem(f.chemistry))}</span></div>`;
+        }).join("")}
+        <div class="sole" aria-hidden="true"></div><div class="foot">Road</div>
+      </div>` : `<p class="empty">Foam not recorded</p>`}
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap">
+    <div class="sec-head"><h2>Lab numbers</h2><p>${esc(s.labSource || "RunRepeat’s lab")}. A dash is a number not yet confirmed: it’s left out of the score, not guessed.</p></div>
+    <div class="tiles">
+      ${tile(L.forefootSa, "SA", `Forefoot shock absorption · floor ${D.rules.minForefootSa}`, saOk)}
+      ${tile(L.forefootEnergyReturnPct, "%", "Forefoot energy return")}
+      ${tile(L.weightG, "g", "Weight")}
+      ${tile(L.stability, "", "Stability score")}
+      ${tile(L.heelSa, "SA", "Heel shock absorption")}
+      ${tile(L.forefootStackMm, "mm", "Forefoot stack")}
+      ${tile(L.heelStackMm, "mm", "Heel stack")}
+      ${tile(L.daily, "", "Daily running")}
+      ${tile(L.tempo, "", "Tempo")}
+      ${tile(L.race, "", "Race")}
+      ${tile(L.forefootRockerAreaCm2, "cm²", "Forefoot rocker area")}
+      ${tile(s.durability.outsoleWearMm, "mm", "Outsole wear")}
+      ${tile(s.durability.toebox, "/5", "Toebox durability")}
+      ${tile(s.durability.heelPadding, "/5", "Heel padding durability")}
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap">
+    <div class="sec-head"><h2>Price history</h2><p>Every reading is kept: the history is what tells a real discount from the usual price.</p></div>
+    <div class="tiles" style="margin-bottom:24px">
+      ${tile(p.current != null ? gbp(p.current) : null, "", p.currentSource === "rrp" ? "Now (RRP, no reading)" : "Now", p.goodDeal || p.lowestSeen)}
+      ${tile(p.lowest != null ? gbp(p.lowest) : null, "", "Lowest seen")}
+      ${tile(p.median != null ? gbp(p.median) : null, "", `${D.badges.medianWindowDays}-day median`)}
+      ${tile(s.rrpGbp ? gbp(s.rrpGbp) : null, "", "UK RRP")}
+      ${tile(p.offRrpPct ? p.offRrpPct : null, "%", "Off RRP")}
+      ${tile(p.readings, "", "Readings")}
+    </div>
+    <div id="price-chart" data-label="Price history for ${esc(s.model)}"></div>
+    ${v.priceHistory.length ? `<div class="table-scroll" style="margin-top:20px"><table>
+      <thead><tr><th>Date</th><th>Retailer</th><th>Size</th><th class="num">Price</th><th>Note</th></tr></thead>
+      <tbody>${[...v.priceHistory].reverse().map(r => `<tr><td>${esc(r.date)}</td><td>${r.url ? `<a href="${esc(r.url)}" rel="noopener">${esc(r.retailer)}</a>` : esc(r.retailer)}</td><td>${esc(r.size ?? "—")}</td><td class="num">${gbp(r.gbp)}</td><td>${esc(r.note ?? "")}</td></tr>`).join("")}</tbody>
+    </table></div>` : ""}
+  </div></section>
+
+  <section class="sec"><div class="wrap">
+    <div class="sec-head"><h2>Chart history</h2><p>Its position each week, in every chart it has been scored in.</p></div>
+    <div class="split" id="rank-charts"></div>
+  </div></section>`;
+
+  function order(f) { return { layer: 0, main: 1, frame: 2 }[f.role] ?? 3; }
+
+  const toT = iso => new Date(iso + "T12:00:00").getTime() / 864e5;
+  const pc = document.getElementById("price-chart");
+  if (v.priceHistory.length) {
+    historyChart(pc, v.priceHistory.map(r => ({ t: toT(r.date), y: r.gbp, date: r.date, tip: `${esc(shortDate(r.date))} · <b>${gbp(r.gbp)}</b> · ${esc(r.retailer)}` })), {
+      yFmt: v => "£" + v, xFmt: p => shortDate(p.date),
+      refs: s.rrpGbp ? [{ y: s.rrpGbp, label: `RRP ${gbp(s.rrpGbp)}` }] : [],
+    });
+  } else pc.innerHTML = `<p class="empty">No price readings yet${p.currentSource === "rrp" ? " · scored at its UK RRP for now" : ""}</p>`;
+
+  const rc = document.getElementById("rank-charts");
+  const series = CATS.map(c => ({ c, pts: v.rankHistory[c.key] || [] })).filter(x => x.pts.length);
+  rc.innerHTML = series.length ? series.map(x => `<div><p class="eyebrow" style="margin-bottom:8px">${esc(x.c.label)}</p><div id="rank-${x.c.key}" data-label="${esc(x.c.label)} position by week"></div></div>`).join("")
+    : `<p class="empty">${v.excluded ? "Excluded: never charted" : "Not scored in any chart yet"}</p>`;
+  series.forEach(x => {
+    const maxPos = Math.max(D.chartSize, ...x.pts.map(p => p.pos));
+    historyChart(document.getElementById(`rank-${x.c.key}`), x.pts.map(p => ({ t: D.weeks.indexOf(p.week), y: p.pos, week: p.week, tip: `W${weekNo(p.week)} · <b>#${p.pos}</b> · ${p.score.toFixed(1)}` })), {
+      invert: true, yMin: 1, yMax: maxPos, yFmt: v => "#" + v, xFmt: p => "W" + weekNo(p.week), height: 180,
+      refs: maxPos > D.chartSize ? [{ y: D.chartSize + 0.5, label: `top ${D.chartSize}` }] : [],
+    });
+  });
+})();

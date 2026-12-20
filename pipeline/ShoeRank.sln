@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShoeRank.Cli", "ShoeRank.Cli\ShoeRank.Cli.csproj", "{394CACBB-6ED4-44D3-A303-96C760558D56}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShoeRank.Core", "ShoeRank.Core\ShoeRank.Core.csproj", "{AD99F7CC-F50D-460D-992D-AD91DDF19F5F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShoeRank.Tests", "ShoeRank.Tests\ShoeRank.Tests.csproj", "{4C8718E2-A178-4E5D-A199-000747451088}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{394CACBB-6ED4-44D3-A303-96C760558D56}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{394CACBB-6ED4-44D3-A303-96C760558D56}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{394CACBB-6ED4-44D3-A303-96C760558D56}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{394CACBB-6ED4-44D3-A303-96C760558D56}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AD99F7CC-F50D-460D-992D-AD91DDF19F5F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD99F7CC-F50D-460D-992D-AD91DDF19F5F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD99F7CC-F50D-460D-992D-AD91DDF19F5F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD99F7CC-F50D-460D-992D-AD91DDF19F5F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4C8718E2-A178-4E5D-A199-000747451088}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C8718E2-A178-4E5D-A199-000747451088}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C8718E2-A178-4E5D-A199-000747451088}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C8718E2-A178-4E5D-A199-000747451088}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
