@@ -77,7 +77,7 @@
 
   <section class="sec"><div class="wrap">
     <div class="sec-head"><h2>Lab numbers</h2><p>${esc(s.labSource || "RunRepeat’s lab")}. A dash is a number not yet confirmed: it’s left out of the score, not guessed.</p></div>
-    <div class="tiles">
+    <div class="tiles lab-t">
       ${tile(L.forefootSa, "SA", `Forefoot shock absorption · floor ${D.rules.minForefootSa}`, saOk)}
       ${tile(L.forefootEnergyReturnPct, "%", "Forefoot energy return")}
       ${tile(L.weightG, "g", "Weight")}
@@ -97,7 +97,7 @@
 
   <section class="sec"><div class="wrap">
     <div class="sec-head"><h2>Price history</h2><p>Every reading is kept: the history is what tells a real discount from the usual price.</p></div>
-    <div class="tiles" style="margin-bottom:24px">
+    <div class="tiles price-t" style="margin-bottom:24px">
       ${tile(money(p.current), "", p.currentSource === "rrp" ? "Now (RRP, no reading)" : "Now", p.goodDeal || p.lowestSeen)}
       ${tile(money(p.lowest), "", "Lowest seen")}
       ${tile(money(p.median), "", `${D.badges.medianWindowDays}-day median`)}
