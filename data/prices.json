@@ -265,6 +265,78 @@
       "size": null,
       "url": "https://www.sportsshoes.com/store/adidas-adizero-evo-sl",
       "note": "SportsShoes listing page; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "saucony-endorphin-speed-6",
+      "date": "2026-12-21",
+      "gbp": 171.95,
+      "retailer": "Alpinetrek",
+      "size": null,
+      "url": "https://www.alpinetrek.co.uk/saucony-endorphin-speed-6-running-shoes/",
+      "note": "Alpinetrek incl. duties and taxes; page says all items in stock, UK 12 not confirmed individually"
+    },
+    {
+      "shoe": "adidas-adizero-adios-pro-5",
+      "date": "2026-12-21",
+      "gbp": 219.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/adi19450/adizero-adios-pro-5-men's-running-shoes---ss27",
+      "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "asics-superblast-3",
+      "date": "2026-12-21",
+      "gbp": 119.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/asi16926/asics-superblast-3-running-shoes---aw26",
+      "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed; spec: mens, womens"
+    },
+    {
+      "shoe": "asics-novablast-6",
+      "date": "2026-12-21",
+      "gbp": 83.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/asi16930/asics-novablast-6-men's-running-shoes---aw26",
+      "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "asics-gel-nimbus-28",
+      "date": "2026-12-21",
+      "gbp": 107.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/asi16602/asics-gel-nimbus-28-men's-running-shoes---aw26",
+      "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "hoka-bondi-9",
+      "date": "2026-12-21",
+      "gbp": 95.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/hok3830/hoka-bondi-9-men's-running-shoes---aw26",
+      "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "nike-alphafly-4",
+      "date": "2026-12-21",
+      "gbp": 254.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/nik26799/nike-alphafly-4-men's-running-shoes---sp27",
+      "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "adidas-adizero-adios-pro-4",
+      "date": "2026-12-21",
+      "gbp": 131.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/adi19062/adidas-adizero-adios-pro-4-men's-running-shoes---aw26",
+      "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
     }
   ]
 }
