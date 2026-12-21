@@ -26,6 +26,14 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      # Cache-bust: point every page at styles.css?v=<sha>, data.js?v=<sha>, etc.,
+      # so phones pick up new CSS/JS on a normal refresh. Only the deployed copy
+      # changes; site/ in the repo keeps plain relative links.
+      - name: Version asset links
+        run: |
+          v=$(git rev-parse --short HEAD)
+          sed -i -E "s#(href|src)=\"([A-Za-z0-9_-]+\.(css|js))\"#\1=\"\2?v=$v\"#g" site/*.html
+          grep -hoE '(href|src)="[A-Za-z0-9_-]+\.(css|js)\?v=[^"]*"' site/*.html | sort | uniq -c
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
