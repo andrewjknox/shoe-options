@@ -48,8 +48,8 @@
       {
         "shoe": "saucony-endorphin-speed-6",
         "pos": 8,
-        "score": 41.5,
-        "price": 179.99
+        "score": 42.8,
+        "price": 171.95
       }
     ],
     "tempo": [
@@ -92,8 +92,8 @@
       {
         "shoe": "saucony-endorphin-speed-6",
         "pos": 7,
-        "score": 35.6,
-        "price": 179.99
+        "score": 37.3,
+        "price": 171.95
       }
     ],
     "race": [
@@ -112,8 +112,8 @@
       {
         "shoe": "saucony-endorphin-speed-6",
         "pos": 3,
-        "score": 40.6,
-        "price": 179.99
+        "score": 41.8,
+        "price": 171.95
       },
       {
         "shoe": "hoka-cielo-x1-3",
@@ -154,16 +154,16 @@
         "price": 101.99
       },
       {
-        "shoe": "saucony-endorphin-azura",
+        "shoe": "saucony-endorphin-speed-6",
         "pos": 6,
-        "score": 50.3,
-        "price": 96.89
+        "score": 50.9,
+        "price": 171.95
       },
       {
-        "shoe": "saucony-endorphin-speed-6",
+        "shoe": "saucony-endorphin-azura",
         "pos": 7,
-        "score": 49.9,
-        "price": 179.99
+        "score": 50.3,
+        "price": 96.89
       },
       {
         "shoe": "nike-vomero-plus",

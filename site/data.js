@@ -521,14 +521,16 @@ window.SHOES = {
         {
           "shoe": "saucony-endorphin-speed-6",
           "pos": 8,
-          "score": 41.5,
+          "score": 42.8,
           "coverage": 1,
-          "price": 179.99,
+          "price": 171.95,
           "priceSource": "reading",
           "target": {
             "forChart": 102
           },
-          "badges": [],
+          "badges": [
+            "lowest-seen"
+          ],
           "parts": [
             {
               "key": "sa",
@@ -574,8 +576,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "raw": 179.99,
-              "score": 33.34166666666666,
+              "raw": 171.95,
+              "score": 40.04166666666668,
               "weight": 20,
               "share": 0.2
             }
@@ -1001,14 +1003,16 @@ window.SHOES = {
         {
           "shoe": "saucony-endorphin-speed-6",
           "pos": 7,
-          "score": 35.6,
+          "score": 37.3,
           "coverage": 1,
-          "price": 179.99,
+          "price": 171.95,
           "priceSource": "reading",
           "target": {
             "forChart": 128
           },
-          "badges": [],
+          "badges": [
+            "lowest-seen"
+          ],
           "parts": [
             {
               "key": "sa",
@@ -1054,8 +1058,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "raw": 179.99,
-              "score": 33.34166666666666,
+              "raw": 171.95,
+              "score": 40.04166666666668,
               "weight": 25,
               "share": 0.25
             }
@@ -1217,14 +1221,16 @@ window.SHOES = {
         {
           "shoe": "saucony-endorphin-speed-6",
           "pos": 3,
-          "score": 40.6,
+          "score": 41.8,
           "coverage": 1,
-          "price": 179.99,
+          "price": 171.95,
           "priceSource": "reading",
           "move": "=",
           "moveKind": "same",
           "target": {},
-          "badges": [],
+          "badges": [
+            "lowest-seen"
+          ],
           "parts": [
             {
               "key": "sa",
@@ -1270,8 +1276,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "raw": 179.99,
-              "score": 53.85384615384615,
+              "raw": 171.95,
+              "score": 60.038461538461554,
               "weight": 20,
               "share": 0.2
             }
@@ -1696,8 +1702,74 @@ window.SHOES = {
           "fitSource": "RunRepeat daily 93"
         },
         {
-          "shoe": "saucony-endorphin-azura",
+          "shoe": "saucony-endorphin-speed-6",
           "pos": 6,
+          "score": 50.9,
+          "coverage": 1,
+          "price": 171.95,
+          "priceSource": "reading",
+          "target": {
+            "forChart": 153
+          },
+          "badges": [
+            "lowest-seen"
+          ],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 128,
+              "score": 26.08695652173913,
+              "weight": 30,
+              "share": 0.3
+            },
+            {
+              "key": "energy",
+              "raw": 74.6,
+              "score": 59.79381443298964,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "weight",
+              "raw": 238,
+              "score": 67.10526315789474,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "stability",
+              "raw": 84,
+              "score": 60,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "durability",
+              "raw": 2,
+              "score": 40,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "rocker",
+              "raw": 12,
+              "score": 86.8421052631579,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "price",
+              "raw": 171.95,
+              "score": 40.04166666666668,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat daily 80"
+        },
+        {
+          "shoe": "saucony-endorphin-azura",
+          "pos": 7,
           "score": 50.3,
           "coverage": 1,
           "price": 96.89,
@@ -1756,70 +1828,6 @@ window.SHOES = {
             }
           ],
           "fitSource": "RunRepeat daily 92"
-        },
-        {
-          "shoe": "saucony-endorphin-speed-6",
-          "pos": 7,
-          "score": 49.9,
-          "coverage": 1,
-          "price": 179.99,
-          "priceSource": "reading",
-          "target": {
-            "forChart": 153
-          },
-          "badges": [],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 128,
-              "score": 26.08695652173913,
-              "weight": 30,
-              "share": 0.3
-            },
-            {
-              "key": "energy",
-              "raw": 74.6,
-              "score": 59.79381443298964,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "weight",
-              "raw": 238,
-              "score": 67.10526315789474,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "stability",
-              "raw": 84,
-              "score": 60,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "durability",
-              "raw": 2,
-              "score": 40,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "rocker",
-              "raw": 12,
-              "score": 86.8421052631579,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "price",
-              "raw": 179.99,
-              "score": 33.34166666666666,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat daily 80"
         },
         {
           "shoe": "nike-vomero-plus",
@@ -2373,17 +2381,17 @@ window.SHOES = {
         }
       ],
       "price": {
-        "current": 179.99,
+        "current": 171.95,
         "currentSource": "reading",
         "currentDate": "2026-12-21",
-        "retailer": "SportsShoes",
+        "retailer": "Alpinetrek",
         "lowest": 171.95,
-        "median": 179.99,
-        "readings": 3,
+        "median": 175.97,
+        "readings": 4,
         "goodDeal": false,
-        "lowestSeen": false,
-        "offRrpPct": 0,
-        "url": "https://www.sportsshoes.com/store/saucony-endorphin-speed"
+        "lowestSeen": true,
+        "offRrpPct": 4,
+        "url": "https://www.alpinetrek.co.uk/saucony-endorphin-speed-6-running-shoes/"
       },
       "priceHistory": [
         {
@@ -2409,6 +2417,14 @@ window.SHOES = {
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/store/saucony-endorphin-speed",
           "note": "SportsShoes listing page; UK 12 stock not confirmed"
+        },
+        {
+          "shoe": "saucony-endorphin-speed-6",
+          "date": "2026-12-21",
+          "gbp": 171.95,
+          "retailer": "Alpinetrek",
+          "url": "https://www.alpinetrek.co.uk/saucony-endorphin-speed-6-running-shoes/",
+          "note": "Alpinetrek incl. duties and taxes; page says all items in stock, UK 12 not confirmed individually"
         }
       ],
       "rankHistory": {
@@ -2421,7 +2437,7 @@ window.SHOES = {
           {
             "week": "2026-W52",
             "pos": 8,
-            "score": 41.5
+            "score": 42.8
           }
         ],
         "tempo": [
@@ -2433,7 +2449,7 @@ window.SHOES = {
           {
             "week": "2026-W52",
             "pos": 7,
-            "score": 35.6
+            "score": 37.3
           }
         ],
         "race": [
@@ -2445,7 +2461,7 @@ window.SHOES = {
           {
             "week": "2026-W52",
             "pos": 3,
-            "score": 40.6
+            "score": 41.8
           }
         ],
         "long": [
@@ -2456,8 +2472,8 @@ window.SHOES = {
           },
           {
             "week": "2026-W52",
-            "pos": 7,
-            "score": 49.9
+            "pos": 6,
+            "score": 50.9
           }
         ]
       },
@@ -2736,7 +2752,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W52",
-            "pos": 6,
+            "pos": 7,
             "score": 50.3
           }
         ]
@@ -3242,11 +3258,11 @@ window.SHOES = {
       "price": {
         "current": 219.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-20",
+        "currentDate": "2026-12-21",
         "retailer": "SportsShoes",
         "lowest": 198,
         "median": 219.99,
-        "readings": 3,
+        "readings": 4,
         "goodDeal": false,
         "lowestSeen": false,
         "offRrpPct": 0,
@@ -3275,6 +3291,14 @@ window.SHOES = {
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/adi19450/adizero-adios-pro-5-men's-running-shoes---ss27",
           "note": "SS27, full price. SportsShoes listing via search; UK 12 stock not confirmed"
+        },
+        {
+          "shoe": "adidas-adizero-adios-pro-5",
+          "date": "2026-12-21",
+          "gbp": 219.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/adi19450/adizero-adios-pro-5-men's-running-shoes---ss27",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
         }
       ],
       "rankHistory": {
@@ -3517,16 +3541,17 @@ window.SHOES = {
         }
       ],
       "price": {
-        "current": 143,
+        "current": 131.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-19",
-        "retailer": "handover research",
-        "lowest": 143,
-        "median": 143,
-        "readings": 1,
+        "currentDate": "2026-12-21",
+        "retailer": "SportsShoes",
+        "lowest": 131.99,
+        "median": 137.495,
+        "readings": 2,
         "goodDeal": false,
-        "lowestSeen": false,
-        "offRrpPct": 35
+        "lowestSeen": true,
+        "offRrpPct": 40,
+        "url": "https://www.sportsshoes.com/product/adi19062/adidas-adizero-adios-pro-4-men's-running-shoes---aw26"
       },
       "priceHistory": [
         {
@@ -3535,6 +3560,14 @@ window.SHOES = {
           "gbp": 143,
           "retailer": "handover research",
           "note": "Lowest UK price seen in the 19-20 Dec research pass; source not recorded"
+        },
+        {
+          "shoe": "adidas-adizero-adios-pro-4",
+          "date": "2026-12-21",
+          "gbp": 131.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/adi19062/adidas-adizero-adios-pro-4-men's-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
         }
       ],
       "rankHistory": {
@@ -3592,12 +3625,27 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 119.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-21",
+        "retailer": "SportsShoes",
+        "lowest": 119.99,
+        "median": 119.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/asi16926/asics-superblast-3-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "asics-superblast-3",
+          "date": "2026-12-21",
+          "gbp": 119.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/asi16926/asics-superblast-3-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed; spec: mens, womens"
+        }
+      ],
       "rankHistory": {
         "easy": [],
         "tempo": [],
@@ -3648,12 +3696,27 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 83.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-21",
+        "retailer": "SportsShoes",
+        "lowest": 83.99,
+        "median": 83.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/asi16930/asics-novablast-6-men's-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "asics-novablast-6",
+          "date": "2026-12-21",
+          "gbp": 83.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/asi16930/asics-novablast-6-men's-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "easy": [],
         "tempo": [],
@@ -3704,12 +3767,27 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 107.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-21",
+        "retailer": "SportsShoes",
+        "lowest": 107.99,
+        "median": 107.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/asi16602/asics-gel-nimbus-28-men's-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "asics-gel-nimbus-28",
+          "date": "2026-12-21",
+          "gbp": 107.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/asi16602/asics-gel-nimbus-28-men's-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "easy": [],
         "tempo": [],
@@ -3760,12 +3838,27 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 95.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-21",
+        "retailer": "SportsShoes",
+        "lowest": 95.99,
+        "median": 95.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/hok3830/hoka-bondi-9-men's-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "hoka-bondi-9",
+          "date": "2026-12-21",
+          "gbp": 95.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/hok3830/hoka-bondi-9-men's-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "easy": [],
         "tempo": [],
@@ -3978,12 +4071,27 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 254.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-21",
+        "retailer": "SportsShoes",
+        "lowest": 254.99,
+        "median": 254.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/nik26799/nike-alphafly-4-men's-running-shoes---sp27"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "nike-alphafly-4",
+          "date": "2026-12-21",
+          "gbp": 254.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/nik26799/nike-alphafly-4-men's-running-shoes---sp27",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "easy": [],
         "tempo": [],
