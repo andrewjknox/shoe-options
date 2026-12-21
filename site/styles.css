@@ -154,6 +154,14 @@ a:hover { text-decoration-thickness: 3px; }
   padding: .06em .22em .02em; margin-right: .12em; transform: rotate(-3deg);
   box-shadow: 3px 3px 0 var(--ink);
 }
+.door { position: relative; display: inline-flex; align-items: flex-end; gap: .06em; margin-left: .22em; height: .95em; vertical-align: -.06em; }
+.door svg { display: block; height: 100%; width: auto; overflow: visible; }
+.door .kicks-like-a-mule { all: unset; cursor: pointer; display: block; height: .74em; transform-origin: 50% 100%; }
+.door .kicks-like-a-mule:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.door .the-bouncer { height: 100%; }
+.door .kick { transform-box: fill-box; transform-origin: 50% 0; }
+.flyer { position: fixed; left: 0; top: 0; z-index: 50; pointer-events: none; will-change: transform; }
+.flyer svg { display: block; width: 100%; height: 100%; }
 .lede { max-width: 62ch; font-size: clamp(17px, 1.6vw, 21px); line-height: 1.45; margin-top: 22px; color: var(--ink-2); }
 @media (max-width: 560px) {
   .title { font-size: clamp(40px, 13.2vw, 76px); }

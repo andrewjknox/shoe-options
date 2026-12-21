@@ -17,7 +17,7 @@
     <p class="eyebrow">Road shoe chart · week ${weekNo(D.week)} · ${esc(fmtDate(D.generated))}</p>
     <div class="hero-grid stack-facts">
       <h1 class="title">Foam<br><span class="out">Rules</span></h1>
-      <p class="strap"><span class="no">EVA?</span> Your foam’s not down,<br>you’re not coming in.</p>
+      <p class="strap"><span class="no">EVA?</span> Your foam’s not down,<br>you’re not coming in.<span class="door" id="door"></span></p>
       <div class="hero-facts">
         <div><b>${eligible}</b> shoes eligible</div>
         <div><b>${excluded}</b> excluded by the rules</div>
