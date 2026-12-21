@@ -140,7 +140,9 @@ window.SHOES = {
           "move": "=",
           "moveKind": "same",
           "target": {},
-          "badges": [],
+          "badges": [
+            "lowest-seen"
+          ],
           "parts": [
             {
               "key": "sa",
@@ -263,14 +265,16 @@ window.SHOES = {
         {
           "shoe": "saucony-hurricane-26",
           "pos": 4,
-          "score": 59.1,
+          "score": 64.8,
           "coverage": 1,
-          "price": 135.99,
+          "price": 101.99,
           "priceSource": "reading",
           "move": "=",
           "moveKind": "same",
           "target": {},
-          "badges": [],
+          "badges": [
+            "lowest-seen"
+          ],
           "parts": [
             {
               "key": "sa",
@@ -316,8 +320,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "raw": 135.99,
-              "score": 70.00833333333333,
+              "raw": 101.99,
+              "score": 98.34166666666667,
               "weight": 20,
               "share": 0.2
             }
@@ -396,7 +400,9 @@ window.SHOES = {
           "price": 129.99,
           "priceSource": "reading",
           "target": {},
-          "badges": [],
+          "badges": [
+            "lowest-seen"
+          ],
           "parts": [
             {
               "key": "sa",
@@ -455,7 +461,7 @@ window.SHOES = {
           "pos": 7,
           "score": 42.9,
           "coverage": 1,
-          "price": 90,
+          "price": 98.99,
           "priceSource": "reading",
           "target": {},
           "badges": [],
@@ -504,7 +510,7 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "raw": 90,
+              "raw": 98.99,
               "score": 100,
               "weight": 20,
               "share": 0.2
@@ -515,9 +521,9 @@ window.SHOES = {
         {
           "shoe": "saucony-endorphin-speed-6",
           "pos": 8,
-          "score": 42.8,
+          "score": 41.5,
           "coverage": 1,
-          "price": 171.95,
+          "price": 179.99,
           "priceSource": "reading",
           "target": {
             "forChart": 102
@@ -568,8 +574,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "raw": 171.95,
-              "score": 40.04166666666668,
+              "raw": 179.99,
+              "score": 33.34166666666666,
               "weight": 20,
               "share": 0.2
             }
@@ -740,7 +746,9 @@ window.SHOES = {
           "move": "=",
           "moveKind": "same",
           "target": {},
-          "badges": [],
+          "badges": [
+            "lowest-seen"
+          ],
           "parts": [
             {
               "key": "sa",
@@ -993,9 +1001,9 @@ window.SHOES = {
         {
           "shoe": "saucony-endorphin-speed-6",
           "pos": 7,
-          "score": 37.3,
+          "score": 35.6,
           "coverage": 1,
-          "price": 171.95,
+          "price": 179.99,
           "priceSource": "reading",
           "target": {
             "forChart": 128
@@ -1046,8 +1054,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "raw": 171.95,
-              "score": 40.04166666666668,
+              "raw": 179.99,
+              "score": 33.34166666666666,
               "weight": 25,
               "share": 0.25
             }
@@ -1209,9 +1217,9 @@ window.SHOES = {
         {
           "shoe": "saucony-endorphin-speed-6",
           "pos": 3,
-          "score": 41.8,
+          "score": 40.6,
           "coverage": 1,
-          "price": 171.95,
+          "price": 179.99,
           "priceSource": "reading",
           "move": "=",
           "moveKind": "same",
@@ -1262,8 +1270,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "raw": 171.95,
-              "score": 60.038461538461554,
+              "raw": 179.99,
+              "score": 53.85384615384615,
               "weight": 20,
               "share": 0.2
             }
@@ -1498,7 +1506,9 @@ window.SHOES = {
           "move": "=",
           "moveKind": "same",
           "target": {},
-          "badges": [],
+          "badges": [
+            "lowest-seen"
+          ],
           "parts": [
             {
               "key": "sa",
@@ -1562,7 +1572,9 @@ window.SHOES = {
           "move": "=",
           "moveKind": "same",
           "target": {},
-          "badges": [],
+          "badges": [
+            "lowest-seen"
+          ],
           "parts": [
             {
               "key": "sa",
@@ -1617,68 +1629,71 @@ window.SHOES = {
           "fitSource": "RunRepeat daily 91"
         },
         {
-          "shoe": "saucony-endorphin-speed-6",
+          "shoe": "saucony-hurricane-26",
           "pos": 5,
-          "score": 50.9,
+          "score": 53.2,
           "coverage": 1,
-          "price": 171.95,
+          "price": 101.99,
           "priceSource": "reading",
-          "move": "=",
-          "moveKind": "same",
+          "move": "NEW",
+          "moveKind": "new",
+          "reason": "Up from #7, price £135.99 → £101.99",
           "target": {},
-          "badges": [],
+          "badges": [
+            "lowest-seen"
+          ],
           "parts": [
             {
               "key": "sa",
-              "raw": 128,
-              "score": 26.08695652173913,
+              "raw": 132,
+              "score": 43.47826086956522,
               "weight": 30,
               "share": 0.3
             },
             {
               "key": "energy",
-              "raw": 74.6,
-              "score": 59.79381443298964,
+              "raw": 76.2,
+              "score": 76.28865979381447,
               "weight": 15,
               "share": 0.15
             },
             {
               "key": "weight",
-              "raw": 238,
-              "score": 67.10526315789474,
+              "raw": 272,
+              "score": 22.36842105263158,
               "weight": 15,
               "share": 0.15
             },
             {
               "key": "stability",
-              "raw": 84,
-              "score": 60,
+              "raw": 88,
+              "score": 86.66666666666667,
               "weight": 5,
               "share": 0.05
             },
             {
               "key": "durability",
-              "raw": 2,
-              "score": 40,
+              "raw": 3.5,
+              "score": 70,
               "weight": 5,
               "share": 0.05
             },
             {
               "key": "rocker",
-              "raw": 12,
-              "score": 86.8421052631579,
+              "raw": 9.4,
+              "score": 18.42105263157897,
               "weight": 15,
               "share": 0.15
             },
             {
               "key": "price",
-              "raw": 171.95,
-              "score": 40.04166666666668,
+              "raw": 101.99,
+              "score": 98.34166666666667,
               "weight": 15,
               "share": 0.15
             }
           ],
-          "fitSource": "RunRepeat daily 80"
+          "fitSource": "RunRepeat daily 93"
         },
         {
           "shoe": "saucony-endorphin-azura",
@@ -1743,75 +1758,75 @@ window.SHOES = {
           "fitSource": "RunRepeat daily 92"
         },
         {
-          "shoe": "saucony-hurricane-26",
+          "shoe": "saucony-endorphin-speed-6",
           "pos": 7,
-          "score": 48.9,
+          "score": 49.9,
           "coverage": 1,
-          "price": 135.99,
+          "price": 179.99,
           "priceSource": "reading",
           "target": {
-            "forChart": 119
+            "forChart": 153
           },
           "badges": [],
           "parts": [
             {
               "key": "sa",
-              "raw": 132,
-              "score": 43.47826086956522,
+              "raw": 128,
+              "score": 26.08695652173913,
               "weight": 30,
               "share": 0.3
             },
             {
               "key": "energy",
-              "raw": 76.2,
-              "score": 76.28865979381447,
+              "raw": 74.6,
+              "score": 59.79381443298964,
               "weight": 15,
               "share": 0.15
             },
             {
               "key": "weight",
-              "raw": 272,
-              "score": 22.36842105263158,
+              "raw": 238,
+              "score": 67.10526315789474,
               "weight": 15,
               "share": 0.15
             },
             {
               "key": "stability",
-              "raw": 88,
-              "score": 86.66666666666667,
+              "raw": 84,
+              "score": 60,
               "weight": 5,
               "share": 0.05
             },
             {
               "key": "durability",
-              "raw": 3.5,
-              "score": 70,
+              "raw": 2,
+              "score": 40,
               "weight": 5,
               "share": 0.05
             },
             {
               "key": "rocker",
-              "raw": 9.4,
-              "score": 18.42105263157897,
+              "raw": 12,
+              "score": 86.8421052631579,
               "weight": 15,
               "share": 0.15
             },
             {
               "key": "price",
-              "raw": 135.99,
-              "score": 70.00833333333333,
+              "raw": 179.99,
+              "score": 33.34166666666666,
               "weight": 15,
               "share": 0.15
             }
           ],
-          "fitSource": "RunRepeat daily 93"
+          "fitSource": "RunRepeat daily 80"
         },
         {
           "shoe": "nike-vomero-plus",
           "pos": 8,
           "score": 33.4,
           "coverage": 1,
-          "price": 90,
+          "price": 98.99,
           "priceSource": "reading",
           "target": {},
           "badges": [],
@@ -1860,7 +1875,7 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "raw": 90,
+              "raw": 98.99,
               "score": 100,
               "weight": 15,
               "share": 0.15
@@ -1945,13 +1960,13 @@ window.SHOES = {
       "price": {
         "current": 101.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-20",
+        "currentDate": "2026-12-21",
         "retailer": "SportsShoes",
         "lowest": 101.99,
-        "median": 116.49000000000001,
-        "readings": 2,
+        "median": 101.99,
+        "readings": 3,
         "goodDeal": false,
-        "lowestSeen": false,
+        "lowestSeen": true,
         "offRrpPct": 40,
         "url": "https://www.sportsshoes.com/store/saucony-triumph"
       },
@@ -1971,6 +1986,14 @@ window.SHOES = {
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/store/saucony-triumph",
           "note": "AW26, from £101.99 on some colourways (others £152.99). SportsShoes listing via search; UK 12 stock not confirmed"
+        },
+        {
+          "shoe": "saucony-triumph-24",
+          "date": "2026-12-21",
+          "gbp": 101.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/store/saucony-triumph",
+          "note": "SportsShoes listing page; UK 12 stock not confirmed"
         }
       ],
       "rankHistory": {
@@ -2080,17 +2103,17 @@ window.SHOES = {
         }
       ],
       "price": {
-        "current": 135.99,
+        "current": 101.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-20",
+        "currentDate": "2026-12-21",
         "retailer": "SportsShoes",
-        "lowest": 135.99,
-        "median": 135.99,
-        "readings": 1,
+        "lowest": 101.99,
+        "median": 118.99000000000001,
+        "readings": 2,
         "goodDeal": false,
-        "lowestSeen": false,
-        "offRrpPct": 20,
-        "url": "https://www.sportsshoes.com/store/saucony-hurricane"
+        "lowestSeen": true,
+        "offRrpPct": 40,
+        "url": "https://www.sportsshoes.com/product/sau5678/saucony-hurricane-26-men's-running-shoes---aw26"
       },
       "priceHistory": [
         {
@@ -2100,6 +2123,14 @@ window.SHOES = {
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/store/saucony-hurricane",
           "note": "Standard width; some pages show £152.99. SportsShoes listing via search; UK 12 stock not confirmed"
+        },
+        {
+          "shoe": "saucony-hurricane-26",
+          "date": "2026-12-21",
+          "gbp": 101.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/sau5678/saucony-hurricane-26-men's-running-shoes---aw26",
+          "note": "SportsShoes listing page; UK 12 stock not confirmed"
         }
       ],
       "rankHistory": {
@@ -2112,7 +2143,7 @@ window.SHOES = {
           {
             "week": "2026-W52",
             "pos": 4,
-            "score": 59.1
+            "score": 64.8
           }
         ],
         "tempo": [],
@@ -2125,8 +2156,8 @@ window.SHOES = {
           },
           {
             "week": "2026-W52",
-            "pos": 7,
-            "score": 48.9
+            "pos": 5,
+            "score": 53.2
           }
         ]
       },
@@ -2202,17 +2233,17 @@ window.SHOES = {
         }
       ],
       "price": {
-        "current": 90,
+        "current": 98.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-20",
-        "retailer": "JD Sports",
+        "currentDate": "2026-12-21",
+        "retailer": "SportsShoes",
         "lowest": 90,
-        "median": 91.495,
-        "readings": 2,
+        "median": 92.99,
+        "readings": 3,
         "goodDeal": false,
         "lowestSeen": false,
-        "offRrpPct": 45,
-        "url": "https://www.jdsports.co.uk/men/mens-footwear/collection/nike-vomero/brand/nike/sale/"
+        "offRrpPct": 40,
+        "url": "https://www.sportsshoes.com/store/nike-vomero"
       },
       "priceHistory": [
         {
@@ -2230,6 +2261,14 @@ window.SHOES = {
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/store/nike-vomero",
           "note": "Store page, older colourway; current SP27 is £139.49. SportsShoes listing via search; UK 12 stock not confirmed"
+        },
+        {
+          "shoe": "nike-vomero-plus",
+          "date": "2026-12-21",
+          "gbp": 98.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/store/nike-vomero",
+          "note": "SportsShoes listing page; UK 12 stock not confirmed"
         }
       ],
       "rankHistory": {
@@ -2334,17 +2373,17 @@ window.SHOES = {
         }
       ],
       "price": {
-        "current": 171.95,
+        "current": 179.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-20",
-        "retailer": "Alpinetrek",
+        "currentDate": "2026-12-21",
+        "retailer": "SportsShoes",
         "lowest": 171.95,
-        "median": 175.97,
-        "readings": 2,
+        "median": 179.99,
+        "readings": 3,
         "goodDeal": false,
         "lowestSeen": false,
-        "offRrpPct": 4,
-        "url": "https://www.alpinetrek.co.uk/saucony-endorphin-speed-6-running-shoes/"
+        "offRrpPct": 0,
+        "url": "https://www.sportsshoes.com/store/saucony-endorphin-speed"
       },
       "priceHistory": [
         {
@@ -2362,6 +2401,14 @@ window.SHOES = {
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/store/saucony-endorphin-speed",
           "note": "SS27. SportsShoes listing via search; UK 12 stock not confirmed"
+        },
+        {
+          "shoe": "saucony-endorphin-speed-6",
+          "date": "2026-12-21",
+          "gbp": 179.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/store/saucony-endorphin-speed",
+          "note": "SportsShoes listing page; UK 12 stock not confirmed"
         }
       ],
       "rankHistory": {
@@ -2374,7 +2421,7 @@ window.SHOES = {
           {
             "week": "2026-W52",
             "pos": 8,
-            "score": 42.8
+            "score": 41.5
           }
         ],
         "tempo": [
@@ -2386,7 +2433,7 @@ window.SHOES = {
           {
             "week": "2026-W52",
             "pos": 7,
-            "score": 37.3
+            "score": 35.6
           }
         ],
         "race": [
@@ -2398,7 +2445,7 @@ window.SHOES = {
           {
             "week": "2026-W52",
             "pos": 3,
-            "score": 41.8
+            "score": 40.6
           }
         ],
         "long": [
@@ -2409,8 +2456,8 @@ window.SHOES = {
           },
           {
             "week": "2026-W52",
-            "pos": 5,
-            "score": 50.9
+            "pos": 7,
+            "score": 49.9
           }
         ]
       },
@@ -2486,13 +2533,13 @@ window.SHOES = {
       "price": {
         "current": 129.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-20",
+        "currentDate": "2026-12-21",
         "retailer": "SportsShoes",
         "lowest": 129.99,
         "median": 129.99,
-        "readings": 1,
+        "readings": 2,
         "goodDeal": false,
-        "lowestSeen": false,
+        "lowestSeen": true,
         "offRrpPct": 0,
         "url": "https://www.sportsshoes.com/store/adidas-adizero-evo-sl"
       },
@@ -2504,6 +2551,14 @@ window.SHOES = {
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/store/adidas-adizero-evo-sl",
           "note": "SS27, full price. SportsShoes listing via search; UK 12 stock not confirmed"
+        },
+        {
+          "shoe": "adidas-adizero-evo-sl-2",
+          "date": "2026-12-21",
+          "gbp": 129.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/store/adidas-adizero-evo-sl",
+          "note": "SportsShoes listing page; UK 12 stock not confirmed"
         }
       ],
       "rankHistory": {
@@ -2760,11 +2815,11 @@ window.SHOES = {
       "price": {
         "current": 99.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-20",
+        "currentDate": "2026-12-21",
         "retailer": "SportsShoes",
         "lowest": 99.99,
-        "median": 119.42,
-        "readings": 4,
+        "median": 103,
+        "readings": 5,
         "goodDeal": false,
         "lowestSeen": true,
         "offRrpPct": 41,
@@ -2803,6 +2858,14 @@ window.SHOES = {
           "size": 12,
           "url": "https://www.sportsshoes.com/store/adidas-hyperboost-edge",
           "note": "The other men's colourway in stock in UK 12 (owner checked)"
+        },
+        {
+          "shoe": "adidas-hyperboost-edge",
+          "date": "2026-12-21",
+          "gbp": 99.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/store/adidas-hyperboost-edge",
+          "note": "SportsShoes listing page; UK 12 stock not confirmed"
         }
       ],
       "rankHistory": {
