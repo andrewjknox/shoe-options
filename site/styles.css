@@ -150,7 +150,8 @@ a:hover { text-decoration-thickness: 3px; }
   font-variation-settings: "wdth" 70; font-size: clamp(26px, 4.2vw, 60px); margin: 4px 0 0;
 }
 /* Phones: shrink so "EVA? Your foam's not down," stays on one line. */
-@media (max-width: 560px) { .strap { font-size: min(26px, calc((100vw - 40px) / 13.2)); line-height: 1.15; } }
+@media (max-width: 560px) { .strap { font-size: min(26px, calc((100vw - 40px) / 13.2)); line-height: 1.15; }
+  .strap .no { margin-bottom: .2em; } /* keep the tilted badge and its shadow clear of line 2 */ }
 .strap .no {
   display: inline-block; background: var(--coral); color: var(--ink);
   padding: .06em .22em .02em; margin-right: .12em; transform: rotate(-3deg);
