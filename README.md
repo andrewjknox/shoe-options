@@ -1,4 +1,4 @@
-# The Rotation
+# Foam Rules
 
 Weekly top-5 charts of road running shoes in four lanes (Easy, Tempo, Race, Long) for one 93 kg midfoot/forefoot runner. RunRepeat lab data meets the best UK price: a shoe climbs as it gets cheaper, but never gets in if it breaks a hard rule.
 

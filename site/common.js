@@ -86,7 +86,7 @@ function ticker(el) {
   head.innerHTML = `
     <a class="skip" href="#main">Skip to the chart</a>
     <div class="top"><div class="wrap">
-      <a class="brand" href="index.html">The <span>Rotation</span></a>
+      <a class="brand" href="index.html">Foam <span>Rules</span></a>
       <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav"><i aria-hidden="true"></i>Menu</button>
       <nav class="nav" id="site-nav" aria-label="Pages">${nav.map((n, i) => n ? `<a href="${n[0]}"${n[0] === here ? ' aria-current="page"' : ""}${i > CATS.length ? ' class="small"' : ""}>${n[1]}</a>` : '<span class="sep" aria-hidden="true"></span>').join("")}</nav>
     </div></div>

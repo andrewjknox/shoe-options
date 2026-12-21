@@ -13,7 +13,7 @@
     .filter(([, v]) => !v.excluded && v.notIn[key])
     .map(([id, v]) => ({ id, v, why: v.notIn[key] }));
   const excludedCount = Object.values(D.shoes).filter(v => v.excluded).length;
-  document.title = `${cat.label} top ${D.chartSize} · The Rotation`;
+  document.title = `${cat.label} top ${D.chartSize} · Foam Rules`;
 
   main.innerHTML = `
   <section class="hero"><div class="wrap">

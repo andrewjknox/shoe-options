@@ -1,4 +1,4 @@
-# CLAUDE.md: The Rotation (shoe charts)
+# CLAUDE.md: Foam Rules (shoe charts)
 
 Static site plus a C# pipeline. The handover that started it: rules, weights, seed data and lessons learned all came from "Shoe rankings site – Claude Code handover" (20 Dec 2026).
 

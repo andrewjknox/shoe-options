@@ -5,7 +5,7 @@
   const main = document.getElementById("main");
   if (!v) { main.innerHTML = `<section class="hero"><div class="wrap"><h1 class="title">Not<br><span class="out">found</span></h1><p class="lede">No shoe called “${esc(id)}”. <a href="index.html">Back to the charts</a>.</p></div></section>`; return; }
   const s = v.shoe, p = v.price, L = s.lab;
-  document.title = `${s.brand} ${s.model} · The Rotation`;
+  document.title = `${s.brand} ${s.model} · Foam Rules`;
   const RULE = { foam: "Main foam", layers: "Layers", stability: "Stability", "forefoot-sa": "Forefoot SA", superseded: "Superseded", manual: "Manual" };
 
   // Three states per chart: in the top 5 (lime), scored but outside it (outlined number),
