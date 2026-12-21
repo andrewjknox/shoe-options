@@ -1,5 +1,5 @@
 // For those in the know: Kicks Like A Mule, "The Bouncer" (1992).
-// Hover (or tap) the mule: it turns, kicks, and the bouncer leaves in a high arc.
+// Hover (or tap) the door: the mule turns, kicks, and the bouncer leaves in a high arc.
 (function () {
   const door = document.getElementById("door");
   if (!door) return;
@@ -98,6 +98,7 @@
     fly.animate(frames, { duration: 1300, easing: "linear" }).finished.then(() => fly.remove());
   }
 
-  mule.addEventListener("mouseenter", go);
-  mule.addEventListener("click", go);
+  // The whole door is the trigger; the mule stays a button for keyboards (its click bubbles up).
+  door.addEventListener("mouseenter", go);
+  door.addEventListener("click", go);
 })();

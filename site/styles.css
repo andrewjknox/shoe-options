@@ -154,7 +154,7 @@ a:hover { text-decoration-thickness: 3px; }
   padding: .06em .22em .02em; margin-right: .12em; transform: rotate(-3deg);
   box-shadow: 3px 3px 0 var(--ink);
 }
-.door { position: relative; display: inline-flex; align-items: flex-end; gap: .06em; margin-left: .22em; height: .95em; vertical-align: -.06em; }
+.door { position: relative; cursor: pointer; display: inline-flex; align-items: flex-end; gap: .06em; margin-left: .22em; height: .95em; vertical-align: -.06em; }
 .door svg { display: block; height: 100%; width: auto; overflow: visible; }
 .door .kicks-like-a-mule { all: unset; cursor: pointer; display: block; height: .74em; transform-origin: 50% 100%; }
 .door .kicks-like-a-mule:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
