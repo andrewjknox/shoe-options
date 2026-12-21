@@ -211,6 +211,60 @@
       "size": null,
       "url": "https://www.sportsshoes.com/store/hoka-cielo",
       "note": "SS26 colourway; AW26 is £249.99. SportsShoes listing via search; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "adidas-hyperboost-edge",
+      "date": "2026-12-21",
+      "gbp": 99.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/store/adidas-hyperboost-edge",
+      "note": "SportsShoes listing page; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "saucony-triumph-24",
+      "date": "2026-12-21",
+      "gbp": 101.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/store/saucony-triumph",
+      "note": "SportsShoes listing page; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "saucony-hurricane-26",
+      "date": "2026-12-21",
+      "gbp": 101.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/sau5678/saucony-hurricane-26-men's-running-shoes---aw26",
+      "note": "SportsShoes listing page; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "nike-vomero-plus",
+      "date": "2026-12-21",
+      "gbp": 98.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/store/nike-vomero",
+      "note": "SportsShoes listing page; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "saucony-endorphin-speed-6",
+      "date": "2026-12-21",
+      "gbp": 179.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/store/saucony-endorphin-speed",
+      "note": "SportsShoes listing page; UK 12 stock not confirmed"
+    },
+    {
+      "shoe": "adidas-adizero-evo-sl-2",
+      "date": "2026-12-21",
+      "gbp": 129.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/store/adidas-adizero-evo-sl",
+      "note": "SportsShoes listing page; UK 12 stock not confirmed"
     }
   ]
 }
