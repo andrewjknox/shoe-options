@@ -13,7 +13,7 @@ Static site plus a C# pipeline. The handover that started it: rules, weights, se
 
 ## Adding or updating a shoe
 
-- Foam: list every layer with `chemistry` (PEBA, TPEE, ATPU, EVA, TPU, ETPU, Unknown) and `role` (main, layer, frame). Check every layer, not just the headline foam, and don't trust a foam name for its chemistry (Lightstrike Pro is TPEE in some models, A-TPU in others). Record where the chemistry came from in `note`.
+- Foam: list every layer with `chemistry` (PEBA, TPEE, ATPU, EVA, TPU, ETPU, POE, PBAT, Unknown; a blend that contains EVA counts as EVA) and `role` (main, layer, frame). Check every layer, not just the headline foam, and don't trust a foam name for its chemistry (Lightstrike Pro is TPEE in some models, A-TPU in others). Record where the chemistry came from in `note`. If the shoe's own review doesn't say, check RunRepeat's foams guide (https://runrepeat.com/guides/running-shoe-foams-guide) and quote it; where the guide says a foam varies by model and doesn't name this shoe, leave it `Unknown` with that in the note.
 - A new version: add it with `successorOf`, and set `supersededBy` on the old one. That gives "NEW, replaces the X" on the chart.
 - Use RunRepeat's individual review pages, not its "best of" guides (they lag new releases). Fill `lab.daily/tempo/race` sub-scores when known: they replace `categoryHints` for category fit.
 - Before automating any fetching, check the site's terms and robots.txt. Until then, data is hand-maintained.

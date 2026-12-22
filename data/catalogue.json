@@ -1,5 +1,5 @@
 {
-  "_about": "Hand-maintained shoe catalogue. Lab numbers are RunRepeat's (individual review pages). null = not yet confirmed. Foam chemistry: PEBA, TPEE, ATPU (aliphatic TPU), EVA, TPU, ETPU, Unknown. Foam role: main (the foam under the foot), layer (any other stacked layer), frame (cradle/sidewall around the main foam). Durability ratings are 0-5. lab.forefootRockerAreaCm2 is RunRepeat's measured forefoot rocker area (bigger = more rocker).",
+  "_about": "Hand-maintained shoe catalogue. Lab numbers are RunRepeat's (individual review pages). null = not yet confirmed. Foam chemistry: PEBA, TPEE, ATPU (aliphatic TPU), EVA, TPU, ETPU, POE (polyolefin elastomer), PBAT (bio-based co-polyester), Unknown. Foam role: main (the foam under the foot), layer (any other stacked layer), frame (cradle/sidewall around the main foam). Durability ratings are 0-5. lab.forefootRockerAreaCm2 is RunRepeat's measured forefoot rocker area (bigger = more rocker).",
   "seededOn": "2026-12-20",
   "shoes": [
     {
@@ -688,13 +688,13 @@
           "name": "ZoomX (lower layer, below the plate)",
           "chemistry": "Unknown",
           "role": "main",
-          "note": "RunRepeat: 'two different layers of ZoomX foam ... with different densities'. Chemistry not stated on this page"
+          "note": "RunRepeat: 'two different layers of ZoomX foam ... with different densities'. Chemistry not stated on this page RunRepeat foams guide (updated 9 Oct 2025): ZoomX is Pebax in some models and TPE in others; not stated for this shoe."
         },
         {
           "name": "ZoomX (upper layer)",
           "chemistry": "Unknown",
           "role": "layer",
-          "note": "Second ZoomX layer; chemistry not stated on this page"
+          "note": "Second ZoomX layer; chemistry not stated on this page RunRepeat foams guide (updated 9 Oct 2025): ZoomX is Pebax in some models and TPE in others; not stated for this shoe."
         }
       ],
       "lab": {
@@ -890,15 +890,15 @@
       "foam": [
         {
           "name": "Lightstrike Pro",
-          "chemistry": "Unknown",
+          "chemistry": "TPEE",
           "role": "main",
-          "note": "Chemistry not stated on this page. Lightstrike Pro is TPEE in some models and A-TPU in others, so it isn't assumed"
+          "note": "Chemistry not stated on this page. Lightstrike Pro is TPEE in some models and A-TPU in others, so it isn't assumed RunRepeat foams guide (updated 9 Oct 2025): \"Lightstrike Pro is built from TPEE\". The guide notes some road racers (Adios Pro 5) add PEBA/A-TPU; not stated for this shoe."
         },
         {
           "name": "Lightstrike Pro (second layer)",
-          "chemistry": "Unknown",
+          "chemistry": "TPEE",
           "role": "layer",
-          "note": "RunRepeat: 'both layers use the same Lightstrike Pro foam'; chemistry not stated"
+          "note": "RunRepeat: 'both layers use the same Lightstrike Pro foam'; chemistry not stated RunRepeat foams guide (updated 9 Oct 2025): \"Lightstrike Pro is built from TPEE\"."
         }
       ],
       "lab": {
@@ -1184,9 +1184,9 @@
       "foam": [
         {
           "name": "Fresh Foam X",
-          "chemistry": "Unknown",
+          "chemistry": "EVA",
           "role": "main",
-          "note": "RunRepeat names the foam but doesn't state its chemistry"
+          "note": "RunRepeat names the foam but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): \"an advanced, single-piece EVA-based midsole material\"; some models mix in 20% PEBA, still mostly EVA."
         }
       ],
       "lab": {
@@ -1539,9 +1539,9 @@
       "foam": [
         {
           "name": "Lightstrike Pro",
-          "chemistry": "Unknown",
+          "chemistry": "TPEE",
           "role": "main",
-          "note": "RunRepeat: 'a full-length Lightstrike Pro midsole'. Chemistry not stated; Lightstrike Pro is TPEE in some models and A-TPU in others, so it isn't assumed"
+          "note": "RunRepeat: 'a full-length Lightstrike Pro midsole'. Chemistry not stated; Lightstrike Pro is TPEE in some models and A-TPU in others, so it isn't assumed RunRepeat foams guide (updated 9 Oct 2025): \"Lightstrike Pro is built from TPEE\". The guide notes some road racers (Adios Pro 5) add PEBA/A-TPU; not stated for this shoe."
         }
       ],
       "lab": {
@@ -1630,9 +1630,9 @@
       "foam": [
         {
           "name": "FF Blast Max",
-          "chemistry": "Unknown",
+          "chemistry": "POE",
           "role": "main",
-          "note": "RunRepeat names FF Blast Max but doesn't state its chemistry"
+          "note": "RunRepeat names FF Blast Max but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): \"made from POE (Polyolefin) instead of EVA + Olefin\"."
         }
       ],
       "lab": {
@@ -1672,7 +1672,7 @@
           "name": "ZoomX",
           "chemistry": "Unknown",
           "role": "main",
-          "note": "RunRepeat names ZoomX but doesn't state its chemistry on this page (the Zegama 2 page called it Pebax-based)"
+          "note": "RunRepeat names ZoomX but doesn't state its chemistry on this page (the Zegama 2 page called it Pebax-based) RunRepeat foams guide (updated 9 Oct 2025): ZoomX is Pebax in some models and TPE in others (e.g. Vomero 18); not stated for this shoe."
         },
         {
           "name": "Cushlon 3.0",
@@ -1756,9 +1756,9 @@
       "foam": [
         {
           "name": "optiFOAM²",
-          "chemistry": "Unknown",
+          "chemistry": "ETPU",
           "role": "main",
-          "note": "RunRepeat names optiFOAM² but doesn't state its chemistry"
+          "note": "RunRepeat names optiFOAM² but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): \"a supercritical eTPU formulation\". Not the older optiFOAM (EVA + OBC)."
         },
         {
           "name": "eTPU",
@@ -1846,7 +1846,7 @@
           "name": "ReactX",
           "chemistry": "Unknown",
           "role": "main",
-          "note": "RunRepeat names ReactX but doesn't state its chemistry"
+          "note": "RunRepeat names ReactX but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): React is TPE + EVA; ReactX is called its successor, with no chemistry given."
         }
       ],
       "lab": {
@@ -1882,9 +1882,9 @@
       "foam": [
         {
           "name": "optiFOAM²",
-          "chemistry": "Unknown",
+          "chemistry": "ETPU",
           "role": "main",
-          "note": "RunRepeat names optiFOAM² but doesn't state its chemistry"
+          "note": "RunRepeat names optiFOAM² but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): \"a supercritical eTPU formulation\". Not the older optiFOAM (EVA + OBC)."
         }
       ],
       "lab": {
@@ -1964,9 +1964,9 @@
       "foam": [
         {
           "name": "FF Blast Max",
-          "chemistry": "Unknown",
+          "chemistry": "POE",
           "role": "main",
-          "note": "RunRepeat names FF Blast Max but doesn't state its chemistry"
+          "note": "RunRepeat names FF Blast Max but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): \"made from POE (Polyolefin) instead of EVA + Olefin\"."
         },
         {
           "name": "Trampoline Pod",
@@ -2055,7 +2055,7 @@
           "name": "FuelCell",
           "chemistry": "Unknown",
           "role": "main",
-          "note": "RunRepeat names FuelCell but doesn't state its chemistry"
+          "note": "RunRepeat names FuelCell but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): FuelCell was EVA/TPU until 2024, then PEBA or a 20% PEBA / 80% EVA mix, varying by model; not stated for this shoe."
         }
       ],
       "lab": {
@@ -2182,9 +2182,9 @@
       "foam": [
         {
           "name": "Fastech+",
-          "chemistry": "Unknown",
+          "chemistry": "ATPU",
           "role": "main",
-          "note": "RunRepeat: 'Fastech+ supercritical foam'; it mentions A-TPU once but doesn't tie it to this midsole, so the chemistry isn't assumed"
+          "note": "RunRepeat: 'Fastech+ supercritical foam'; it mentions A-TPU once but doesn't tie it to this midsole, so the chemistry isn't assumed RunRepeat foams guide (updated 9 Oct 2025): Fastech+ \"is a very strong A-TPU compound\"."
         }
       ],
       "lab": {
@@ -2223,9 +2223,9 @@
       "foam": [
         {
           "name": "EGO MAX",
-          "chemistry": "Unknown",
+          "chemistry": "EVA",
           "role": "main",
-          "note": "RunRepeat names EGO MAX but doesn't state its chemistry"
+          "note": "RunRepeat names EGO MAX but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): \"Ego Max combines EVA and TPU\"."
         }
       ],
       "lab": {
@@ -2266,9 +2266,9 @@
       "foam": [
         {
           "name": "EGO P35",
-          "chemistry": "Unknown",
+          "chemistry": "POE",
           "role": "main",
-          "note": "RunRepeat names EGO P35 but doesn't state its chemistry"
+          "note": "RunRepeat names EGO P35 but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): EGO P35 \"is based on polyolefin elastomers\"."
         }
       ],
       "lab": {
@@ -2310,13 +2310,13 @@
           "name": "Helion HF (lower layer)",
           "chemistry": "Unknown",
           "role": "main",
-          "note": "RunRepeat names Helion HF (lower layer) but doesn't state its chemistry"
+          "note": "RunRepeat names Helion HF (lower layer) but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): Helion HF is PEBA, but a 2025 TPEE variant exists for training shoes; not stated for this shoe."
         },
         {
           "name": "Helion HF (upper layer)",
           "chemistry": "Unknown",
           "role": "layer",
-          "note": "RunRepeat names Helion HF (upper layer) but doesn't state its chemistry"
+          "note": "RunRepeat names Helion HF (upper layer) but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): Helion HF is PEBA, but a 2025 TPEE variant exists for training shoes; not stated for this shoe."
         }
       ],
       "lab": {
@@ -2356,9 +2356,9 @@
       "foam": [
         {
           "name": "DNA Flash v2",
-          "chemistry": "Unknown",
+          "chemistry": "EVA",
           "role": "main",
-          "note": "Chemistry not stated on this page (the Catamount 4 page calls DNA Flash v2 EVA-based)"
+          "note": "Chemistry not stated on this page (the Catamount 4 page calls DNA Flash v2 EVA-based) RunRepeat foams guide (updated 9 Oct 2025): DNA Flash is nitrogen-infused EVA (listed under \"DNA Flash (EVA)\")."
         }
       ],
       "lab": {
@@ -2395,9 +2395,9 @@
       "foam": [
         {
           "name": "Energy Foam",
-          "chemistry": "Unknown",
+          "chemistry": "EVA",
           "role": "main",
-          "note": "RunRepeat names Energy Foam but doesn't state its chemistry"
+          "note": "RunRepeat names Energy Foam but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): Energy Foam is EVA + OBC (\"Salomon blended EVA with Olefin Block Co-polymers\")."
         }
       ],
       "lab": {
@@ -2473,9 +2473,9 @@
       "foam": [
         {
           "name": "Lightstrike Pro",
-          "chemistry": "Unknown",
+          "chemistry": "TPEE",
           "role": "main",
-          "note": "Chemistry not stated; Lightstrike Pro is TPEE in some models and A-TPU in others, so it isn't assumed"
+          "note": "Chemistry not stated; Lightstrike Pro is TPEE in some models and A-TPU in others, so it isn't assumed RunRepeat foams guide (updated 9 Oct 2025): \"Lightstrike Pro is built from TPEE\". The guide notes some road racers (Adios Pro 5) add PEBA/A-TPU; not stated for this shoe."
         }
       ],
       "lab": {
@@ -2514,7 +2514,7 @@
           "name": "Helion HF",
           "chemistry": "Unknown",
           "role": "main",
-          "note": "RunRepeat names Helion HF but doesn't state its chemistry"
+          "note": "RunRepeat names Helion HF but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): Helion HF is PEBA, but On released a TPEE variant for training shoes in 2025; not stated for this shoe."
         }
       ],
       "lab": {
@@ -2554,9 +2554,9 @@
       "foam": [
         {
           "name": "FF Blast+",
-          "chemistry": "Unknown",
+          "chemistry": "EVA",
           "role": "main",
-          "note": "RunRepeat names FF Blast+ but doesn't state its chemistry"
+          "note": "RunRepeat names FF Blast+ but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): FF Blast+ is EVA + OBC (\"ASICS mixes EVA with OBC\")."
         }
       ],
       "lab": {
@@ -2637,7 +2637,7 @@
           "name": "Lightstrike",
           "chemistry": "Unknown",
           "role": "main",
-          "note": "RunRepeat names Lightstrike but doesn't state its chemistry"
+          "note": "RunRepeat names Lightstrike but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): Lightstrike was TPU, Lightstrike EVA / 2.0 are EVA; not stated which this shoe uses (either fails the foam rules)."
         }
       ],
       "lab": {
@@ -2762,15 +2762,15 @@
       "foam": [
         {
           "name": "Lightstrike Pro (top layer)",
-          "chemistry": "Unknown",
+          "chemistry": "TPEE",
           "role": "main",
-          "note": "Chemistry not stated; Lightstrike Pro is TPEE in some models and A-TPU in others"
+          "note": "Chemistry not stated; Lightstrike Pro is TPEE in some models and A-TPU in others RunRepeat foams guide (updated 9 Oct 2025): \"Lightstrike Pro is built from TPEE\"."
         },
         {
           "name": "Lightstrike (bottom layer)",
           "chemistry": "Unknown",
           "role": "layer",
-          "note": "RunRepeat: 'a bottom layer of standard Lightstrike'; it also mentions 'the EVA carrier foam' without tying it to this layer"
+          "note": "RunRepeat: 'a bottom layer of standard Lightstrike'; it also mentions 'the EVA carrier foam' without tying it to this layer RunRepeat foams guide (updated 9 Oct 2025): Lightstrike was TPU, Lightstrike 2.0 is EVA; not stated which this shoe uses (either fails the foam rules)."
         }
       ],
       "lab": {
@@ -2810,9 +2810,9 @@
       "foam": [
         {
           "name": "ZipFoam",
-          "chemistry": "Unknown",
+          "chemistry": "EVA",
           "role": "main",
-          "note": "RunRepeat names ZipFoam but doesn't state its chemistry"
+          "note": "RunRepeat names ZipFoam but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): ZipFoam is \"an EVA and TPU blend\"."
         }
       ],
       "lab": {
@@ -3146,9 +3146,9 @@
       "foam": [
         {
           "name": "CircleCELL",
-          "chemistry": "Unknown",
+          "chemistry": "PBAT",
           "role": "main",
-          "note": "RunRepeat: 'a supercritical foam'; base polymer not stated"
+          "note": "RunRepeat: 'a supercritical foam'; base polymer not stated RunRepeat foams guide (updated 9 Oct 2025): \"a nitrogen-infused, bio-based PBAT\"."
         }
       ],
       "lab": {
@@ -3299,9 +3299,9 @@
       "foam": [
         {
           "name": "Energy Foam",
-          "chemistry": "Unknown",
+          "chemistry": "EVA",
           "role": "main",
-          "note": "RunRepeat's only chemistry wording is 'a cheap EVA foam', not tied clearly to this layer"
+          "note": "RunRepeat's only chemistry wording is 'a cheap EVA foam', not tied clearly to this layer RunRepeat foams guide (updated 9 Oct 2025): Energy Foam is EVA + OBC (\"Salomon blended EVA with Olefin Block Co-polymers\")."
         },
         {
           "name": "Second foam",
@@ -3495,9 +3495,9 @@
       "foam": [
         {
           "name": "ZipFoam",
-          "chemistry": "Unknown",
+          "chemistry": "EVA",
           "role": "main",
-          "note": "RunRepeat names ZipFoam but doesn't state its chemistry"
+          "note": "RunRepeat names ZipFoam but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): ZipFoam is \"an EVA and TPU blend\"."
         }
       ],
       "lab": {
@@ -3600,9 +3600,9 @@
       "foam": [
         {
           "name": "Powerflow Pro",
-          "chemistry": "Unknown",
+          "chemistry": "EVA",
           "role": "main",
-          "note": "RunRepeat names Powerflow Pro but doesn't state its chemistry"
+          "note": "RunRepeat names Powerflow Pro but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): standard-foam table lists \"Powerflow Pro (EVA)\"."
         }
       ],
       "lab": {
@@ -3679,9 +3679,9 @@
       "foam": [
         {
           "name": "Helion",
-          "chemistry": "Unknown",
+          "chemistry": "EVA",
           "role": "main",
-          "note": "RunRepeat names Helion but doesn't state its chemistry"
+          "note": "RunRepeat names Helion but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): Helion is EVA + OBC (\"mix the EVA with OBC\")."
         }
       ],
       "lab": {
@@ -3721,9 +3721,9 @@
       "foam": [
         {
           "name": "Fresh Foam X",
-          "chemistry": "Unknown",
+          "chemistry": "EVA",
           "role": "main",
-          "note": "RunRepeat names Fresh Foam X but doesn't state its chemistry"
+          "note": "RunRepeat names Fresh Foam X but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): \"an advanced, single-piece EVA-based midsole material\"; some models mix in 20% PEBA, still mostly EVA."
         }
       ],
       "lab": {

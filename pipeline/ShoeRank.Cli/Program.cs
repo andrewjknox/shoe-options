@@ -56,7 +56,7 @@ static void Validate(Catalogue c, PriceBook p)
     foreach (var s in c.Shoes)
         if (s.Plate is not (null or "carbon" or "pebax" or "nylon" or "tpu" or "fiberglass" or "rock" or "other" or "none"))
             throw new InvalidDataException($"{s.Id}: plate must be carbon, pebax, nylon, tpu, fiberglass, rock, other or none, not {s.Plate}");
-    var chems = new HashSet<string> { "PEBA", "TPEE", "ATPU", "EVA", "TPU", "ETPU", "Unknown" };
+    var chems = new HashSet<string> { "PEBA", "TPEE", "ATPU", "EVA", "TPU", "ETPU", "POE", "PBAT", "Unknown" };
     foreach (var s in c.Shoes)
         foreach (var f in s.Foam)
             if (!chems.Contains(f.Chemistry) || f.Role is not ("main" or "layer" or "frame"))
