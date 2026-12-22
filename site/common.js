@@ -107,7 +107,7 @@ function ticker(el) {
   const disc = pageDisc(), other = disc === "road" ? "trail" : "road";
   const lanes = catsIn(disc);
   const nav = [["index.html", "Charts"], ...lanes.map(c => [`${c.key}.html`, c.label, "lane"]), [`index.html#${other}`, `${DISC[other]} →`, "switch"],
-    null, ["excluded.html", "Excluded"], ["rules.html", "Rules"]];
+    null, ["excluded.html", "Excluded"], ["rules.html", "Rules"], ["foams.html", "Foams"]];
   const head = document.createElement("header");
   head.innerHTML = `
     <a class="skip" href="#main">Skip to the chart</a>

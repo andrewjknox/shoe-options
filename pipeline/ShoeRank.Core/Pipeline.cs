@@ -17,7 +17,8 @@ public sealed record ShoeView(
 public sealed record SiteModel(
     DateOnly Generated, string Week, string? PreviousWeek, Runner Runner, Rules Rules,
     Dictionary<string, PriceScale> PriceScales, Badges Badges, int ChartSize,
-    List<CategoryView> Categories, Dictionary<string, ShoeView> Shoes, List<string> Weeks);
+    List<CategoryView> Categories, Dictionary<string, ShoeView> Shoes, List<string> Weeks,
+    FoamGuide? FoamGuide = null);
 
 public static class Pipeline
 {

@@ -535,3 +535,32 @@ table.key td:first-child { width: 1%; white-space: nowrap; padding-right: 18px; 
   body { background: #fff; }
   .nav, .ticker, details.why summary { display: none; }
 }
+
+/* ---- Foams reference ------------------------------------------------ */
+table.families td.fam, table.foams td.br { font-family: var(--display); font-weight: 800; text-transform: uppercase; font-size: 15px; white-space: nowrap; }
+table.families td.vd, table.foams td.vd { white-space: nowrap; width: 1%; padding-right: 18px; }
+table.families td.ov, table.foams td.ov { font-family: var(--display); font-size: 14.5px; line-height: 1.4; max-width: 62ch; }
+table.families tr.in td.fam { box-shadow: inset 4px 0 0 var(--lime); padding-left: 12px; }
+table.families tr.out td.fam { box-shadow: inset 4px 0 0 var(--coral); padding-left: 12px; }
+table.families tr.unclear td.fam, table.families tr.varies td.fam { box-shadow: inset 4px 0 0 var(--hair); padding-left: 12px; }
+table.foams tr.first td { border-top: 1.5px solid var(--rule); }
+table.foams tr:first-child td { border-top: 0; }
+table.foams td.fm { font-weight: 600; white-space: nowrap; }
+table.foams td.ch { white-space: nowrap; color: var(--muted); }
+table.foams .tier, table.foams .yr { font-size: 10px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; padding: 1px 5px; border: 1px solid var(--ink); margin-left: 4px; vertical-align: 1px; }
+table.foams td.ov .na { color: var(--muted); font-size: 13px; }
+table.foams .tier { background: var(--ink); color: var(--lime); border-color: var(--ink); }
+@media (max-width: 560px) {
+  table.foams td.br:empty { display: none; }
+  table.foams tr.first td.br { font-size: 20px; padding-top: 10px; }
+  table.foams tr { grid-template-columns: 1fr auto; gap: 3px 12px; }
+  table.foams tr.first td { border-top: 0; }
+  table.foams tr.first:not(:first-child) { border-top: 1.5px solid var(--rule); }
+  table.foams td.br { grid-column: 1 / -1; }
+  table.foams td.fm { grid-column: 1; white-space: normal; }
+  table.foams td.vd { grid-column: 2; grid-row: span 2; padding-right: 0; }
+  table.foams td.ch { grid-column: 1; white-space: normal; }
+  table.foams td.ov { grid-column: 1 / -1; }
+  table.foams td.ov .na { display: none; }
+  table.families tr td.fam { box-shadow: none; padding-left: 0; }
+}

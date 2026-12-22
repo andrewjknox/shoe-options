@@ -137,3 +137,9 @@ public static class Json
 
     public static string Write<T>(T value) => JsonSerializer.Serialize(value, Options);
 }
+
+// data/foams.json: the foam reference page. Display-only: it never feeds the rules or scores.
+public sealed record FoamGuide(FoamSource Source, List<FoamFamily> Families, List<FoamEntry> Foams);
+public sealed record FoamSource(string Title, string Url, string Updated, string Read);
+public sealed record FoamFamily(string Family, string Verdict, string Overview);
+public sealed record FoamEntry(string Brand, string Foam, string Chemistry, string Tier, string Verdict, string Overview, string? Years = null);
