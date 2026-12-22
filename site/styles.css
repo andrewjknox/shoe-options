@@ -68,6 +68,21 @@ a:hover { text-decoration-thickness: 3px; }
 .nav a:hover { border-color: var(--ink); }
 .nav a[aria-current="page"] { background: var(--ink); color: var(--paper); }
 .nav .sep { width: 1.5px; background: var(--hair); margin: 4px 6px; }
+.nav a.switch { border-color: var(--ink); margin-left: 6px; }
+.nav a.switch:hover { background: var(--lime); }
+
+/* Road | Trail: the home page's two charts. */
+.disc-tabs { display: flex; gap: 0; margin-top: 28px; border-bottom: 3px solid var(--ink); }
+.disc-tabs [role=tab] {
+  all: unset; cursor: pointer; box-sizing: border-box;
+  font-family: var(--display); font-weight: 900; font-variation-settings: "wdth" 125; text-transform: uppercase;
+  font-size: clamp(22px, 3.4vw, 40px); line-height: 1; letter-spacing: -.01em;
+  padding: 12px 22px 10px; border: 3px solid var(--ink); border-bottom: 0; margin-right: -3px;
+  color: transparent; -webkit-text-stroke: 1.5px var(--ink);
+}
+.disc-tabs [role=tab]:hover { background: var(--lime); }
+.disc-tabs [role=tab][aria-selected=true] { background: var(--ink); color: var(--paper); -webkit-text-stroke: 0; }
+.disc-tabs [role=tab]:focus-visible { outline: 3px solid var(--coral); outline-offset: 2px; }
 
 .ticker {
   background: var(--ink); color: var(--paper);
@@ -127,6 +142,8 @@ a:hover { text-decoration-thickness: 3px; }
   .nav a[aria-current="page"]::after { content: " ←"; font-family: var(--mono); font-size: 16px; font-weight: 600; }
   .nav .sep { width: auto; height: 0; margin: 6px 0 0; background: none; }
   .nav a.small { font-family: var(--mono); font-weight: 600; font-size: 14px; text-transform: uppercase; letter-spacing: .12em; padding: 12px 0; }
+  .nav a.switch { border: 0; margin: 0; }
+  .nav a.switch:hover { background: none; }
 }
 @media (prefers-reduced-motion: reduce) { .burger i, .burger i::before, .burger i::after { transition: none; } }
 
@@ -338,8 +355,9 @@ details.why[open] summary::before { content: "− "; }
 .board:last-child { border-right: 0; padding-right: 0; }
 .board h2 a {
   display: block; text-decoration: none; text-transform: uppercase; font-weight: 900; font-variation-settings: "wdth" 125;
-  font-size: clamp(34px, 3.6vw, 54px); line-height: 1; padding: 16px 0 6px; letter-spacing: -.02em;
+  font-size: min(clamp(34px, 3.6vw, 54px), calc(100cqi / (var(--word, 5) * .86))); line-height: 1; padding: 16px 0 6px; letter-spacing: -.02em;
 }
+.board { container-type: inline-size; }
 .board h2 a:hover .out { color: var(--ink); }
 .board h2 .out { color: transparent; -webkit-text-stroke: 1.5px var(--ink); transition: color .15s; }
 .board .blurb { font-size: 14px; color: var(--muted); min-height: 3.2em; margin-bottom: 14px; }
@@ -356,6 +374,15 @@ details.why[open] summary::before { content: "− "; }
 .board .bc div { margin-top: 3px; font-weight: 500; }
 .board .vac { color: var(--muted); font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
 .board .more { margin-top: auto; padding-top: 16px; font-family: var(--mono); font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; }
+/* Five lanes (trail): three across, then two wider underneath. Five in a row is too tight to read. */
+@media (min-width: 1101px) {
+  .boards.five { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .boards.five .board { grid-column: span 2; }
+  .boards.five .board:nth-child(n+4) { grid-column: span 3; }
+  .boards.five .board:nth-child(-n+3) { border-bottom: 1.5px solid var(--rule); }
+  .boards.five .board:nth-child(3) { border-right: 0; padding-right: 0; }
+  .boards.five .board:nth-child(4) { padding-left: 0; }
+}
 @media (max-width: 1100px) {
   .boards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .board { padding: 0 18px 22px !important; border-bottom: 1.5px solid var(--rule); }
@@ -447,7 +474,7 @@ table.key td:first-child { width: 1%; white-space: nowrap; padding-right: 18px; 
 /* ---- Shoe page layout ---------------------------------------------- */
 .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 60px); }
 @media (max-width: 900px) { .split { grid-template-columns: 1fr; } }
-.placings { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 3px solid var(--rule); }
+.placings { display: grid; grid-template-columns: repeat(var(--n, 4), minmax(0, 1fr)); border-top: 3px solid var(--rule); }
 .placing { padding: 14px 16px 16px; border-right: 1.5px solid var(--rule); border-bottom: 1.5px solid var(--rule); background: var(--tile); }
 .placing:last-child { border-right: 0; }
 .placing .cat { font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: .12em; }

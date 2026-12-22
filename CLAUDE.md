@@ -6,7 +6,7 @@ Static site plus a C# pipeline. The handover that started it: rules, weights, se
 
 1. Data flows one way: `data/*.json` → `pipeline/ShoeRank.Cli` → `data/snapshots/<week>.json` + `site/data.js`. Pages never score anything; they only display. Never hand-edit `site/data.js` or a snapshot.
 2. Hard rules are final. Price and lab numbers change the order; they never let an excluded shoe in. Excluded shoes stay in the catalogue with their reason so they can't drift back.
-3. Never guess a lab number or a price. A missing value stays absent: the scorer drops that part and re-weights, the rule shows as unchecked, and the page flags it. An unknown price scores `missingPriceScore` (0) so it never flatters a shoe.
+3. Never guess a lab number or a price. A missing value stays absent: the scorer drops that part and re-weights, the rule shows as unchecked, and the page flags it. An unknown price scores `missingPriceScore` (0) so it never flatters a shoe. On trail lanes (`minCoverage`), a shoe whose lab numbers cover less than 80% of the lab weighting (price aside) still scores on what it has, but ranks below every shoe that meets the bar, so missing data can't beat full data.
 4. `data/prices.json` and `data/snapshots/` are append-only history. Never delete a reading or a past week; re-running in the same ISO week replaces only that week's snapshot.
 5. Weeks are ISO weeks in Europe/London (`2026-W51`). Relative URLs only in `site/` (it's served at a subpath).
 6. Style: newsprint "music weekly". Paper `#f2efe6`, ink `#111110`, lime `#c8ff2e` (up, #1, pass), coral `#ff5a36` (down, fail, no price). Archivo variable (wdth 125 black for mastheads, wdth 62 for chart positions), IBM Plex Mono for labels and numbers. No brand logos.

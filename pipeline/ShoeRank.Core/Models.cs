@@ -20,6 +20,16 @@ public sealed record Lab
     public double? Stability { get; init; }
     /// <summary>RunRepeat's measured forefoot rocker area, cm². Bigger = more rocker.</summary>
     public double? ForefootRockerAreaCm2 { get; init; }
+
+    // Trail pages: RunRepeat's terrain sub-scores (instead of daily/tempo/race) and grip measures.
+    public double? Gravel { get; init; }
+    public double? Versatile { get; init; }
+    public double? Technical { get; init; }
+    /// <summary>RunRepeat's forefoot traction coefficient (SATRA TM144). Higher = grippier.</summary>
+    public double? ForefootTraction { get; init; }
+    public double? LugDepthMm { get; init; }
+    /// <summary>Torsional rigidity, Nm. Trail pages have no stability score; this is the platform measure.</summary>
+    public double? TorsionalRigidityNm { get; init; }
 }
 
 /// <summary>Durability ratings are 0-5; outsole wear is RunRepeat's mm lost in its abrasion test.</summary>
@@ -39,6 +49,13 @@ public sealed record Shoe
     public required string Id { get; init; }
     public required string Brand { get; init; }
     public required string Model { get; init; }
+    /// <summary>"road" or "trail": a shoe only ever charts in its own discipline's lanes.</summary>
+    public string Discipline { get; init; } = "road";
+    /// <summary>"carbon", "pebax", "nylon", "tpu", "fiberglass", "rock", "other" (not carbon, material unstated) or "none",
+    /// as RunRepeat describes it; null when not stated.</summary>
+    public string? Plate { get; init; }
+    /// <summary>Not lab-tested by RunRepeat yet: kept on file and priced, never scored, until a review lands.</summary>
+    public bool Untested { get; init; }
     public string? Url { get; init; }
     public List<string> CategoryHints { get; init; } = [];
     public string? SuccessorOf { get; init; }
@@ -57,9 +74,17 @@ public sealed record Shoe
 
 public sealed record Catalogue(string SeededOn, List<Shoe> Shoes);
 
-public sealed record Weights(double Sa, double Energy, double Weight, double Stability, double Durability, double Rocker, double Price);
+public sealed record Weights(double Sa, double Energy, double Weight, double Stability, double Durability, double Rocker, double Price,
+    double Traction = 0, double Lugs = 0, double Rigidity = 0, double LowStack = 0, double Terrain = 0);
 
-public sealed record CategoryConfig(string Label, string Blurb, string Fit, string Price, Weights Weights, double? MinFit = null);
+/// <summary>
+/// One chart lane. Discipline keeps road and trail apart. The hard rules are the global ones unless a lane
+/// waives the foam rules (FoamRules false: fell shoes need grip, not cushion) or sets its own forefoot SA floor
+/// (0 = no floor). AllowUnstable lets a race lane take shoes under the training stability line.
+/// </summary>
+public sealed record CategoryConfig(string Label, string Blurb, string Fit, string Price, Weights Weights, double? MinFit = null,
+    string Discipline = "road", bool FoamRules = true, double? MinForefootSa = null, bool AllowUnstable = false,
+    bool AllowCarbonPlate = true, bool ScaleAcrossDiscipline = false, double MinCoverage = 0);
 
 public sealed record PriceScale(double Best, double Worst)
 {

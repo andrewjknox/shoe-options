@@ -50,6 +50,12 @@ static void Validate(Catalogue c, PriceBook p)
     if (dupes.Count > 0) throw new InvalidDataException($"Duplicate shoe ids: {string.Join(", ", dupes)}");
     var unknown = p.Readings.Select(r => r.Shoe).Distinct().Except(ids).ToList();
     if (unknown.Count > 0) throw new InvalidDataException($"Prices for unknown shoes: {string.Join(", ", unknown)}");
+    foreach (var s in c.Shoes)
+        if (s.Discipline is not ("road" or "trail"))
+            throw new InvalidDataException($"{s.Id}: discipline must be road or trail, not {s.Discipline}");
+    foreach (var s in c.Shoes)
+        if (s.Plate is not (null or "carbon" or "pebax" or "nylon" or "tpu" or "fiberglass" or "rock" or "other" or "none"))
+            throw new InvalidDataException($"{s.Id}: plate must be carbon, pebax, nylon, tpu, fiberglass, rock, other or none, not {s.Plate}");
     var chems = new HashSet<string> { "PEBA", "TPEE", "ATPU", "EVA", "TPU", "ETPU", "Unknown" };
     foreach (var s in c.Shoes)
         foreach (var f in s.Foam)

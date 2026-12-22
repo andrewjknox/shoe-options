@@ -120,7 +120,7 @@ public class RuleTests
             "saucony-triumph-23", "saucony-endorphin-speed-5", "saucony-endorphin-elite-2", "nike-alphafly-4",
             "asics-metaspeed-sky-tokyo", "asics-metaspeed-ray", "nike-vaporfly-4", "puma-deviate-nitro-elite-4",
             "saucony-endorphin-elite-3", "adidas-adizero-adios-pro-4" };
-        var candidates = F.Catalogue.Shoes.Where(s => !excluded.Contains(s.Id)).ToList();
+        var candidates = F.Catalogue.Shoes.Where(s => s.Discipline == "road" && !excluded.Contains(s.Id)).ToList();
         Assert.Equal(10, candidates.Count);
         Assert.All(candidates, s => Assert.False(Eval(s).Excluded, s.Id));
     }

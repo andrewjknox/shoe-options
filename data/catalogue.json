@@ -671,6 +671,3173 @@
         "rule": "unstable",
         "reason": "Narrow heel limits stability"
       }
+    },
+    {
+      "id": "nike-acg-ultrafly-trail",
+      "brand": "Nike",
+      "model": "ACG Ultrafly Trail",
+      "discipline": "trail",
+      "plate": "carbon",
+      "url": "https://runrepeat.com/nike-acg-ultrafly-trail",
+      "categoryHints": [
+        "ultra",
+        "trail-daily"
+      ],
+      "foam": [
+        {
+          "name": "ZoomX (lower layer, below the plate)",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat: 'two different layers of ZoomX foam ... with different densities'. Chemistry not stated on this page"
+        },
+        {
+          "name": "ZoomX (upper layer)",
+          "chemistry": "Unknown",
+          "role": "layer",
+          "note": "Second ZoomX layer; chemistry not stated on this page"
+        }
+      ],
+      "lab": {
+        "weightG": 278,
+        "heelStackMm": 38.1,
+        "forefootStackMm": 27.4,
+        "heelSa": 137,
+        "forefootSa": 103,
+        "forefootEnergyReturnPct": 74.2,
+        "overall": 88,
+        "gravel": 94,
+        "versatile": 74,
+        "technical": 42,
+        "forefootTraction": 0.77,
+        "lugDepthMm": 3.0,
+        "torsionalRigidityNm": 17.3,
+        "forefootRockerAreaCm2": 10.6
+      },
+      "durability": {
+        "outsoleWearMm": 1.0,
+        "toebox": 2,
+        "heelPadding": 5
+      },
+      "labSource": "RunRepeat review, read 2026-12-21 (page dated Apr 25, 2026, updated Nov 27, 2026)",
+      "notes": [
+        "Two carbon plates.",
+        "Forefoot energy return: the lab table says 74.2%, the text 75.4%; the table value is used."
+      ]
+    },
+    {
+      "id": "hoka-tecton-x-4",
+      "brand": "HOKA",
+      "model": "Tecton X 4",
+      "discipline": "trail",
+      "plate": "carbon",
+      "url": "https://runrepeat.com/hoka-tecton-x-4",
+      "categoryHints": [
+        "ultra",
+        "trail-daily"
+      ],
+      "foam": [
+        {
+          "name": "PROFLY X (main compound)",
+          "chemistry": "PEBA",
+          "role": "main",
+          "note": "RunRepeat: 'The two PEBA foams in the PROFLY X midsole'"
+        },
+        {
+          "name": "PROFLY X (secondary layer)",
+          "chemistry": "PEBA",
+          "role": "layer",
+          "note": "RunRepeat: 'a dual-layer PEBA midsole'"
+        }
+      ],
+      "lab": {
+        "weightG": 266,
+        "heelStackMm": 38.5,
+        "forefootStackMm": 29.7,
+        "heelSa": 136,
+        "forefootSa": 116,
+        "forefootEnergyReturnPct": 72.2,
+        "overall": 91,
+        "gravel": 87,
+        "versatile": 82,
+        "technical": 65,
+        "forefootTraction": 0.88,
+        "lugDepthMm": 3.1,
+        "torsionalRigidityNm": 18.1,
+        "forefootRockerAreaCm2": 10.3
+      },
+      "durability": {
+        "outsoleWearMm": 0.5,
+        "toebox": 3,
+        "heelPadding": 3
+      },
+      "labSource": "RunRepeat review, read 2026-12-21 (page dated Dec 6, 2026)",
+      "notes": [
+        "Two carbon plates between the foam layers."
+      ]
+    },
+    {
+      "id": "hoka-rocket-x-trail",
+      "brand": "HOKA",
+      "model": "Rocket X Trail",
+      "discipline": "trail",
+      "plate": "carbon",
+      "url": "https://runrepeat.com/hoka-rocket-x-trail",
+      "categoryHints": [
+        "trail-daily"
+      ],
+      "foam": [
+        {
+          "name": "A-TPU top layer",
+          "chemistry": "ATPU",
+          "role": "main",
+          "note": "RunRepeat: 'HOKA has finally embraced A-TPU foam ... two layers of this cutting-edge material'"
+        },
+        {
+          "name": "A-TPU bottom layer",
+          "chemistry": "ATPU",
+          "role": "layer",
+          "note": "Same quote; the firmer of the two layers (41.0 AC)"
+        }
+      ],
+      "lab": {
+        "weightG": 252,
+        "heelStackMm": 41.6,
+        "forefootStackMm": 30.3,
+        "heelSa": 145,
+        "forefootSa": 121,
+        "forefootEnergyReturnPct": 70.1,
+        "overall": 90,
+        "gravel": 91,
+        "versatile": 63,
+        "technical": 32,
+        "forefootTraction": 0.71,
+        "lugDepthMm": 2.8,
+        "torsionalRigidityNm": 17.0,
+        "forefootRockerAreaCm2": 13.2
+      },
+      "durability": {
+        "outsoleWearMm": 0.8,
+        "toebox": 3,
+        "heelPadding": 5
+      },
+      "labSource": "RunRepeat review, read 2026-12-21 (page dated Oct 8, 2026)",
+      "notes": [
+        "H-shaped carbon plate between the two A-TPU layers."
+      ]
+    },
+    {
+      "id": "asics-metafuji-trail-2",
+      "brand": "ASICS",
+      "model": "Metafuji Trail 2",
+      "discipline": "trail",
+      "plate": "carbon",
+      "url": "https://runrepeat.com/asics-metafuji-trail-2",
+      "categoryHints": [
+        "ultra",
+        "trail-daily"
+      ],
+      "foam": [
+        {
+          "name": "FF Leap",
+          "chemistry": "ATPU",
+          "role": "main",
+          "note": "RunRepeat: 'the same A-TPU foam found in the Metaspeed Ray'"
+        },
+        {
+          "name": "FF Blast+",
+          "chemistry": "EVA",
+          "role": "layer",
+          "note": "RunRepeat: 'with the EVA-based FF Blast+ in the mix'"
+        }
+      ],
+      "lab": {
+        "weightG": 255,
+        "heelStackMm": 40.7,
+        "forefootStackMm": 33.4,
+        "heelSa": 144,
+        "forefootSa": 134,
+        "forefootEnergyReturnPct": 64.1,
+        "overall": 87,
+        "gravel": 92,
+        "versatile": 61,
+        "technical": 30,
+        "forefootTraction": 1.04,
+        "lugDepthMm": 3.2,
+        "torsionalRigidityNm": 21.5,
+        "forefootRockerAreaCm2": 11.4
+      },
+      "durability": {
+        "outsoleWearMm": 0.8,
+        "toebox": 3,
+        "heelPadding": 5
+      },
+      "labSource": "RunRepeat review, read 2026-12-21 (page dated Oct 3, 2026)",
+      "notes": [
+        "X-shaped carbon plate."
+      ]
+    },
+    {
+      "id": "adidas-terrex-agravic-speed-ultra-2",
+      "brand": "adidas",
+      "model": "Terrex Agravic Speed Ultra 2",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/adidas-terrex-agravic-speed-ultra-2",
+      "categoryHints": [
+        "ultra",
+        "trail-daily"
+      ],
+      "foam": [
+        {
+          "name": "Lightstrike Pro",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "Chemistry not stated on this page. Lightstrike Pro is TPEE in some models and A-TPU in others, so it isn't assumed"
+        },
+        {
+          "name": "Lightstrike Pro (second layer)",
+          "chemistry": "Unknown",
+          "role": "layer",
+          "note": "RunRepeat: 'both layers use the same Lightstrike Pro foam'; chemistry not stated"
+        }
+      ],
+      "lab": {
+        "weightG": 269,
+        "heelStackMm": 30.7,
+        "forefootStackMm": 30.6,
+        "heelSa": 123,
+        "forefootSa": 131,
+        "forefootEnergyReturnPct": 70.2,
+        "overall": 87,
+        "gravel": 95,
+        "versatile": 69,
+        "technical": 35,
+        "forefootTraction": 0.86,
+        "lugDepthMm": 2.9,
+        "torsionalRigidityNm": 12.2,
+        "forefootRockerAreaCm2": 13.9
+      },
+      "durability": {
+        "outsoleWearMm": 0.5,
+        "toebox": 2,
+        "heelPadding": 2
+      },
+      "labSource": "RunRepeat review, read 2026-12-21 (page dated Jul 9, 2026, updated Nov 27, 2026)",
+      "notes": [
+        "No carbon plate: X-shaped TPE Energy Rods instead.",
+        "Measured drop 0.1 mm (brand says 8 mm)."
+      ]
+    },
+    {
+      "id": "saucony-xodus-ultra-4",
+      "brand": "Saucony",
+      "model": "Xodus Ultra 4",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/saucony-xodus-ultra-4",
+      "categoryHints": [
+        "ultra"
+      ],
+      "foam": [
+        {
+          "name": "PWRRUN PB",
+          "chemistry": "PEBA",
+          "role": "main",
+          "note": "RunRepeat: 'PWRRUN PB (Pebax) offers excellent bounce in the forefoot'"
+        },
+        {
+          "name": "PWRRUN (heel)",
+          "chemistry": "EVA",
+          "role": "layer",
+          "note": "RunRepeat: 'having more PWRRUN (EVA) in the heel'"
+        }
+      ],
+      "lab": {
+        "weightG": 312,
+        "heelStackMm": 37.6,
+        "forefootStackMm": 31.1,
+        "heelSa": 127,
+        "forefootSa": 127,
+        "forefootEnergyReturnPct": 72.4,
+        "overall": 89,
+        "gravel": 83,
+        "versatile": 89,
+        "technical": 56,
+        "forefootTraction": 0.72,
+        "lugDepthMm": 3.5,
+        "torsionalRigidityNm": 14.4,
+        "forefootRockerAreaCm2": 15.1
+      },
+      "durability": {
+        "outsoleWearMm": 1.0,
+        "toebox": 3,
+        "heelPadding": 1
+      },
+      "labSource": "RunRepeat review, read 2026-12-21 (page dated Nov 15, 2025, updated Nov 27, 2026)",
+      "notes": [
+        "No rock plate in this version."
+      ]
+    },
+    {
+      "id": "brooks-cascadia-elite",
+      "brand": "Brooks",
+      "model": "Cascadia Elite",
+      "discipline": "trail",
+      "plate": "pebax",
+      "url": "https://runrepeat.com/brooks-cascadia-elite",
+      "categoryHints": [
+        "ultra",
+        "trail-daily"
+      ],
+      "foam": [
+        {
+          "name": "DNA Gold",
+          "chemistry": "PEBA",
+          "role": "main",
+          "note": "RunRepeat: 'its PEBA-based DNA Gold compound'"
+        },
+        {
+          "name": "Second foam (unnamed)",
+          "chemistry": "Unknown",
+          "role": "layer",
+          "note": "RunRepeat mentions 'the dual-foam setup' but doesn't name or describe the second foam"
+        }
+      ],
+      "lab": {
+        "weightG": 275,
+        "heelStackMm": 38.8,
+        "forefootStackMm": 27.3,
+        "heelSa": 147,
+        "forefootSa": 116,
+        "forefootEnergyReturnPct": 68.9,
+        "overall": 86,
+        "gravel": 92,
+        "versatile": 77,
+        "technical": 43,
+        "forefootTraction": 1.08,
+        "lugDepthMm": 3.2,
+        "torsionalRigidityNm": 16.3,
+        "forefootRockerAreaCm2": 15.3
+      },
+      "durability": {
+        "outsoleWearMm": 0.8,
+        "toebox": 1,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-21 (page dated May 24, 2026)",
+      "notes": [
+        "Pebax plate around the perimeter of the midsole.",
+        "Toebox durability 1/5."
+      ]
+    },
+    {
+      "id": "hoka-mafate-x",
+      "brand": "HOKA",
+      "model": "Mafate X",
+      "discipline": "trail",
+      "plate": "carbon",
+      "url": "https://runrepeat.com/hoka-mafate-x",
+      "categoryHints": [
+        "ultra"
+      ],
+      "foam": [
+        {
+          "name": "Main layer",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'the main layer of foam is made from lightweight, nitrogen-infused EVA foam'"
+        },
+        {
+          "name": "PEBA (forefoot)",
+          "chemistry": "PEBA",
+          "role": "layer",
+          "note": "RunRepeat: 'the mix of supercritical EVA and PEBA foam, with more PEBA placed in the forefoot'"
+        }
+      ],
+      "lab": {
+        "weightG": 335,
+        "heelStackMm": 47.3,
+        "forefootStackMm": 36.7,
+        "heelSa": 136,
+        "forefootSa": 127,
+        "forefootEnergyReturnPct": 68.2,
+        "overall": 78,
+        "gravel": 86,
+        "versatile": 56,
+        "technical": 34,
+        "forefootTraction": 0.72,
+        "lugDepthMm": 3.0,
+        "torsionalRigidityNm": 23.4,
+        "forefootRockerAreaCm2": 12.8
+      },
+      "durability": {
+        "outsoleWearMm": 0.8,
+        "toebox": 2,
+        "heelPadding": 5
+      },
+      "labSource": "RunRepeat review, read 2026-12-21 (page dated Nov 18, 2025)",
+      "notes": [
+        "Forked carbon plate."
+      ]
+    },
+    {
+      "id": "hoka-speedgoat-7",
+      "brand": "HOKA",
+      "model": "Speedgoat 7",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/hoka-speedgoat-7",
+      "categoryHints": [
+        "mountain",
+        "ultra"
+      ],
+      "foam": [
+        {
+          "name": "Supercritical EVA",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'HOKA has introduced a supercritical EVA compound'"
+        }
+      ],
+      "lab": {
+        "weightG": 281,
+        "heelStackMm": 37.7,
+        "forefootStackMm": 30.3,
+        "heelSa": 131,
+        "forefootSa": 116,
+        "forefootEnergyReturnPct": 60.4,
+        "overall": 85,
+        "gravel": 77,
+        "versatile": 88,
+        "technical": 68,
+        "forefootTraction": 0.77,
+        "lugDepthMm": 4.5,
+        "torsionalRigidityNm": 18.6,
+        "forefootRockerAreaCm2": 11.2
+      },
+      "durability": {
+        "outsoleWearMm": 0.6,
+        "toebox": 4,
+        "heelPadding": 2
+      },
+      "labSource": "RunRepeat review, read 2026-12-21 (page dated Jul 9, 2026, updated Nov 27, 2026)",
+      "notes": [
+        "No rock plate.",
+        "The owner's earlier Speedgoats had their foam torn up by sharp rock."
+      ]
+    },
+    {
+      "id": "merrell-agility-peak-6",
+      "brand": "Merrell",
+      "model": "Agility Peak 6",
+      "discipline": "trail",
+      "plate": "rock",
+      "url": "https://runrepeat.com/merrell-agility-peak-6",
+      "categoryHints": [
+        "fell",
+        "mountain"
+      ],
+      "foam": [
+        {
+          "name": "FloatPro",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'The EVA-based FloatPro'"
+        }
+      ],
+      "lab": {
+        "weightG": 278,
+        "heelStackMm": 36.1,
+        "forefootStackMm": 24.6,
+        "heelSa": 116,
+        "forefootSa": 85,
+        "forefootEnergyReturnPct": 47.0,
+        "overall": 83,
+        "gravel": 46,
+        "versatile": 81,
+        "technical": 89,
+        "forefootTraction": 0.64,
+        "lugDepthMm": 5.0,
+        "torsionalRigidityNm": 17.2,
+        "forefootRockerAreaCm2": 13.3
+      },
+      "durability": {
+        "outsoleWearMm": 0.6,
+        "toebox": 3,
+        "heelPadding": 2
+      },
+      "labSource": "RunRepeat review, read 2026-12-21 (page dated Feb 5, 2026, updated Nov 27, 2026)",
+      "notes": [
+        "Forefoot rock plate."
+      ]
+    },
+    {
+      "id": "new-balance-fresh-foam-x-hierro-v9",
+      "brand": "New Balance",
+      "model": "Fresh Foam X Hierro v9",
+      "discipline": "trail",
+      "url": "https://runrepeat.com/new-balance-fresh-foam-x-hierro-v9",
+      "categoryHints": [
+        "ultra",
+        "mountain"
+      ],
+      "foam": [
+        {
+          "name": "Fresh Foam X",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat names the foam but doesn't state its chemistry"
+        }
+      ],
+      "lab": {
+        "weightG": 309,
+        "heelStackMm": 37.3,
+        "forefootStackMm": 33.1,
+        "heelSa": 131,
+        "forefootSa": 124,
+        "forefootEnergyReturnPct": 61.4,
+        "overall": 85,
+        "gravel": 78,
+        "versatile": 86,
+        "technical": 58,
+        "lugDepthMm": 3.3,
+        "forefootRockerAreaCm2": 15.3
+      },
+      "durability": {
+        "outsoleWearMm": 0.9,
+        "toebox": 4,
+        "heelPadding": 5
+      },
+      "labSource": "RunRepeat review, read 2026-12-21 (page dated Apr 1, 2025, updated Nov 27, 2026)",
+      "notes": [
+        "Torsional rigidity given only as 5/5 (rigid), not in Nm.",
+        "No forefoot traction value on the page."
+      ]
+    },
+    {
+      "id": "salomon-s-lab-ultra-glide",
+      "brand": "Salomon",
+      "model": "S/Lab Ultra Glide",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/salomon-s-lab-ultra-glide",
+      "categoryHints": [
+        "ultra"
+      ],
+      "foam": [
+        {
+          "name": "Energy Foam",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'The main layer is an EVA-based compound'"
+        },
+        {
+          "name": "PEBA layer",
+          "chemistry": "PEBA",
+          "role": "layer",
+          "note": "RunRepeat: 'a PEBA-based layer that's meant to enhance responsiveness'"
+        }
+      ],
+      "lab": {
+        "weightG": 305,
+        "heelStackMm": 41.0,
+        "forefootStackMm": 33.8,
+        "heelSa": 128,
+        "forefootSa": 127,
+        "forefootEnergyReturnPct": 59.8,
+        "overall": 79,
+        "gravel": 84,
+        "versatile": 76,
+        "technical": 50,
+        "forefootTraction": 0.57,
+        "lugDepthMm": 3.2,
+        "torsionalRigidityNm": 17.0,
+        "forefootRockerAreaCm2": 12.7
+      },
+      "durability": {
+        "outsoleWearMm": 0.4,
+        "toebox": 4,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-21 (page dated Oct 16, 2025, updated Feb 17, 2026)",
+      "notes": [
+        "No plate."
+      ]
+    },
+    {
+      "id": "nike-zegama-2",
+      "brand": "Nike",
+      "model": "Zegama 2",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/nike-zegama-2",
+      "categoryHints": [
+        "ultra",
+        "trail-daily"
+      ],
+      "foam": [
+        {
+          "name": "ZoomX",
+          "chemistry": "PEBA",
+          "role": "main",
+          "note": "RunRepeat: 'this superb, bouncy Pebax-based foam'"
+        },
+        {
+          "name": "Carrier foam",
+          "chemistry": "Unknown",
+          "role": "frame",
+          "note": "RunRepeat mentions 'a supportive carrier foam'; chemistry not stated"
+        }
+      ],
+      "lab": {
+        "weightG": 302,
+        "heelStackMm": 30.3,
+        "forefootStackMm": 26.3,
+        "heelSa": 130,
+        "forefootEnergyReturnPct": 68.9,
+        "overall": 91,
+        "gravel": 80,
+        "versatile": 92,
+        "technical": 64,
+        "lugDepthMm": 4.0
+      },
+      "durability": {
+        "outsoleWearMm": 0.8,
+        "toebox": 4,
+        "heelPadding": 5
+      },
+      "labSource": "RunRepeat review, read 2026-12-21 (page dated Jun 26, 2024, updated Feb 16, 2026)",
+      "notes": [
+        "No plate.",
+        "Forefoot SA, traction and torsional rigidity (only 4/5) not given in the lab numbers."
+      ],
+      "supersededBy": "nike-acg-zegama-trail"
+    },
+    {
+      "id": "new-balance-fuel-cell-super-comp-trail",
+      "brand": "New Balance",
+      "model": "FuelCell SuperComp Trail",
+      "discipline": "trail",
+      "plate": "carbon",
+      "url": "https://runrepeat.com/new-balance-fuel-cell-super-comp-trail",
+      "categoryHints": [
+        "trail-daily"
+      ],
+      "foam": [
+        {
+          "name": "FuelCell",
+          "chemistry": "TPU",
+          "role": "main",
+          "note": "RunRepeat: 'the older TPU-based FuelCell ... not the PEBA-powered version'"
+        }
+      ],
+      "lab": {
+        "weightG": 248,
+        "heelStackMm": 34.7,
+        "forefootStackMm": 21.7,
+        "overall": 79,
+        "gravel": 85,
+        "versatile": 51,
+        "technical": 35,
+        "lugDepthMm": 2.9,
+        "forefootRockerAreaCm2": 11.9
+      },
+      "durability": {
+        "outsoleWearMm": 1.0,
+        "toebox": 3,
+        "heelPadding": 3
+      },
+      "labSource": "RunRepeat review, read 2026-12-21 (page dated Mar 10, 2025, updated Nov 4, 2026)",
+      "notes": [
+        "Carbon plate."
+      ]
+    },
+    {
+      "id": "salomon-speedcross-6",
+      "brand": "Salomon",
+      "model": "Speedcross 6",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/salomon-speedcross-6",
+      "categoryHints": [
+        "fell"
+      ],
+      "foam": [
+        {
+          "name": "Midsole (unnamed)",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'the EVA foam Salomon uses isn't particularly effective'"
+        }
+      ],
+      "lab": {
+        "weightG": 296,
+        "heelStackMm": 36.5,
+        "forefootStackMm": 22.4,
+        "heelSa": 96,
+        "forefootSa": 80,
+        "forefootEnergyReturnPct": 48.1,
+        "overall": 85,
+        "gravel": 40,
+        "versatile": 78,
+        "technical": 89,
+        "lugDepthMm": 5.8
+      },
+      "durability": {
+        "outsoleWearMm": 1.2,
+        "toebox": 4,
+        "heelPadding": 2
+      },
+      "labSource": "RunRepeat review, read 2026-12-21 (page dated Dec 4, 2023, updated Apr 21, 2026)",
+      "notes": [
+        "5.8 mm lugs.",
+        "Forefoot energy return: the table says 48.1%, the text 47.4%; the table value is used."
+      ]
+    },
+    {
+      "id": "inov-8-trailtalon",
+      "brand": "Inov-8",
+      "model": "Trailtalon",
+      "discipline": "trail",
+      "url": "https://runrepeat.com/inov-8-trailtalon",
+      "categoryHints": [
+        "fell"
+      ],
+      "foam": [
+        {
+          "name": "PowerFlow Pro",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'its usual PowerFlow Pro EVA-based midsole'"
+        }
+      ],
+      "lab": {
+        "weightG": 289,
+        "heelStackMm": 34.2,
+        "forefootStackMm": 26.4,
+        "overall": 81,
+        "gravel": 47,
+        "versatile": 77,
+        "technical": 83,
+        "lugDepthMm": 5.4
+      },
+      "durability": {
+        "outsoleWearMm": 0.9,
+        "toebox": 1,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-21 (page dated Apr 8, 2025, updated Apr 16, 2026)",
+      "notes": [
+        "5.4 mm lugs in a mixed pattern.",
+        "Toebox durability 1/5."
+      ]
+    },
+    {
+      "id": "icebug-jarv-rb-9-x",
+      "brand": "Icebug",
+      "model": "Järv RB9X",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/icebug-jarv-rb-9-x",
+      "categoryHints": [
+        "fell"
+      ],
+      "foam": [
+        {
+          "name": "Midsole",
+          "chemistry": "ETPU",
+          "role": "main",
+          "note": "RunRepeat: 'the bio-based, corn-derived eTPU foam'"
+        }
+      ],
+      "lab": {
+        "weightG": 329,
+        "heelStackMm": 37.0,
+        "forefootStackMm": 31.0,
+        "heelSa": 119,
+        "forefootSa": 111,
+        "forefootEnergyReturnPct": 62.5,
+        "overall": 86,
+        "gravel": 56,
+        "versatile": 87,
+        "technical": 80,
+        "forefootTraction": 0.7,
+        "lugDepthMm": 5.0
+      },
+      "durability": {
+        "outsoleWearMm": 1.1,
+        "toebox": 4,
+        "heelPadding": 3
+      },
+      "labSource": "RunRepeat review, read 2026-12-21 (page dated Dec 4, 2025)",
+      "notes": [
+        "5 mm lugs; RunRepeat's best-traction mud pick."
+      ]
+    },
+    {
+      "id": "la-sportiva-prodigio-max",
+      "brand": "La Sportiva",
+      "model": "Prodigio Max",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/la-sportiva-prodigio-max",
+      "categoryHints": [
+        "mountain-ultra",
+        "ultra"
+      ],
+      "foam": [
+        {
+          "name": "XFlow Endurance (top layer)",
+          "chemistry": "ETPU",
+          "role": "main",
+          "note": "RunRepeat: 'an eTPU top layer paired with a supercritical EVA bottom layer'"
+        },
+        {
+          "name": "XFlow Endurance (bottom layer)",
+          "chemistry": "EVA",
+          "role": "layer",
+          "note": "Supercritical EVA, same RunRepeat sentence"
+        }
+      ],
+      "lab": {
+        "weightG": 306,
+        "heelStackMm": 35.1,
+        "forefootStackMm": 28.0,
+        "heelSa": 123,
+        "forefootSa": 108,
+        "forefootEnergyReturnPct": 65.9,
+        "overall": 84,
+        "gravel": 40,
+        "versatile": 82,
+        "technical": 90,
+        "forefootTraction": 0.68,
+        "lugDepthMm": 5.5,
+        "torsionalRigidityNm": 20.3
+      },
+      "durability": {
+        "outsoleWearMm": 0.6,
+        "toebox": 4,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Dec 27, 2025, updated Jun 30, 2026)",
+      "favourite": "Your pick for the 100K mountain race",
+      "notes": [
+        "No plate; the thick outsole does the rock plate's job.",
+        "Rocker area left out: the printed block matched another page's, so it isn't trusted."
+      ]
+    },
+    {
+      "id": "adidas-terrex-agravic-sl",
+      "brand": "adidas",
+      "model": "Terrex Agravic SL",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/adidas-terrex-agravic-sl",
+      "categoryHints": [
+        "trail-daily"
+      ],
+      "foam": [
+        {
+          "name": "Lightstrike Pro",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat: 'a full-length Lightstrike Pro midsole'. Chemistry not stated; Lightstrike Pro is TPEE in some models and A-TPU in others, so it isn't assumed"
+        }
+      ],
+      "lab": {
+        "weightG": 281,
+        "heelStackMm": 31.8,
+        "forefootStackMm": 28.4,
+        "heelSa": 132,
+        "forefootSa": 121,
+        "forefootEnergyReturnPct": 68.4,
+        "overall": 86,
+        "gravel": 93,
+        "versatile": 71,
+        "technical": 42,
+        "forefootTraction": 0.89,
+        "lugDepthMm": 3.0,
+        "torsionalRigidityNm": 15.0
+      },
+      "durability": {
+        "outsoleWearMm": 0.5,
+        "toebox": 2,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Aug 11, 2026)",
+      "favourite": "Your favourite shoe right now",
+      "notes": [
+        "Midfoot shank, no plate.",
+        "Rocker area left out: the printed block matched another page's, so it isn't trusted."
+      ]
+    },
+    {
+      "id": "salomon-s-lab-genesis",
+      "brand": "Salomon",
+      "model": "S/Lab Genesis",
+      "discipline": "trail",
+      "plate": "rock",
+      "url": "https://runrepeat.com/salomon-s-lab-genesis",
+      "categoryHints": [
+        "mountain",
+        "trail-daily",
+        "ultra"
+      ],
+      "foam": [
+        {
+          "name": "optiFOAM",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'Salomon's EVA-based optiFOAM compound'"
+        }
+      ],
+      "lab": {
+        "weightG": 249,
+        "heelStackMm": 31.9,
+        "forefootStackMm": 24.1,
+        "heelSa": 121,
+        "forefootSa": 87,
+        "forefootEnergyReturnPct": 59.4,
+        "overall": 84,
+        "gravel": 62,
+        "versatile": 86,
+        "technical": 75,
+        "forefootTraction": 0.55,
+        "lugDepthMm": 4.3,
+        "torsionalRigidityNm": 13.4,
+        "forefootRockerAreaCm2": 10.6
+      },
+      "durability": {
+        "outsoleWearMm": 1.1,
+        "toebox": 2,
+        "heelPadding": 2
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Oct 13, 2025, updated Jul 1, 2026)",
+      "favourite": "One of your favourites",
+      "notes": [
+        "profeelFILM rock plate.",
+        "Lug depth: the lab table says 4.3 mm, the text 4.5 mm; the table value is used."
+      ]
+    },
+    {
+      "id": "asics-trabuco-14",
+      "brand": "ASICS",
+      "model": "Trabuco 14",
+      "discipline": "trail",
+      "plate": "rock",
+      "url": "https://runrepeat.com/asics-trabuco-14",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "FF Blast Max",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat names FF Blast Max but doesn't state its chemistry"
+        }
+      ],
+      "lab": {
+        "weightG": 283,
+        "heelStackMm": 32.1,
+        "forefootStackMm": 25.8,
+        "heelSa": 127,
+        "forefootSa": 107,
+        "forefootEnergyReturnPct": 64.6,
+        "overall": 87,
+        "gravel": 82,
+        "versatile": 88,
+        "technical": 70,
+        "forefootTraction": 0.79,
+        "lugDepthMm": 3.7,
+        "torsionalRigidityNm": 12.4,
+        "forefootRockerAreaCm2": 8.1
+      },
+      "durability": {
+        "outsoleWearMm": 1.2,
+        "toebox": 3,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Mar 14, 2026)"
+    },
+    {
+      "id": "nike-acg-zegama-trail",
+      "brand": "Nike",
+      "model": "ACG Zegama Trail",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/nike-acg-zegama-trail",
+      "categoryHints": [],
+      "successorOf": "nike-zegama-2",
+      "foam": [
+        {
+          "name": "ZoomX",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat names ZoomX but doesn't state its chemistry on this page (the Zegama 2 page called it Pebax-based)"
+        },
+        {
+          "name": "Cushlon 3.0",
+          "chemistry": "EVA",
+          "role": "layer",
+          "note": "RunRepeat: 'This more durable EVA slightly reduces energy return'"
+        }
+      ],
+      "lab": {
+        "weightG": 306,
+        "heelStackMm": 31.2,
+        "forefootStackMm": 27.5,
+        "heelSa": 130,
+        "forefootSa": 106,
+        "forefootEnergyReturnPct": 63.5,
+        "overall": 89,
+        "gravel": 83,
+        "versatile": 91,
+        "technical": 59,
+        "forefootTraction": 0.81,
+        "lugDepthMm": 3.9,
+        "torsionalRigidityNm": 15.5,
+        "forefootRockerAreaCm2": 8.5
+      },
+      "durability": {
+        "outsoleWearMm": 0.9,
+        "toebox": 1,
+        "heelPadding": 3
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Oct 7, 2026)",
+      "notes": [
+        "Successor to the Zegama 2; no rock plate."
+      ]
+    },
+    {
+      "id": "saucony-peregrine-16",
+      "brand": "Saucony",
+      "model": "Peregrine 16",
+      "discipline": "trail",
+      "plate": "rock",
+      "url": "https://runrepeat.com/saucony-peregrine-16",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Midsole (unnamed)",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat doesn't name the midsole foam or its chemistry"
+        }
+      ],
+      "lab": {
+        "weightG": 278,
+        "heelStackMm": 31.7,
+        "forefootStackMm": 26.9,
+        "heelSa": 124,
+        "forefootSa": 106,
+        "forefootEnergyReturnPct": 64.5,
+        "overall": 88,
+        "gravel": 94,
+        "versatile": 81,
+        "technical": 62,
+        "forefootTraction": 0.72,
+        "lugDepthMm": 3.5,
+        "torsionalRigidityNm": 12.0,
+        "forefootRockerAreaCm2": 9.3
+      },
+      "durability": {
+        "outsoleWearMm": 0.5,
+        "toebox": 2,
+        "heelPadding": 3
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Jun 9, 2026)"
+    },
+    {
+      "id": "salomon-aero-glide-4-grvl",
+      "brand": "Salomon",
+      "model": "Aero Glide 4 GRVL",
+      "discipline": "trail",
+      "url": "https://runrepeat.com/salomon-aero-glide-4-grvl",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "optiFOAM²",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat names optiFOAM² but doesn't state its chemistry"
+        },
+        {
+          "name": "eTPU",
+          "chemistry": "ETPU",
+          "role": "layer",
+          "note": "RunRepeat: 'an excellent eTPU foam'; the page doesn't say which layer it is"
+        }
+      ],
+      "lab": {
+        "weightG": 275,
+        "heelStackMm": 40.9,
+        "forefootStackMm": 31.7,
+        "heelSa": 146,
+        "forefootSa": 122,
+        "forefootEnergyReturnPct": 73.2,
+        "overall": 88,
+        "gravel": 93,
+        "versatile": 55,
+        "technical": 20,
+        "forefootTraction": 0.54,
+        "lugDepthMm": 2.3,
+        "torsionalRigidityNm": 18.1,
+        "forefootRockerAreaCm2": 11.5
+      },
+      "durability": {
+        "outsoleWearMm": 0.7,
+        "toebox": 3,
+        "heelPadding": 3
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated May 27, 2026, updated Nov 27, 2026)",
+      "notes": [
+        "Plate not mentioned on the page."
+      ]
+    },
+    {
+      "id": "n-normal-kjerag",
+      "brand": "NNormal",
+      "model": "Kjerag",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/n-normal-kjerag",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "EExpure",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'this supercritical EVA midsole'"
+        }
+      ],
+      "lab": {
+        "weightG": 214,
+        "heelStackMm": 25.0,
+        "forefootStackMm": 16.4,
+        "heelSa": 115,
+        "forefootSa": 62,
+        "forefootEnergyReturnPct": 62.6,
+        "overall": 89,
+        "gravel": 91,
+        "versatile": 75,
+        "technical": 33,
+        "lugDepthMm": 3.0
+      },
+      "durability": {
+        "outsoleWearMm": 1.0,
+        "toebox": 3,
+        "heelPadding": 2
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Nov 12, 2024, updated May 14, 2025)",
+      "notes": [
+        "Torsional rigidity given only as 3/5.",
+        "RunRepeat's only NNormal review."
+      ]
+    },
+    {
+      "id": "nike-acg-pegasus-trail",
+      "brand": "Nike",
+      "model": "ACG Pegasus Trail",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/nike-acg-pegasus-trail",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "ReactX",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat names ReactX but doesn't state its chemistry"
+        }
+      ],
+      "lab": {
+        "weightG": 289,
+        "heelStackMm": 34.1,
+        "forefootStackMm": 25.6,
+        "heelSa": 135,
+        "forefootSa": 106,
+        "forefootEnergyReturnPct": 56.3,
+        "overall": 82,
+        "gravel": 90,
+        "versatile": 60,
+        "technical": 44,
+        "forefootTraction": 0.69,
+        "lugDepthMm": 3.1,
+        "torsionalRigidityNm": 12.5,
+        "forefootRockerAreaCm2": 8.6
+      },
+      "durability": {
+        "outsoleWearMm": 0.7,
+        "toebox": 1,
+        "heelPadding": 5
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated May 5, 2026, updated Nov 27, 2026)"
+    },
+    {
+      "id": "salomon-aero-blaze-4-grvl",
+      "brand": "Salomon",
+      "model": "Aero Blaze 4 GRVL",
+      "discipline": "trail",
+      "url": "https://runrepeat.com/salomon-aero-blaze-4-grvl",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "optiFOAM²",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat names optiFOAM² but doesn't state its chemistry"
+        }
+      ],
+      "lab": {
+        "weightG": 258,
+        "heelStackMm": 35.2,
+        "forefootStackMm": 26.3,
+        "heelSa": 145,
+        "forefootSa": 109,
+        "forefootEnergyReturnPct": 73.5,
+        "overall": 88,
+        "gravel": 94,
+        "versatile": 55,
+        "technical": 27,
+        "forefootTraction": 0.56,
+        "lugDepthMm": 2.2,
+        "torsionalRigidityNm": 16.9,
+        "forefootRockerAreaCm2": 10.6
+      },
+      "durability": {
+        "outsoleWearMm": 1.1,
+        "toebox": 4,
+        "heelPadding": 3
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Oct 30, 2026)",
+      "notes": [
+        "Plate not mentioned on the page."
+      ]
+    },
+    {
+      "id": "hoka-challenger-8",
+      "brand": "HOKA",
+      "model": "Challenger 8",
+      "discipline": "trail",
+      "url": "https://runrepeat.com/hoka-challenger-8",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "CMEVA",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'its compression-molded EVA foam feels outdated'"
+        }
+      ],
+      "lab": {
+        "weightG": 269,
+        "heelStackMm": 40.2,
+        "forefootStackMm": 30.1,
+        "heelSa": 152,
+        "forefootSa": 116,
+        "forefootEnergyReturnPct": 58.1,
+        "overall": 83,
+        "gravel": 87,
+        "versatile": 76,
+        "technical": 46,
+        "forefootTraction": 0.55,
+        "lugDepthMm": 3.7,
+        "torsionalRigidityNm": 12.0,
+        "forefootRockerAreaCm2": 14.1
+      },
+      "durability": {
+        "outsoleWearMm": 0.6,
+        "toebox": 4,
+        "heelPadding": 5
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Oct 27, 2025, updated Nov 27, 2026)",
+      "notes": [
+        "Plate not mentioned on the page."
+      ]
+    },
+    {
+      "id": "asics-blazeblast",
+      "brand": "ASICS",
+      "model": "Blazeblast",
+      "discipline": "trail",
+      "url": "https://runrepeat.com/asics-blazeblast",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "FF Blast Max",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat names FF Blast Max but doesn't state its chemistry"
+        },
+        {
+          "name": "Trampoline Pod",
+          "chemistry": "Unknown",
+          "role": "layer",
+          "note": "Forefoot pod; RunRepeat doesn't state its chemistry"
+        }
+      ],
+      "lab": {
+        "weightG": 264,
+        "heelStackMm": 42.1,
+        "forefootStackMm": 34.9,
+        "heelSa": 151,
+        "forefootSa": 131,
+        "forefootEnergyReturnPct": 63.3,
+        "overall": 86,
+        "gravel": 95,
+        "versatile": 57,
+        "technical": 27,
+        "forefootTraction": 1.06,
+        "lugDepthMm": 2.3,
+        "torsionalRigidityNm": 17.4,
+        "forefootRockerAreaCm2": 10.6
+      },
+      "durability": {
+        "outsoleWearMm": 0.9,
+        "toebox": 3,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Nov 1, 2026)",
+      "notes": [
+        "Plate not mentioned on the page."
+      ]
+    },
+    {
+      "id": "altra-lone-peak-9",
+      "brand": "Altra",
+      "model": "Lone Peak 9",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/altra-lone-peak-9",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Altra EGO",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'Altra EGO, which is their basic EVA foam'"
+        }
+      ],
+      "lab": {
+        "weightG": 309,
+        "heelStackMm": 23.3,
+        "forefootStackMm": 23.3,
+        "heelSa": 96,
+        "forefootSa": 82,
+        "forefootEnergyReturnPct": 57.6,
+        "overall": 82,
+        "gravel": 77,
+        "versatile": 85,
+        "technical": 56,
+        "lugDepthMm": 3.8,
+        "forefootRockerAreaCm2": 6.7
+      },
+      "durability": {
+        "outsoleWearMm": 0.8,
+        "toebox": 3,
+        "heelPadding": 3
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Mar 25, 2025, updated Nov 27, 2026)",
+      "notes": [
+        "RunRepeat tested the Lone Peak 9+ (Vibram outsole).",
+        "Torsional rigidity given only as 3/5."
+      ]
+    },
+    {
+      "id": "new-balance-fuel-cell-rebel-trail",
+      "brand": "New Balance",
+      "model": "FuelCell Rebel Trail",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/new-balance-fuel-cell-rebel-trail",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "FuelCell",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat names FuelCell but doesn't state its chemistry"
+        }
+      ],
+      "lab": {
+        "weightG": 289,
+        "heelStackMm": 30.6,
+        "forefootStackMm": 25.3,
+        "heelSa": 113,
+        "forefootSa": 96,
+        "forefootEnergyReturnPct": 57.8,
+        "overall": 84,
+        "gravel": 65,
+        "versatile": 86,
+        "technical": 72,
+        "forefootTraction": 0.76,
+        "lugDepthMm": 4.0,
+        "torsionalRigidityNm": 13.5,
+        "forefootRockerAreaCm2": 7.4
+      },
+      "durability": {
+        "outsoleWearMm": 0.7,
+        "toebox": 2,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Nov 2, 2026)"
+    },
+    {
+      "id": "hoka-mafate-5",
+      "brand": "HOKA",
+      "model": "Mafate 5",
+      "discipline": "trail",
+      "plate": "other",
+      "url": "https://runrepeat.com/hoka-mafate-5",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Supercritical EVA",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'supercritical EVA'"
+        },
+        {
+          "name": "Compression-molded EVA",
+          "chemistry": "EVA",
+          "role": "layer",
+          "note": "RunRepeat: 'firmer compression-molded EVA'"
+        }
+      ],
+      "lab": {
+        "weightG": 315,
+        "heelStackMm": 42.9,
+        "forefootStackMm": 33.9,
+        "heelSa": 160,
+        "forefootSa": 117,
+        "forefootEnergyReturnPct": 63.1,
+        "overall": 84,
+        "gravel": 58,
+        "versatile": 89,
+        "technical": 76,
+        "forefootTraction": 0.66,
+        "lugDepthMm": 4.4,
+        "torsionalRigidityNm": 20.0,
+        "forefootRockerAreaCm2": 11.5
+      },
+      "durability": {
+        "outsoleWearMm": 0.5,
+        "toebox": 3,
+        "heelPadding": 3
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Oct 25, 2025, updated Jun 29, 2026)",
+      "notes": [
+        "Replaces the Mafate Speed 4.",
+        "Forefoot stiffener: RunRepeat says 'It's not a classic carbon plate'. TPU cage for stability."
+      ]
+    },
+    {
+      "id": "salomon-genesis-2",
+      "brand": "Salomon",
+      "model": "Genesis 2",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/salomon-genesis-2",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "optiFOAM",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'The optiFOAM midsole uses an EVA-based compound'"
+        }
+      ],
+      "lab": {
+        "weightG": 286,
+        "heelStackMm": 32.7,
+        "forefootStackMm": 24.0,
+        "heelSa": 106,
+        "forefootSa": 94,
+        "forefootEnergyReturnPct": 51.9,
+        "overall": 84,
+        "gravel": 68,
+        "versatile": 89,
+        "technical": 75,
+        "forefootTraction": 0.7,
+        "lugDepthMm": 3.9,
+        "torsionalRigidityNm": 16.6,
+        "forefootRockerAreaCm2": 9.7
+      },
+      "durability": {
+        "outsoleWearMm": 0.4,
+        "toebox": 3,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Oct 29, 2026)",
+      "notes": [
+        "Successor to the original (non-S/Lab) Genesis."
+      ]
+    },
+    {
+      "id": "kiprun-kipsummit-max",
+      "brand": "KIPRUN",
+      "model": "Kipsummit Max",
+      "discipline": "trail",
+      "url": "https://runrepeat.com/kiprun-kipsummit-max",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Fastech+",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat: 'Fastech+ supercritical foam'; it mentions A-TPU once but doesn't tie it to this midsole, so the chemistry isn't assumed"
+        }
+      ],
+      "lab": {
+        "weightG": 275,
+        "heelStackMm": 35.5,
+        "forefootStackMm": 27.4,
+        "heelSa": 137,
+        "forefootSa": 113,
+        "forefootEnergyReturnPct": 73.8,
+        "overall": 87,
+        "gravel": 85,
+        "versatile": 81,
+        "technical": 46,
+        "forefootTraction": 0.72,
+        "lugDepthMm": 3.5,
+        "torsionalRigidityNm": 13.8,
+        "forefootRockerAreaCm2": 13.6
+      },
+      "durability": {
+        "outsoleWearMm": 0.8,
+        "toebox": 4,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Apr 26, 2026)",
+      "notes": [
+        "Plate not mentioned on the page."
+      ]
+    },
+    {
+      "id": "altra-timp-6",
+      "brand": "Altra",
+      "model": "Timp 6",
+      "discipline": "trail",
+      "url": "https://runrepeat.com/altra-timp-6",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "EGO MAX",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat names EGO MAX but doesn't state its chemistry"
+        }
+      ],
+      "lab": {
+        "weightG": 289,
+        "heelStackMm": 30.0,
+        "forefootStackMm": 29.2,
+        "heelSa": 119,
+        "forefootSa": 120,
+        "forefootEnergyReturnPct": 58.5,
+        "overall": 84,
+        "gravel": 85,
+        "versatile": 81,
+        "technical": 68,
+        "forefootTraction": 0.76,
+        "lugDepthMm": 3.3,
+        "torsionalRigidityNm": 12.5,
+        "forefootRockerAreaCm2": 6.5
+      },
+      "durability": {
+        "outsoleWearMm": 0.6,
+        "toebox": 4,
+        "heelPadding": 1
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Jul 10, 2026)",
+      "notes": [
+        "Replaces the Timp 5.",
+        "Plate not mentioned on the page."
+      ]
+    },
+    {
+      "id": "altra-experience-wild-3",
+      "brand": "Altra",
+      "model": "Experience Wild 3",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/altra-experience-wild-3",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "EGO P35",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat names EGO P35 but doesn't state its chemistry"
+        }
+      ],
+      "lab": {
+        "weightG": 283,
+        "heelStackMm": 29.9,
+        "forefootStackMm": 24.7,
+        "heelSa": 125,
+        "forefootSa": 98,
+        "forefootEnergyReturnPct": 53.0,
+        "overall": 83,
+        "gravel": 84,
+        "versatile": 70,
+        "technical": 52,
+        "forefootTraction": 0.9,
+        "lugDepthMm": 3.6,
+        "torsionalRigidityNm": 12.8,
+        "forefootRockerAreaCm2": 6.9
+      },
+      "durability": {
+        "outsoleWearMm": 0.5,
+        "toebox": 3,
+        "heelPadding": 2
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Oct 29, 2026)",
+      "notes": [
+        "RunRepeat tested the Vibram '3+' version."
+      ]
+    },
+    {
+      "id": "on-cloudultra-pro",
+      "brand": "On",
+      "model": "Cloudultra Pro",
+      "discipline": "trail",
+      "plate": "fiberglass",
+      "url": "https://runrepeat.com/on-cloudultra-pro",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Helion HF (lower layer)",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat names Helion HF (lower layer) but doesn't state its chemistry"
+        },
+        {
+          "name": "Helion HF (upper layer)",
+          "chemistry": "Unknown",
+          "role": "layer",
+          "note": "RunRepeat names Helion HF (upper layer) but doesn't state its chemistry"
+        }
+      ],
+      "lab": {
+        "weightG": 266,
+        "heelStackMm": 35.7,
+        "forefootStackMm": 31.1,
+        "heelSa": 140,
+        "forefootSa": 120,
+        "forefootEnergyReturnPct": 72.7,
+        "overall": 87,
+        "gravel": 77,
+        "versatile": 91,
+        "technical": 71,
+        "forefootTraction": 0.65,
+        "lugDepthMm": 4.3,
+        "torsionalRigidityNm": 17.3,
+        "forefootRockerAreaCm2": 10.4
+      },
+      "durability": {
+        "outsoleWearMm": 1.0,
+        "toebox": 2,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Aug 5, 2026)",
+      "notes": [
+        "Fiberglass Speedboard plate, not carbon."
+      ]
+    },
+    {
+      "id": "brooks-cascadia-20",
+      "brand": "Brooks",
+      "model": "Cascadia 20",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/brooks-cascadia-20",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "DNA Flash v2",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "Chemistry not stated on this page (the Catamount 4 page calls DNA Flash v2 EVA-based)"
+        }
+      ],
+      "lab": {
+        "weightG": 298,
+        "heelStackMm": 37.9,
+        "forefootStackMm": 29.1,
+        "heelSa": 136,
+        "forefootSa": 121,
+        "forefootEnergyReturnPct": 59.8,
+        "overall": 87,
+        "gravel": 89,
+        "versatile": 82,
+        "technical": 61,
+        "forefootTraction": 0.79,
+        "lugDepthMm": 3.4,
+        "torsionalRigidityNm": 15.6,
+        "forefootRockerAreaCm2": 10.7
+      },
+      "durability": {
+        "outsoleWearMm": 1.0,
+        "toebox": 2,
+        "heelPadding": 1
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Jul 26, 2026, updated Nov 27, 2026)"
+    },
+    {
+      "id": "salomon-ultra-glide-4",
+      "brand": "Salomon",
+      "model": "Ultra Glide 4",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/salomon-ultra-glide-4",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Energy Foam",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat names Energy Foam but doesn't state its chemistry"
+        }
+      ],
+      "lab": {
+        "weightG": 295,
+        "heelStackMm": 38.6,
+        "forefootStackMm": 31.1,
+        "heelSa": 122,
+        "forefootSa": 121,
+        "forefootEnergyReturnPct": 51.6,
+        "overall": 79,
+        "gravel": 77,
+        "versatile": 84,
+        "technical": 60,
+        "forefootTraction": 0.68,
+        "lugDepthMm": 3.9,
+        "torsionalRigidityNm": 15.6,
+        "forefootRockerAreaCm2": 11.1
+      },
+      "durability": {
+        "outsoleWearMm": 0.7,
+        "toebox": 4,
+        "heelPadding": 2
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated May 31, 2026, updated Dec 3, 2026)"
+    },
+    {
+      "id": "altra-olympus-6",
+      "brand": "Altra",
+      "model": "Olympus 6",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/altra-olympus-6",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "CMEVA",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'a typical EVA midsole'"
+        }
+      ],
+      "lab": {
+        "weightG": 357,
+        "heelStackMm": 32.2,
+        "forefootStackMm": 31.5,
+        "heelSa": 123,
+        "forefootSa": 120,
+        "forefootEnergyReturnPct": 56.5,
+        "overall": 80,
+        "gravel": 80,
+        "versatile": 77,
+        "technical": 60,
+        "lugDepthMm": 3.5
+      },
+      "durability": {
+        "outsoleWearMm": 0.8,
+        "toebox": 5,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Sep 11, 2024, updated Feb 17, 2026)",
+      "notes": [
+        "Torsional rigidity given only as 4/5."
+      ]
+    },
+    {
+      "id": "adidas-terrex-agravic-speed",
+      "brand": "adidas",
+      "model": "Terrex Agravic Speed",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/adidas-terrex-agravic-speed",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Lightstrike Pro",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "Chemistry not stated; Lightstrike Pro is TPEE in some models and A-TPU in others, so it isn't assumed"
+        }
+      ],
+      "lab": {
+        "weightG": 232,
+        "heelStackMm": 30.9,
+        "forefootStackMm": 24.0,
+        "heelSa": 126,
+        "forefootSa": 107,
+        "forefootEnergyReturnPct": 67.8,
+        "overall": 84,
+        "gravel": 91,
+        "versatile": 74,
+        "technical": 50,
+        "forefootTraction": 0.75,
+        "lugDepthMm": 3.0,
+        "torsionalRigidityNm": 10.3,
+        "forefootRockerAreaCm2": 12.9
+      },
+      "durability": {
+        "outsoleWearMm": 0.6,
+        "toebox": 4,
+        "heelPadding": 3
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Jun 4, 2026, updated Dec 3, 2026)"
+    },
+    {
+      "id": "on-cloudultra-3",
+      "brand": "On",
+      "model": "Cloudultra 3",
+      "discipline": "trail",
+      "plate": "rock",
+      "url": "https://runrepeat.com/on-cloudultra-3",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Helion HF",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat names Helion HF but doesn't state its chemistry"
+        }
+      ],
+      "lab": {
+        "weightG": 278,
+        "heelStackMm": 32.1,
+        "forefootStackMm": 26.7,
+        "heelSa": 124,
+        "forefootSa": 110,
+        "forefootEnergyReturnPct": 54.0,
+        "overall": 81,
+        "gravel": 87,
+        "versatile": 65,
+        "technical": 33,
+        "forefootTraction": 0.56,
+        "lugDepthMm": 3.0,
+        "torsionalRigidityNm": 15.0,
+        "forefootRockerAreaCm2": 10.7
+      },
+      "durability": {
+        "outsoleWearMm": 0.7,
+        "toebox": 5,
+        "heelPadding": 3
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Aug 16, 2026)",
+      "notes": [
+        "Speedboard plate, listed as a rock plate; material not stated."
+      ]
+    },
+    {
+      "id": "asics-trabuco-max-4",
+      "brand": "ASICS",
+      "model": "Trabuco Max 4",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/asics-trabuco-max-4",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "FF Blast+",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat names FF Blast+ but doesn't state its chemistry"
+        }
+      ],
+      "lab": {
+        "weightG": 312,
+        "heelStackMm": 39.3,
+        "forefootStackMm": 33.2,
+        "heelSa": 125,
+        "forefootSa": 127,
+        "forefootEnergyReturnPct": 58.1,
+        "overall": 78,
+        "gravel": 86,
+        "versatile": 62,
+        "technical": 39,
+        "forefootTraction": 0.81,
+        "lugDepthMm": 3.1,
+        "torsionalRigidityNm": 25.6,
+        "forefootRockerAreaCm2": 13.5
+      },
+      "durability": {
+        "outsoleWearMm": 1.7,
+        "toebox": 3,
+        "heelPadding": 5
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Sep 26, 2025)"
+    },
+    {
+      "id": "nike-kiger-10",
+      "brand": "Nike",
+      "model": "Kiger 10",
+      "discipline": "trail",
+      "plate": "rock",
+      "url": "https://runrepeat.com/nike-kiger-10",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Cushlon 3.0",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'the EVA-based Cushlon 3.0'"
+        }
+      ],
+      "lab": {
+        "weightG": 261,
+        "heelStackMm": 28.3,
+        "forefootStackMm": 24.6,
+        "heelSa": 122,
+        "forefootSa": 82,
+        "forefootEnergyReturnPct": 58.3,
+        "overall": 77,
+        "gravel": 81,
+        "versatile": 77,
+        "technical": 59,
+        "forefootTraction": 0.64,
+        "lugDepthMm": 3.3,
+        "forefootRockerAreaCm2": 6.1
+      },
+      "durability": {
+        "outsoleWearMm": 0.5,
+        "toebox": 5,
+        "heelPadding": 5
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Nov 20, 2025)",
+      "notes": [
+        "Replaces the Terra Kiger 9.",
+        "Torsional rigidity given only as 2/5."
+      ]
+    },
+    {
+      "id": "adidas-terrex-agravic-4",
+      "brand": "adidas",
+      "model": "Terrex Agravic 4",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/adidas-terrex-agravic-4",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Lightstrike",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat names Lightstrike but doesn't state its chemistry"
+        }
+      ],
+      "lab": {
+        "weightG": 283,
+        "heelStackMm": 32.6,
+        "forefootStackMm": 23.5,
+        "heelSa": 122,
+        "forefootSa": 102,
+        "forefootEnergyReturnPct": 55.2,
+        "overall": 78,
+        "gravel": 87,
+        "versatile": 63,
+        "technical": 44,
+        "forefootTraction": 0.7,
+        "lugDepthMm": 3.1,
+        "torsionalRigidityNm": 14.5,
+        "forefootRockerAreaCm2": 10.2
+      },
+      "durability": {
+        "outsoleWearMm": 0.5,
+        "toebox": 1,
+        "heelPadding": 2
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Mar 24, 2026)"
+    },
+    {
+      "id": "la-sportiva-prodigio-2",
+      "brand": "La Sportiva",
+      "model": "Prodigio 2",
+      "discipline": "trail",
+      "plate": "rock",
+      "url": "https://runrepeat.com/la-sportiva-prodigio-2",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "XFlow",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'nitrogen-infused XFlow supercritical EVA foam'"
+        }
+      ],
+      "lab": {
+        "weightG": 281,
+        "heelStackMm": 31.3,
+        "forefootStackMm": 24.5,
+        "heelSa": 119,
+        "forefootSa": 94,
+        "forefootEnergyReturnPct": 68.1,
+        "overall": 84,
+        "gravel": 88,
+        "versatile": 72,
+        "technical": 43,
+        "forefootTraction": 0.87,
+        "lugDepthMm": 3.2,
+        "torsionalRigidityNm": 18.3,
+        "forefootRockerAreaCm2": 10.0
+      },
+      "durability": {
+        "outsoleWearMm": 0.9,
+        "toebox": 4,
+        "heelPadding": 3
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Oct 12, 2026)",
+      "notes": [
+        "Flow Film rock plate (nylon and polyurethane), no carbon."
+      ]
+    },
+    {
+      "id": "la-sportiva-prodigio-pro",
+      "brand": "La Sportiva",
+      "model": "Prodigio Pro",
+      "discipline": "trail",
+      "plate": "rock",
+      "url": "https://runrepeat.com/la-sportiva-prodigio-pro",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "XFlow Speed",
+          "chemistry": "TPU",
+          "role": "main",
+          "note": "RunRepeat: 'XFlow Speed, which in this model is a supercritical TPU blend'"
+        },
+        {
+          "name": "Heel foam",
+          "chemistry": "EVA",
+          "role": "layer",
+          "note": "RunRepeat: 'more EVA in the heel and more TPU in the forefoot'"
+        }
+      ],
+      "lab": {
+        "weightG": 272,
+        "heelStackMm": 29.4,
+        "forefootStackMm": 25.3,
+        "heelSa": 123,
+        "forefootSa": 98,
+        "forefootEnergyReturnPct": 72.1,
+        "overall": 85,
+        "gravel": 84,
+        "versatile": 90,
+        "technical": 77,
+        "forefootTraction": 0.74,
+        "lugDepthMm": 3.0,
+        "torsionalRigidityNm": 14.0,
+        "forefootRockerAreaCm2": 10.1
+      },
+      "durability": {
+        "outsoleWearMm": 0.9,
+        "toebox": 4,
+        "heelPadding": 3
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Mar 17, 2026, updated Dec 3, 2026)",
+      "favourite": "Your latest buy"
+    },
+    {
+      "id": "adidas-terrex-agravic-tt",
+      "brand": "adidas",
+      "model": "Terrex Agravic TT",
+      "discipline": "trail",
+      "plate": "rock",
+      "url": "https://runrepeat.com/adidas-terrex-agravic-tt",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Lightstrike Pro (top layer)",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "Chemistry not stated; Lightstrike Pro is TPEE in some models and A-TPU in others"
+        },
+        {
+          "name": "Lightstrike (bottom layer)",
+          "chemistry": "Unknown",
+          "role": "layer",
+          "note": "RunRepeat: 'a bottom layer of standard Lightstrike'; it also mentions 'the EVA carrier foam' without tying it to this layer"
+        }
+      ],
+      "lab": {
+        "weightG": 301,
+        "heelStackMm": 34.9,
+        "forefootStackMm": 25.8,
+        "heelSa": 124,
+        "forefootSa": 100,
+        "forefootEnergyReturnPct": 64.5,
+        "overall": 80,
+        "gravel": 54,
+        "versatile": 84,
+        "technical": 72,
+        "forefootTraction": 0.69,
+        "lugDepthMm": 4.1,
+        "torsionalRigidityNm": 12.6,
+        "forefootRockerAreaCm2": 10.0
+      },
+      "durability": {
+        "outsoleWearMm": 0.6,
+        "toebox": 1,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Mar 26, 2026, updated Dec 3, 2026)",
+      "notes": [
+        "TPE and fiberglass rock plate, not carbon."
+      ]
+    },
+    {
+      "id": "topo-terraventure-5",
+      "brand": "Topo",
+      "model": "Terraventure 5",
+      "discipline": "trail",
+      "plate": "rock",
+      "url": "https://runrepeat.com/topo-terraventure-5",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "ZipFoam",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat names ZipFoam but doesn't state its chemistry"
+        }
+      ],
+      "lab": {
+        "weightG": 301,
+        "heelStackMm": 25.8,
+        "forefootStackMm": 21.2,
+        "heelSa": 111,
+        "forefootSa": 77,
+        "forefootEnergyReturnPct": 52.8,
+        "overall": 85,
+        "gravel": 72,
+        "versatile": 92,
+        "technical": 75,
+        "forefootTraction": 1.07,
+        "lugDepthMm": 4.0,
+        "torsionalRigidityNm": 13.3,
+        "forefootRockerAreaCm2": 9.4
+      },
+      "durability": {
+        "outsoleWearMm": 0.9,
+        "toebox": 3,
+        "heelPadding": 2
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Aug 14, 2026)"
+    },
+    {
+      "id": "hoka-stinson-8",
+      "brand": "HOKA",
+      "model": "Stinson 8",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/hoka-stinson-8",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Upper layer",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat calls the midsole 'the EVA foam'"
+        },
+        {
+          "name": "Lower layer",
+          "chemistry": "EVA",
+          "role": "layer",
+          "note": "Same general wording; softer 34.9 AC layer"
+        }
+      ],
+      "lab": {
+        "weightG": 320,
+        "heelStackMm": 41.9,
+        "forefootStackMm": 33.3,
+        "heelSa": 132,
+        "forefootSa": 123,
+        "forefootEnergyReturnPct": 53.4,
+        "overall": 79,
+        "gravel": 85,
+        "versatile": 48,
+        "technical": 27,
+        "forefootTraction": 0.59,
+        "lugDepthMm": 3.3,
+        "torsionalRigidityNm": 25.0,
+        "forefootRockerAreaCm2": 10.7
+      },
+      "durability": {
+        "outsoleWearMm": 0.7,
+        "toebox": 4,
+        "heelPadding": 3
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Sep 28, 2026)",
+      "notes": [
+        "RunRepeat: 'comes without a carbon plate'; no rock plate listed."
+      ]
+    },
+    {
+      "id": "salomon-thundercross",
+      "brand": "Salomon",
+      "model": "Thundercross",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/salomon-thundercross",
+      "categoryHints": [
+        "fell"
+      ],
+      "foam": [
+        {
+          "name": "EnergyFOAM",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'an EVA+OBC mix'"
+        }
+      ],
+      "lab": {
+        "weightG": 271,
+        "heelStackMm": 27.6,
+        "forefootStackMm": 24.6,
+        "heelSa": 104,
+        "forefootSa": 89,
+        "forefootEnergyReturnPct": 53.7,
+        "overall": 81,
+        "gravel": 61,
+        "versatile": 83,
+        "technical": 75,
+        "lugDepthMm": 4.0
+      },
+      "durability": {
+        "outsoleWearMm": 0.9,
+        "toebox": 4,
+        "heelPadding": 3
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Dec 21, 2023, updated Apr 16, 2026)",
+      "notes": [
+        "RunRepeat lists it for mud and soft ground.",
+        "Torsional rigidity given only as 4/5."
+      ]
+    },
+    {
+      "id": "merrell-mtl-speed-arc-peak",
+      "brand": "Merrell",
+      "model": "MTL SpeedArc Peak",
+      "discipline": "trail",
+      "plate": "carbon",
+      "url": "https://runrepeat.com/merrell-mtl-speed-arc-peak",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Top layer",
+          "chemistry": "PEBA",
+          "role": "main",
+          "note": "RunRepeat: 'its top layer of PEBA foam'"
+        },
+        {
+          "name": "Second foam",
+          "chemistry": "Unknown",
+          "role": "layer",
+          "note": "RunRepeat mentions a dual-layer midsole but doesn't name the second foam"
+        }
+      ],
+      "lab": {
+        "weightG": 303,
+        "heelStackMm": 37.0,
+        "forefootStackMm": 26.1,
+        "heelSa": 135,
+        "forefootSa": 88,
+        "forefootEnergyReturnPct": 64.1,
+        "overall": 86,
+        "gravel": 75,
+        "versatile": 94,
+        "technical": 72,
+        "forefootTraction": 1.02,
+        "lugDepthMm": 3.7,
+        "torsionalRigidityNm": 16.9,
+        "forefootRockerAreaCm2": 8.2
+      },
+      "durability": {
+        "outsoleWearMm": 0.8,
+        "toebox": 3,
+        "heelPadding": 1
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Aug 12, 2026)"
+    },
+    {
+      "id": "brooks-catamount-4",
+      "brand": "Brooks",
+      "model": "Catamount 4",
+      "discipline": "trail",
+      "plate": "rock",
+      "url": "https://runrepeat.com/brooks-catamount-4",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "DNA Flash v2",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'this EVA-based compound'"
+        }
+      ],
+      "lab": {
+        "weightG": 264,
+        "heelStackMm": 31.5,
+        "forefootStackMm": 23.1,
+        "heelSa": 123,
+        "forefootSa": 99,
+        "forefootEnergyReturnPct": 58.7,
+        "overall": 82,
+        "gravel": 88,
+        "versatile": 65,
+        "technical": 38,
+        "forefootTraction": 0.69,
+        "lugDepthMm": 3.1,
+        "torsionalRigidityNm": 16.8,
+        "forefootRockerAreaCm2": 10.8
+      },
+      "durability": {
+        "outsoleWearMm": 1.1,
+        "toebox": 3,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Aug 7, 2026)",
+      "notes": [
+        "SkyVault plate that 'acts as a rock plate'."
+      ]
+    },
+    {
+      "id": "topo-ultraventure-4",
+      "brand": "Topo",
+      "model": "Ultraventure 4",
+      "discipline": "trail",
+      "url": "https://runrepeat.com/topo-ultraventure-4",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "ZipFoam",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'The EVA-based ZipFoam compound'"
+        }
+      ],
+      "lab": {
+        "weightG": 286,
+        "heelStackMm": 35.1,
+        "forefootStackMm": 28.5,
+        "heelSa": 129,
+        "forefootSa": 107,
+        "forefootEnergyReturnPct": 55.0,
+        "overall": 81,
+        "gravel": 82,
+        "versatile": 78,
+        "technical": 48,
+        "lugDepthMm": 3.2
+      },
+      "durability": {
+        "outsoleWearMm": 0.6,
+        "toebox": 2,
+        "heelPadding": 2
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Aug 6, 2025)",
+      "notes": [
+        "Plate not stated (the outsole 'makes a rock plate unnecessary')."
+      ]
+    },
+    {
+      "id": "altra-superior-7",
+      "brand": "Altra",
+      "model": "Superior 7",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/altra-superior-7",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Midsole",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'a compression-molded EVA foam'"
+        }
+      ],
+      "lab": {
+        "weightG": 235,
+        "heelStackMm": 20.6,
+        "forefootStackMm": 20.0,
+        "heelSa": 89,
+        "forefootSa": 75,
+        "forefootEnergyReturnPct": 56.2,
+        "overall": 78,
+        "gravel": 82,
+        "versatile": 61,
+        "technical": 48,
+        "forefootTraction": 0.66,
+        "lugDepthMm": 3.5,
+        "torsionalRigidityNm": 8.5,
+        "forefootRockerAreaCm2": 5.8
+      },
+      "durability": {
+        "outsoleWearMm": 0.7,
+        "toebox": 3,
+        "heelPadding": 5
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Jan 18, 2026)"
+    },
+    {
+      "id": "mount-to-coast-m-1",
+      "brand": "Mount to Coast",
+      "model": "M1",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/mount-to-coast-m-1",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "JetCell",
+          "chemistry": "ATPU",
+          "role": "main",
+          "note": "RunRepeat: 'based on aliphatic TPU' and calls it 'A-TPU foam'"
+        }
+      ],
+      "lab": {
+        "weightG": 275,
+        "heelStackMm": 38.8,
+        "forefootStackMm": 32.0,
+        "heelSa": 139,
+        "forefootSa": 122,
+        "forefootEnergyReturnPct": 75.8,
+        "overall": 91,
+        "gravel": 78,
+        "versatile": 94,
+        "technical": 81,
+        "forefootTraction": 0.77,
+        "lugDepthMm": 4.3,
+        "torsionalRigidityNm": 16.2,
+        "forefootRockerAreaCm2": 13.0
+      },
+      "durability": {
+        "outsoleWearMm": 0.8,
+        "toebox": 1,
+        "heelPadding": 5
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Aug 11, 2026, updated Nov 27, 2026)",
+      "notes": [
+        "No plate: 'Some may miss a carbon plate here'; 'without the help of a rock plate'.",
+        "Toebox durability 1/5."
+      ]
+    },
+    {
+      "id": "mount-to-coast-h-1",
+      "brand": "Mount to Coast",
+      "model": "H1",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/mount-to-coast-h-1",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "CircleCELL",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat: 'a supercritical foam'; base polymer not stated"
+        }
+      ],
+      "lab": {
+        "weightG": 249,
+        "heelStackMm": 34.5,
+        "forefootStackMm": 26.4,
+        "heelSa": 136,
+        "forefootSa": 110,
+        "forefootEnergyReturnPct": 63.9,
+        "overall": 86,
+        "gravel": 91,
+        "versatile": 59,
+        "technical": 25,
+        "forefootTraction": 0.64,
+        "lugDepthMm": 1.9,
+        "torsionalRigidityNm": 13.9,
+        "forefootRockerAreaCm2": 13.3
+      },
+      "durability": {
+        "outsoleWearMm": 1.4,
+        "toebox": 2,
+        "heelPadding": 5
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Mar 12, 2026, updated Nov 27, 2026)"
+    },
+    {
+      "id": "brooks-caldera-8",
+      "brand": "Brooks",
+      "model": "Caldera 8",
+      "discipline": "trail",
+      "url": "https://runrepeat.com/brooks-caldera-8",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "DNA Loft v3",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'This supercritical EVA compound'"
+        }
+      ],
+      "lab": {
+        "weightG": 309,
+        "heelStackMm": 36.7,
+        "forefootStackMm": 27.9,
+        "heelSa": 129,
+        "forefootSa": 111,
+        "forefootEnergyReturnPct": 58.7,
+        "overall": 79,
+        "gravel": 78,
+        "versatile": 83,
+        "technical": 52,
+        "forefootTraction": 0.59,
+        "lugDepthMm": 3.6,
+        "torsionalRigidityNm": 19.4,
+        "forefootRockerAreaCm2": 11.3
+      },
+      "durability": {
+        "outsoleWearMm": 1.0,
+        "toebox": 2,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Nov 13, 2025)",
+      "notes": [
+        "Plate not stated."
+      ]
+    },
+    {
+      "id": "scarpa-spin-planet",
+      "brand": "Scarpa",
+      "model": "Spin Planet",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/scarpa-spin-planet",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Midsole",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'a basic EVA midsole'"
+        }
+      ],
+      "lab": {
+        "weightG": 322,
+        "heelStackMm": 32.8,
+        "forefootStackMm": 26.6,
+        "overall": 78,
+        "gravel": 79,
+        "versatile": 75,
+        "technical": 52,
+        "lugDepthMm": 3.2
+      },
+      "durability": {
+        "outsoleWearMm": 1.2,
+        "toebox": 3,
+        "heelPadding": 5
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Sep 26, 2024)",
+      "notes": [
+        "Older review method: no cushioning, energy or traction numbers."
+      ]
+    },
+    {
+      "id": "topo-athletic-traverse",
+      "brand": "Topo",
+      "model": "Traverse",
+      "discipline": "trail",
+      "plate": "rock",
+      "url": "https://runrepeat.com/topo-athletic-traverse",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "ZipFoam",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'an EVA-based compound'"
+        }
+      ],
+      "lab": {
+        "weightG": 308,
+        "heelStackMm": 30.8,
+        "forefootStackMm": 26.0,
+        "overall": 81,
+        "gravel": 74,
+        "versatile": 83,
+        "technical": 67,
+        "lugDepthMm": 4.1,
+        "forefootRockerAreaCm2": 8.4
+      },
+      "durability": {
+        "outsoleWearMm": 0.5,
+        "toebox": 2,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Mar 5, 2025, updated Jun 23, 2026)",
+      "notes": [
+        "TPU rock plate in the forefoot."
+      ]
+    },
+    {
+      "id": "salomon-s-lab-pulsar-4",
+      "brand": "Salomon",
+      "model": "S/Lab Pulsar 4",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/salomon-s-lab-pulsar-4",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Energy Foam",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat's only chemistry wording is 'a cheap EVA foam', not tied clearly to this layer"
+        },
+        {
+          "name": "Second foam",
+          "chemistry": "Unknown",
+          "role": "layer",
+          "note": "RunRepeat mentions two foam compounds but names only one"
+        }
+      ],
+      "lab": {
+        "weightG": 247,
+        "heelStackMm": 32.6,
+        "forefootStackMm": 25.5,
+        "heelSa": 133,
+        "forefootSa": 112,
+        "forefootEnergyReturnPct": 57.6,
+        "overall": 78,
+        "gravel": 86,
+        "versatile": 62,
+        "technical": 42,
+        "forefootTraction": 0.55,
+        "lugDepthMm": 3.0,
+        "forefootRockerAreaCm2": 11.1
+      },
+      "durability": {
+        "outsoleWearMm": 0.9,
+        "toebox": 3,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Oct 16, 2025)"
+    },
+    {
+      "id": "altra-olympus-275",
+      "brand": "Altra",
+      "model": "Olympus 275",
+      "discipline": "trail",
+      "url": "https://runrepeat.com/altra-olympus-275",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Midsole",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: compression-molded EVA ('CMEVA')"
+        }
+      ],
+      "lab": {
+        "weightG": 303,
+        "heelStackMm": 30.8,
+        "forefootStackMm": 30.5,
+        "heelSa": 115,
+        "forefootSa": 110,
+        "forefootEnergyReturnPct": 54.7,
+        "overall": 85,
+        "gravel": 83,
+        "versatile": 77,
+        "technical": 55,
+        "forefootTraction": 0.63,
+        "lugDepthMm": 3.5,
+        "torsionalRigidityNm": 14.7,
+        "forefootRockerAreaCm2": 8.2
+      },
+      "durability": {
+        "outsoleWearMm": 0.5,
+        "toebox": 4,
+        "heelPadding": 3
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Dec 24, 2025, updated Dec 3, 2026)",
+      "notes": [
+        "Plate not mentioned on the page."
+      ]
+    },
+    {
+      "id": "la-sportiva-mutant",
+      "brand": "La Sportiva",
+      "model": "Mutant",
+      "discipline": "trail",
+      "plate": "tpu",
+      "url": "https://runrepeat.com/la-sportiva-mutant",
+      "categoryHints": [
+        "fell"
+      ],
+      "foam": [
+        {
+          "name": "Midsole",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'its EVA-based midsole'"
+        }
+      ],
+      "lab": {
+        "weightG": 323,
+        "heelStackMm": 33.2,
+        "forefootStackMm": 21.9,
+        "overall": 78,
+        "gravel": 36,
+        "versatile": 66,
+        "technical": 87,
+        "lugDepthMm": 5.0
+      },
+      "durability": {
+        "outsoleWearMm": 1.6,
+        "toebox": 4,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Mar 13, 2024, updated Mar 26, 2025)",
+      "notes": [
+        "RunRepeat: 'absolutely perfect for navigating surfaces like mud, roots, deep grass, or marsh trails'."
+      ]
+    },
+    {
+      "id": "the-north-face-vectiv-enduris-3",
+      "brand": "The North Face",
+      "model": "Vectiv Enduris 3",
+      "discipline": "trail",
+      "plate": "tpu",
+      "url": "https://runrepeat.com/the-north-face-vectiv-enduris-3",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Midsole",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'The EVA-based foam'"
+        }
+      ],
+      "lab": {
+        "weightG": 275,
+        "heelStackMm": 35.8,
+        "forefootStackMm": 24.2,
+        "overall": 76,
+        "gravel": 70,
+        "versatile": 78,
+        "technical": 54,
+        "lugDepthMm": 3.3,
+        "forefootRockerAreaCm2": 13.7
+      },
+      "durability": {
+        "outsoleWearMm": 0.8,
+        "toebox": 4,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Mar 5, 2025, updated Jun 1, 2026)",
+      "notes": [
+        "Three-quarter TPU plate, 'not carbon fiber'."
+      ]
+    },
+    {
+      "id": "saucony-endorphin-rift",
+      "brand": "Saucony",
+      "model": "Endorphin Rift",
+      "discipline": "trail",
+      "plate": "rock",
+      "url": "https://runrepeat.com/saucony-endorphin-rift",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Midsole",
+          "chemistry": "PEBA",
+          "role": "main",
+          "note": "RunRepeat: 'a Pebax-based foam shaped into pellets'"
+        }
+      ],
+      "lab": {
+        "weightG": 255,
+        "heelStackMm": 33.0,
+        "forefootStackMm": 25.1,
+        "overall": 79,
+        "gravel": 72,
+        "versatile": 80,
+        "technical": 62,
+        "lugDepthMm": 4.5
+      },
+      "durability": {
+        "outsoleWearMm": 0.2,
+        "toebox": 4,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Jan 22, 2024, updated May 15, 2025)",
+      "notes": [
+        "Flexible rock plate."
+      ]
+    },
+    {
+      "id": "topo-athletic-mtn-racer-3",
+      "brand": "Topo",
+      "model": "MTN Racer 3",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/topo-athletic-mtn-racer-3",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "ZipFoam",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat names ZipFoam but doesn't state its chemistry"
+        }
+      ],
+      "lab": {
+        "weightG": 286,
+        "heelStackMm": 33.5,
+        "forefootStackMm": 26.6,
+        "overall": 76,
+        "gravel": 64,
+        "versatile": 78,
+        "technical": 57,
+        "lugDepthMm": 4.2,
+        "forefootRockerAreaCm2": 11.0
+      },
+      "durability": {
+        "outsoleWearMm": 0.5,
+        "toebox": 2,
+        "heelPadding": 2
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Mar 3, 2025)"
+    },
+    {
+      "id": "hoka-zinal-2",
+      "brand": "HOKA",
+      "model": "Zinal 2",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/hoka-zinal-2",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "CMEVA",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'The CMEVA midsole'"
+        }
+      ],
+      "lab": {
+        "weightG": 213,
+        "heelStackMm": 29.8,
+        "forefootStackMm": 22.6,
+        "overall": 77,
+        "gravel": 73,
+        "versatile": 80,
+        "technical": 55,
+        "lugDepthMm": 3.7
+      },
+      "durability": {
+        "outsoleWearMm": 1.5,
+        "toebox": 1,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Sep 13, 2023, updated Dec 22, 2024)"
+    },
+    {
+      "id": "inov-8-trailfly-max",
+      "brand": "Inov-8",
+      "model": "Trailfly Max",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/inov-8-trailfly-max",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Flyspeed Pro",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'a supercritical, nitrogen-infused EVA foam'"
+        }
+      ],
+      "lab": {
+        "weightG": 289,
+        "heelStackMm": 37.1,
+        "forefootStackMm": 29.5,
+        "heelSa": 125,
+        "forefootSa": 114,
+        "forefootEnergyReturnPct": 54.8,
+        "overall": 79,
+        "gravel": 76,
+        "versatile": 82,
+        "technical": 58,
+        "forefootTraction": 0.65,
+        "lugDepthMm": 3.4,
+        "forefootRockerAreaCm2": 8.7
+      },
+      "durability": {
+        "outsoleWearMm": 0.7,
+        "toebox": 3,
+        "heelPadding": 3
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Nov 6, 2025, updated Jul 11, 2026)"
+    },
+    {
+      "id": "inov-8-trail-fly-speed-v-2",
+      "brand": "Inov-8",
+      "model": "Trailfly Speed v2",
+      "discipline": "trail",
+      "plate": "rock",
+      "url": "https://runrepeat.com/inov-8-trail-fly-speed-v-2",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Powerflow Pro",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat names Powerflow Pro but doesn't state its chemistry"
+        }
+      ],
+      "lab": {
+        "weightG": 286,
+        "heelStackMm": 25.5,
+        "forefootStackMm": 20.1,
+        "heelSa": 97,
+        "forefootSa": 76,
+        "forefootEnergyReturnPct": 60.5,
+        "overall": 76,
+        "gravel": 82,
+        "versatile": 65,
+        "technical": 30,
+        "forefootTraction": 0.62,
+        "lugDepthMm": 3.5,
+        "torsionalRigidityNm": 10.5,
+        "forefootRockerAreaCm2": 3.8
+      },
+      "durability": {
+        "outsoleWearMm": 0.9,
+        "toebox": 5,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Sep 2, 2026)"
+    },
+    {
+      "id": "brooks-ghost-trail",
+      "brand": "Brooks",
+      "model": "Ghost Trail",
+      "discipline": "trail",
+      "url": "https://runrepeat.com/brooks-ghost-trail",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "DNA Loft v3",
+          "chemistry": "EVA",
+          "role": "main",
+          "note": "RunRepeat: 'an EVA-based compound infused with nitrogen'"
+        }
+      ],
+      "lab": {
+        "weightG": 295,
+        "heelStackMm": 38.3,
+        "forefootStackMm": 26.8,
+        "heelSa": 124,
+        "forefootSa": 102,
+        "forefootEnergyReturnPct": 63.2,
+        "overall": 83,
+        "gravel": 89,
+        "versatile": 63,
+        "technical": 35,
+        "forefootTraction": 0.62,
+        "lugDepthMm": 2.7,
+        "torsionalRigidityNm": 14.1,
+        "forefootRockerAreaCm2": 13.7
+      },
+      "durability": {
+        "outsoleWearMm": 0.7,
+        "toebox": 3,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated May 24, 2026, updated Nov 28, 2026)",
+      "notes": [
+        "Plate not mentioned on the page."
+      ]
+    },
+    {
+      "id": "on-cloudsurfer-trail-2",
+      "brand": "On",
+      "model": "Cloudsurfer Trail 2",
+      "discipline": "trail",
+      "url": "https://runrepeat.com/on-cloudsurfer-trail-2",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Helion",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat names Helion but doesn't state its chemistry"
+        }
+      ],
+      "lab": {
+        "weightG": 283,
+        "heelStackMm": 40.8,
+        "forefootStackMm": 26.8,
+        "heelSa": 124,
+        "forefootSa": 98,
+        "forefootEnergyReturnPct": 51.0,
+        "overall": 78,
+        "gravel": 87,
+        "versatile": 60,
+        "technical": 36,
+        "forefootTraction": 0.59,
+        "lugDepthMm": 2.0,
+        "torsionalRigidityNm": 16.7,
+        "forefootRockerAreaCm2": 14.3
+      },
+      "durability": {
+        "outsoleWearMm": 0.5,
+        "toebox": 3,
+        "heelPadding": 4
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Jan 21, 2026, updated Jul 1, 2026)",
+      "notes": [
+        "Plate not mentioned on the page."
+      ]
+    },
+    {
+      "id": "new-balance-fresh-foam-x-garoe-v-2",
+      "brand": "New Balance",
+      "model": "Fresh Foam X Garoe v2",
+      "discipline": "trail",
+      "plate": "none",
+      "url": "https://runrepeat.com/new-balance-fresh-foam-x-garoe-v-2",
+      "categoryHints": [],
+      "foam": [
+        {
+          "name": "Fresh Foam X",
+          "chemistry": "Unknown",
+          "role": "main",
+          "note": "RunRepeat names Fresh Foam X but doesn't state its chemistry"
+        }
+      ],
+      "lab": {
+        "weightG": 269,
+        "heelStackMm": 38.4,
+        "forefootStackMm": 27.4,
+        "heelSa": 136,
+        "forefootSa": 106,
+        "forefootEnergyReturnPct": 62.7,
+        "overall": 76,
+        "gravel": 82,
+        "versatile": 56,
+        "technical": 39,
+        "lugDepthMm": 3.2,
+        "forefootRockerAreaCm2": 10.7
+      },
+      "durability": {
+        "outsoleWearMm": 0.9,
+        "toebox": 3,
+        "heelPadding": 2
+      },
+      "labSource": "RunRepeat review, read 2026-12-22 (page dated Nov 21, 2025)"
+    },
+    {
+      "id": "nnormal-tomir-2",
+      "brand": "NNormal",
+      "model": "Tomir 2",
+      "discipline": "trail",
+      "untested": true,
+      "categoryHints": [
+        "mountain"
+      ],
+      "foam": [],
+      "lab": {},
+      "durability": {},
+      "labSource": "Not lab-tested by RunRepeat yet",
+      "notes": [
+        "Your short-mountain pick. RunRepeat hasn't reviewed it (only the NNormal Kjerag)."
+      ],
+      "favourite": "One of your favourites"
+    },
+    {
+      "id": "norda-001",
+      "brand": "Norda",
+      "model": "001",
+      "discipline": "trail",
+      "untested": true,
+      "categoryHints": [
+        "mountain",
+        "ultra"
+      ],
+      "foam": [],
+      "lab": {},
+      "durability": {},
+      "labSource": "Not lab-tested by RunRepeat yet",
+      "notes": [
+        "RunRepeat has no Norda reviews."
+      ]
+    },
+    {
+      "id": "norda-002",
+      "brand": "Norda",
+      "model": "002",
+      "discipline": "trail",
+      "untested": true,
+      "categoryHints": [
+        "ultra",
+        "trail-daily"
+      ],
+      "foam": [],
+      "lab": {},
+      "durability": {},
+      "labSource": "Not lab-tested by RunRepeat yet",
+      "notes": [
+        "RunRepeat has no Norda reviews."
+      ]
+    },
+    {
+      "id": "scarpa-spin-st",
+      "brand": "Scarpa",
+      "model": "Spin ST",
+      "discipline": "trail",
+      "untested": true,
+      "categoryHints": [
+        "fell"
+      ],
+      "foam": [],
+      "lab": {},
+      "durability": {},
+      "labSource": "Not lab-tested by RunRepeat yet",
+      "favourite": "Your fell shoe",
+      "notes": [
+        "One of your fell shoes. You think the lugs are about 7 mm: not measured, so not scored.",
+        "Not in RunRepeat's trail catalogue (checked 2026-12-22)."
+      ]
+    },
+    {
+      "id": "adidas-terrex-agravic-speed-pro-sg",
+      "brand": "adidas",
+      "model": "Terrex Agravic Speed Pro SG",
+      "discipline": "trail",
+      "untested": true,
+      "categoryHints": [
+        "fell"
+      ],
+      "foam": [],
+      "lab": {},
+      "durability": {},
+      "labSource": "Not lab-tested by RunRepeat yet",
+      "favourite": "Your fell shoe",
+      "notes": [
+        "One of your fell shoes. You think the lugs are about 7 mm: not measured, so not scored.",
+        "Not in RunRepeat's trail catalogue (checked 2026-12-22)."
+      ]
     }
   ]
 }

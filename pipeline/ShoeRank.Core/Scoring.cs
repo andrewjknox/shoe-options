@@ -3,7 +3,7 @@ namespace ShoeRank.Core;
 public sealed record Part(string Key, double? Raw, double? Score, double Weight, double Share);
 
 public sealed record Scored(
-    string ShoeId, double Score, double Coverage, List<Part> Parts, double? Price, string PriceSource)
+    string ShoeId, double Score, double Coverage, List<Part> Parts, double? Price, string PriceSource, double LabCoverage = 1)
 {
     /// <summary>Everything in the score except price, and price's share: score = Rest + PriceShare * priceScore.</summary>
     public double Rest => Parts.Where(p => p.Key != "price" && p.Score is not null).Sum(p => p.Share * p.Score!.Value);
@@ -14,31 +14,44 @@ public sealed record Target(double? ForNumberOne, double? ForChart);
 
 public static class Scoring
 {
-    public static readonly string[] PartKeys = ["sa", "energy", "weight", "stability", "durability", "rocker", "price"];
+    public static readonly string[] PartKeys = ["sa", "energy", "weight", "stability", "durability", "rocker", "traction", "lugs", "rigidity", "lowStack", "terrain", "price"];
 
     /// <summary>
     /// Scores the cohort (eligible shoes that fit the category) 0-100.
     /// Lab measures scale between the cohort's lowest and highest, so the best scores 100.
     /// A part with no data is dropped and the rest re-weighted; Coverage says how much weight had data.
+    /// With scaleAgainst (lanes with ScaleAcrossDiscipline), lab measures scale between the lowest and highest
+    /// of those shoes instead: a small lane's weakest shoe isn't automatically 0.
     /// </summary>
     public static List<Scored> Score(
-        IReadOnlyList<Shoe> cohort, CategoryConfig cat, Config config, IReadOnlyDictionary<string, PriceStats> prices)
+        IReadOnlyList<Shoe> cohort, CategoryConfig cat, Config config, IReadOnlyDictionary<string, PriceStats> prices,
+        IReadOnlyList<Shoe>? scaleAgainst = null)
     {
+        var basis = scaleAgainst is { Count: > 0 } ? scaleAgainst : cohort;
         var scale = config.PriceScales[cat.Price];
         var w = cat.Weights;
         var weights = new Dictionary<string, double>
         {
             ["sa"] = w.Sa, ["energy"] = w.Energy, ["weight"] = w.Weight, ["stability"] = w.Stability,
             ["durability"] = w.Durability, ["rocker"] = w.Rocker, ["price"] = w.Price,
+            ["traction"] = w.Traction, ["lugs"] = w.Lugs, ["rigidity"] = w.Rigidity, ["lowStack"] = w.LowStack,
+            ["terrain"] = w.Terrain,
         };
         double total = weights.Values.Sum();
 
-        var sa = MinMax(cohort, s => s.Lab.ForefootSa, higherIsBetter: true);
-        var er = MinMax(cohort, s => s.Lab.ForefootEnergyReturnPct, higherIsBetter: true);
-        var wt = MinMax(cohort, s => s.Lab.WeightG, higherIsBetter: false);
-        var stab = MinMax(cohort, s => s.Lab.Stability, higherIsBetter: true);
-        var rock = MinMax(cohort, s => s.Lab.ForefootRockerAreaCm2, higherIsBetter: true);
-        var wear = MinMax(cohort, s => s.Durability.OutsoleWearMm, higherIsBetter: false);
+        var sa = MinMax(basis, s => s.Lab.ForefootSa, higherIsBetter: true);
+        var er = MinMax(basis, s => s.Lab.ForefootEnergyReturnPct, higherIsBetter: true);
+        var wt = MinMax(basis, s => s.Lab.WeightG, higherIsBetter: false);
+        var stab = MinMax(basis, s => s.Lab.Stability, higherIsBetter: true);
+        var rock = MinMax(basis, s => s.Lab.ForefootRockerAreaCm2, higherIsBetter: true);
+        var wear = MinMax(basis, s => s.Durability.OutsoleWearMm, higherIsBetter: false);
+        var grip = MinMax(basis, s => s.Lab.ForefootTraction, higherIsBetter: true);
+        var lugs = MinMax(basis, s => s.Lab.LugDepthMm, higherIsBetter: true);
+        var rigid = MinMax(basis, s => s.Lab.TorsionalRigidityNm, higherIsBetter: true);
+        // Ground feel: a lower forefoot stack scores higher (fell shoes want to be close to the ground).
+        var low = MinMax(basis, s => s.Lab.ForefootStackMm, higherIsBetter: false);
+        // Terrain: RunRepeat's own rating for this lane's kind of running (technical for Mountain, and so on).
+        var terr = MinMax(basis, s => RuleEngine.FitScore(s, cat), higherIsBetter: true);
 
         var result = new List<Scored>();
         foreach (var shoe in cohort)
@@ -52,6 +65,11 @@ public static class Scoring
                 ["stability"] = (shoe.Lab.Stability, stab(shoe)),
                 ["durability"] = Durability(shoe, wear(shoe)),
                 ["rocker"] = (shoe.Lab.ForefootRockerAreaCm2, rock(shoe)),
+                ["traction"] = (shoe.Lab.ForefootTraction, grip(shoe)),
+                ["lugs"] = (shoe.Lab.LugDepthMm, lugs(shoe)),
+                ["rigidity"] = (shoe.Lab.TorsionalRigidityNm, rigid(shoe)),
+                ["lowStack"] = (shoe.Lab.ForefootStackMm, low(shoe)),
+                ["terrain"] = (RuleEngine.FitScore(shoe, cat), terr(shoe)),
                 // An unknown price never flatters a shoe: it scores config.MissingPriceScore.
                 ["price"] = (p, p is { } gbp ? scale.Score(gbp) : config.MissingPriceScore),
             };
@@ -64,16 +82,25 @@ public static class Scoring
             double score = parts.Where(x => x.Share > 0).Sum(x => x.Share * x.Score!.Value);
             double coverage = total > 0 ? PartKeys.Where(k => weights[k] > 0 && raw[k].Raw is not null)
                                                   .Sum(k => weights[k]) / total : 0;
+            // Lab coverage leaves price out: a missing price has its own rule (it scores 0).
+            double labTotal = total - weights["price"];
+            double labCoverage = labTotal > 0 ? PartKeys.Where(k => k != "price" && weights[k] > 0 && raw[k].Raw is not null)
+                                                        .Sum(k => weights[k]) / labTotal : 1;
 
             result.Add(new(shoe.Id, Math.Round(score, 1), Math.Round(coverage, 2), parts, p,
-                           ps?.CurrentSource ?? "unknown"));
+                           ps?.CurrentSource ?? "unknown", Math.Round(labCoverage, 2)));
         }
-        return Rank(result);
+        return Rank(result, cat.MinCoverage);
     }
 
-    /// <summary>Highest score first; ties go to the cheaper shoe, then by id so the order is stable.</summary>
-    public static List<Scored> Rank(IEnumerable<Scored> scored) =>
-        scored.OrderByDescending(s => s.Score)
+    /// <summary>
+    /// Highest score first; ties go to the cheaper shoe, then by id so the order is stable.
+    /// With minCoverage, shoes whose lab numbers cover less of the lab weighting (price aside) rank below every shoe that
+    /// meets it: missing parts are still dropped and re-weighted, but thin data can't outrank full data.
+    /// </summary>
+    public static List<Scored> Rank(IEnumerable<Scored> scored, double minCoverage = 0) =>
+        scored.OrderByDescending(s => s.LabCoverage >= minCoverage)
+              .ThenByDescending(s => s.Score)
               .ThenBy(s => s.Price ?? double.MaxValue)
               .ThenBy(s => s.ShoeId, StringComparer.Ordinal)
               .ToList();
@@ -82,12 +109,15 @@ public static class Scoring
     /// The price a shoe must drop to (everything else unchanged) to go #1, or to enter the chart.
     /// Null when no price, however low, gets it there. Rounded down to the pound.
     /// </summary>
-    public static Target TargetPrice(Scored shoe, IReadOnlyList<Scored> ranked, PriceScale scale, int chartSize)
+    public static Target TargetPrice(Scored shoe, IReadOnlyList<Scored> ranked, PriceScale scale, int chartSize,
+        double minCoverage = 0)
     {
         var others = ranked.Where(s => s.ShoeId != shoe.ShoeId).ToList();
         double? For(Scored? rival)
         {
             if (rival is null || shoe.PriceShare <= 0) return null;
+            // Thin data ranks below full data whatever the price.
+            if (shoe.LabCoverage < minCoverage && rival.LabCoverage >= minCoverage) return null;
             // Need Rest + share * ps > rival.Score; the extra 0.05 survives the score's rounding.
             double ps = (rival.Score + 0.05 - shoe.Rest) / shoe.PriceShare;
             if (ps > 100) return null;
@@ -115,6 +145,6 @@ public static class Scoring
         double lo = vals.Min(), hi = vals.Max();
         return s => get(s) is not { } v ? null
             : hi == lo ? 100
-            : (higherIsBetter ? (v - lo) : (hi - v)) / (hi - lo) * 100;
+            : Math.Clamp((higherIsBetter ? (v - lo) : (hi - v)) / (hi - lo) * 100, 0, 100);
     }
 }

@@ -2,6 +2,23 @@
 // written by the C# pipeline. Nothing here scores anything: it only displays.
 const D = window.SHOES;
 const CATS = D.categories;
+// Road and trail are separate charts. Which one you're looking at follows the page (a lane, a shoe),
+// otherwise the last one picked on the home page.
+const DISC = { road: "Road", trail: "Trail" };
+const catsIn = d => CATS.filter(c => c.discipline === d);
+const DISC_KEY = "foamrules.discipline";
+const savedDisc = () => { try { const d = localStorage.getItem(DISC_KEY); return DISC[d] ? d : "road"; } catch { return "road"; } };
+const saveDisc = d => { try { localStorage.setItem(DISC_KEY, d); } catch { /* private mode */ } };
+const pageDisc = () => {
+  const cat = CATS.find(c => c.key === document.body.dataset.cat);
+  if (cat) return cat.discipline;
+  const id = new URLSearchParams(location.search).get("id");
+  if (id && D.shoes[id]) return D.shoes[id].shoe.discipline;
+  if (DISC[location.hash.slice(1)]) return location.hash.slice(1);
+  return savedDisc();
+};
+// The forefoot SA floor a discipline's foam-ruled lanes apply (trail lanes set their own).
+const saFloor = d => Math.max(0, ...catsIn(d).filter(c => c.foamRules).map(c => c.minForefootSa));
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const gbp = v => v == null ? "£?" : "£" + (Number.isInteger(v) ? v : v.toFixed(2));
 const shoeOf = id => D.shoes[id];
@@ -19,6 +36,11 @@ const PARTS = {
   stability:  { label: "Stability",     fmt: v => `${v}` },
   durability: { label: "Durability",    fmt: v => `${v}/5` },
   rocker:     { label: "Rocker",        fmt: v => `${v} cm²` },
+  traction:   { label: "Traction",      fmt: v => `${v}` },
+  lugs:       { label: "Lug depth",     fmt: v => `${v} mm` },
+  rigidity:   { label: "Torsional rigidity", fmt: v => `${v} Nm` },
+  lowStack:   { label: "Ground feel",   fmt: v => `${v} mm stack` },
+  terrain:    { label: "RunRepeat terrain score", fmt: v => `${v}` },
   price:      { label: "Price",         fmt: v => gbp(v) },
 };
 
@@ -28,11 +50,12 @@ const BADGES = {
   "rrp-assumed":       ["gap", "RRP, no reading", "No price reading yet: scored at its UK RRP"],
   "no-price":          ["alert", "No UK price", "No UK price logged: scored as if £220+ until one is"],
   "data-gaps":         ["gap", "Data gaps", "Some lab numbers are missing: those parts are left out and the rest re-weighted"],
+  "thin-data":         ["alert", "Thin data", "Lab numbers cover too little of the weighting: ranked below the shoes with fuller data"],
   "unverified":        ["gap", "Rule unverified", "A hard rule couldn't be checked yet (missing lab number)"],
   "stability-warning": ["warn", "Stability warning", `RunRepeat stability under ${D.rules.unstableBelow}`],
 };
 const badge = code => { const [cls, txt, tip] = BADGES[code] || ["gap", code, ""]; return `<span class="badge ${cls}" title="${esc(tip)}">${esc(txt)}</span>`; };
-const favBadge = s => s.favourite ? `<span class="badge fav" title="${esc(s.favourite)}">♥ ${s.favourite.startsWith("Lightstrike") ? "Fav foam" : "Fav line"}</span>` : "";
+const favBadge = s => s.favourite ? `<span class="badge fav" title="${esc(s.favourite)}">♥ ${s.favourite.startsWith("Lightstrike") ? "Fav foam" : s.favourite === "Your latest buy" ? "Just bought" : s.favourite.startsWith("Your") || s.favourite.startsWith("One of your") ? "Your pick" : "Fav line"}</span>` : "";
 
 const mainFoam = s => s.foam.filter(f => f.role === "main").map(f => `${f.name} · ${chem(f.chemistry)}`).join(" + ")
   + s.foam.filter(f => f.role !== "main").map(f => ` + ${f.name} (${chem(f.chemistry)} ${f.role})`).join("");
@@ -52,7 +75,7 @@ function tickerItems() {
       <span>Published <b>${esc(fmtDate(D.generated))}</b></span>
       <span>${D.previousWeek ? `Previous chart <b>W${weekNo(D.previousWeek)}</b>` : "<b>First chart</b>: every entry is new"}</span>
       <span>Runner <b>${D.runner.weightKg} kg · ${D.runner.heightCm} cm · ${esc(D.runner.strike)}</b></span>
-      <span>Road shoes · <b>UK prices${D.runner.shoeSizeUk ? ` · size ${D.runner.shoeSizeUk}` : ""}</b></span>`;
+      <span>Road &amp; trail · <b>UK prices${D.runner.shoeSizeUk ? ` · size ${D.runner.shoeSizeUk}` : ""}</b></span>`;
 }
 
 // The ticker scrolls on its own whenever it's wider than the screen (always on a phone).
@@ -81,14 +104,17 @@ function ticker(el) {
 
 (function chrome() {
   const here = location.pathname.split("/").pop() || "index.html";
-  const nav = [["index.html", "Charts"], ...CATS.map(c => [`${c.key}.html`, c.label]), null, ["excluded.html", "Excluded"], ["rules.html", "Rules"]];
+  const disc = pageDisc(), other = disc === "road" ? "trail" : "road";
+  const lanes = catsIn(disc);
+  const nav = [["index.html", "Charts"], ...lanes.map(c => [`${c.key}.html`, c.label, "lane"]), [`index.html#${other}`, `${DISC[other]} →`, "switch"],
+    null, ["excluded.html", "Excluded"], ["rules.html", "Rules"]];
   const head = document.createElement("header");
   head.innerHTML = `
     <a class="skip" href="#main">Skip to the chart</a>
     <div class="top"><div class="wrap">
       <a class="brand" href="index.html">Foam <span>Rules</span></a>
       <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav"><i aria-hidden="true"></i>Menu</button>
-      <nav class="nav" id="site-nav" aria-label="Pages">${nav.map((n, i) => n ? `<a href="${n[0]}"${n[0] === here ? ' aria-current="page"' : ""}${i > CATS.length ? ' class="small"' : ""}>${n[1]}</a>` : '<span class="sep" aria-hidden="true"></span>').join("")}</nav>
+      <nav class="nav" id="site-nav" aria-label="Pages">${nav.map((n, i) => n ? `<a href="${n[0]}"${n[0] === here ? ' aria-current="page"' : ""}${n[2] ? ` class="${n[2]}"` : i > lanes.length + 1 ? ' class="small"' : ""}>${n[1]}</a>` : '<span class="sep" aria-hidden="true"></span>').join("")}</nav>
     </div></div>
     <div class="ticker" role="note" aria-label="Chart facts"><div class="wrap"><div class="track">
       <div class="grp">${tickerItems()}</div><div class="grp" aria-hidden="true">${tickerItems()}</div>

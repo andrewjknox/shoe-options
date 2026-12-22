@@ -1,4 +1,4 @@
-// One category's chart: easy.html, tempo.html, race.html, long.html (body data-cat).
+// One lane's chart (body data-cat): road easy/tempo/race/long, trail trail-daily/ultra/mountain-ultra/mountain/fell.
 (function () {
   const key = document.body.dataset.cat;
   const cat = CATS.find(c => c.key === key);
@@ -10,9 +10,17 @@
     .map(([k, v]) => `${PARTS[k].label} ${v}%`).join(" · ");
 
   const notIn = Object.entries(D.shoes)
-    .filter(([, v]) => !v.excluded && v.notIn[key])
+    .filter(([, v]) => !v.excluded && !v.shoe.untested && v.notIn[key])
     .map(([id, v]) => ({ id, v, why: v.notIn[key] }));
-  const excludedCount = Object.values(D.shoes).filter(v => v.excluded).length;
+  // Shoes RunRepeat hasn't lab-tested: tracked and priced here, ranked once a review lands.
+  const untested = Object.entries(D.shoes)
+    .filter(([, v]) => v.shoe.untested && v.shoe.discipline === cat.discipline && v.shoe.categoryHints.includes(key))
+    .map(([id, v]) => ({ id, v }));
+  const excludedCount = Object.values(D.shoes).filter(v => v.excluded && v.shoe.discipline === cat.discipline).length;
+  // Lanes that bend a hard rule say so up front.
+  const ruleNote = cat.discipline === "road" ? "" : !cat.foamRules
+    ? `Foam rules waived${cat.minForefootSa ? ` · forefoot SA ${cat.minForefootSa}+` : " · no SA floor"}`
+    : `Foam rules apply · forefoot SA ${cat.minForefootSa}+`;
   document.title = `${cat.label} top ${D.chartSize} · Foam Rules`;
 
   main.innerHTML = `
@@ -24,6 +32,7 @@
         <div>${cat.ranking.length} eligible shoe${cat.ranking.length === 1 ? "" : "s"}</div>
         <div>Price scale <b>${gbp(cat.priceScale.best)}</b> = 100 · <b>${gbp(cat.priceScale.worst)}</b> = 0</div>
         <div>${D.previousWeek ? `vs week ${weekNo(D.previousWeek)}` : "<b>First chart</b>"}</div>
+        ${ruleNote ? `<div><b>${esc(ruleNote)}</b></div>` : ""}
       </div>
     </div>
     <p class="lede">${esc(cat.blurb)}</p>
@@ -43,8 +52,15 @@
       <span class="r">${e.score.toFixed(1)} · ${gbp(e.price)}${e.target.forChart != null ? ` · in at ${gbp(e.target.forChart)}` : ""}</span></li>`).join("")}</ol>
   </div></section>` : ""}
 
+  ${untested.length ? `<section class="sec"><div class="wrap">
+    <div class="sec-head"><h2>Not lab-tested yet</h2><p>Shoes worth a look that RunRepeat hasn't reviewed. Prices are tracked; they join the chart when the lab numbers do, never on guesses.</p></div>
+    <ol class="list">${untested.map(n => `<li><span class="n">—</span>
+      <span class="nm"><a href="${link(n.id)}">${esc(n.v.shoe.brand)} ${esc(n.v.shoe.model)}</a></span>
+      <span class="r">${n.v.price.current != null ? gbp(n.v.price.current) : "No price yet"}</span></li>`).join("")}</ol>
+  </div></section>` : ""}
+
   <section class="sec"><div class="wrap">
-    <div class="sec-head"><h2>Not in this chart</h2><p>Shoes that pass every hard rule but don't fit ${esc(cat.label.toLowerCase())} running. ${excludedCount} more are <a href="excluded.html">excluded outright</a>.</p></div>
+    <div class="sec-head"><h2>Not in this chart</h2><p>${cat.discipline === "road" ? `Shoes that pass every hard rule but don't fit ${esc(cat.label.toLowerCase())} running.` : `${DISC[cat.discipline]} shoes charted elsewhere: the wrong kind of running, or a rule this lane keeps.`} ${excludedCount} more are <a href="excluded.html">excluded outright</a>.</p></div>
     ${notIn.length ? `<ol class="list">${notIn.map(n => `<li><span class="n">—</span>
       <span class="nm"><a href="${link(n.id)}">${esc(n.v.shoe.brand)} ${esc(n.v.shoe.model)}</a></span>
       <span class="r">${esc(n.why)}</span></li>`).join("")}</ol>` : `<p class="empty">Every eligible shoe is in this chart</p>`}

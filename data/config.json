@@ -1,5 +1,5 @@
 {
-  "_about": "Scoring weights and thresholds. Tune here; no code changes needed. Weights per category need not sum to 100: parts with missing data are dropped and the rest re-weighted. minFit: the RunRepeat sub-score (daily/tempo/race) a shoe needs to be scored in that chart; rules.minCategoryFit is the fallback.",
+  "_about": "Scoring weights and thresholds. Tune here; no code changes needed. Weights per category need not sum to 100: parts with missing data are dropped and the rest re-weighted. minFit: the RunRepeat sub-score (daily/tempo/race) a shoe needs to be scored in that chart; rules.minCategoryFit is the fallback. Trail lanes: discipline \"trail\"; foamRules false waives the foam rules for that lane; minForefootSa sets a lane's own SA floor (0 = none); fit \"hint\" means the catalogue's tags decide; terrain scores the lane's own RunRepeat rating (its fit score); trail-only parts: traction, lugs, rigidity (torsional, Nm), lowStack (lower forefoot stack scores higher). allowCarbonPlate false bans carbon-plated shoes from a lane (all trail lanes). scaleAcrossDiscipline scales a lane's lab parts against every lab-tested shoe in its discipline rather than just the lane's own shoes. minCoverage: a shoe whose lab numbers cover less than this share of the lab weighting (price aside, it has its own rule) ranks below every shoe that meets it (missing parts are still dropped and re-weighted, never filled).",
   "runner": {
     "weightKg": 93,
     "heightCm": 191,
@@ -21,8 +21,14 @@
         "stability": 15,
         "durability": 10,
         "rocker": 0,
-        "price": 20
-      }
+        "price": 20,
+        "traction": 0,
+        "lugs": 0,
+        "rigidity": 0,
+        "lowStack": 0,
+        "terrain": 0
+      },
+      "discipline": "road"
     },
     "tempo": {
       "label": "Tempo",
@@ -37,8 +43,14 @@
         "stability": 10,
         "durability": 0,
         "rocker": 0,
-        "price": 25
-      }
+        "price": 25,
+        "traction": 0,
+        "lugs": 0,
+        "rigidity": 0,
+        "lowStack": 0,
+        "terrain": 0
+      },
+      "discipline": "road"
     },
     "race": {
       "label": "Race",
@@ -53,8 +65,14 @@
         "stability": 15,
         "durability": 0,
         "rocker": 0,
-        "price": 20
-      }
+        "price": 20,
+        "traction": 0,
+        "lugs": 0,
+        "rigidity": 0,
+        "lowStack": 0,
+        "terrain": 0
+      },
+      "discipline": "road"
     },
     "long": {
       "label": "Long",
@@ -69,8 +87,147 @@
         "stability": 5,
         "durability": 5,
         "rocker": 15,
-        "price": 15
-      }
+        "price": 15,
+        "traction": 0,
+        "lugs": 0,
+        "rigidity": 0,
+        "lowStack": 0,
+        "terrain": 0
+      },
+      "discipline": "road"
+    },
+    "trail-daily": {
+      "label": "Daily",
+      "discipline": "trail",
+      "blurb": "River paths, gravel, grass and light mud: most of the miles. The one trail lane that keeps the foam rules.",
+      "fit": "gravel",
+      "minFit": 70,
+      "price": "training",
+      "minForefootSa": 100,
+      "weights": {
+        "sa": 10,
+        "energy": 15,
+        "weight": 10,
+        "stability": 0,
+        "durability": 20,
+        "rocker": 0,
+        "price": 15,
+        "traction": 15,
+        "lugs": 0,
+        "rigidity": 5,
+        "lowStack": 0,
+        "terrain": 10
+      },
+      "allowCarbonPlate": false,
+      "scaleAcrossDiscipline": true,
+      "minCoverage": 0.8
+    },
+    "ultra": {
+      "label": "Ultra",
+      "discipline": "trail",
+      "blurb": "Long days on runnable trail. Cushion that's still there at the end, durability and steady grip.",
+      "fit": "versatile",
+      "price": "training",
+      "minForefootSa": 0,
+      "weights": {
+        "sa": 15,
+        "energy": 10,
+        "weight": 10,
+        "stability": 0,
+        "durability": 20,
+        "rocker": 0,
+        "price": 15,
+        "traction": 10,
+        "lugs": 0,
+        "rigidity": 10,
+        "lowStack": 0,
+        "terrain": 10
+      },
+      "minFit": 70,
+      "foamRules": false,
+      "allowCarbonPlate": false,
+      "scaleAcrossDiscipline": true,
+      "minCoverage": 0.8
+    },
+    "mountain-ultra": {
+      "label": "Mountain ultra",
+      "discipline": "trail",
+      "price": "training",
+      "foamRules": false,
+      "minForefootSa": 0,
+      "allowCarbonPlate": false,
+      "scaleAcrossDiscipline": true,
+      "fit": "technical",
+      "minFit": 70,
+      "blurb": "Long days on rock and steep ground. Protection and durability first: sharp rock shreds soft foam, and there are hours of it.",
+      "weights": {
+        "sa": 15,
+        "energy": 5,
+        "weight": 0,
+        "stability": 0,
+        "durability": 25,
+        "rocker": 0,
+        "price": 15,
+        "traction": 15,
+        "lugs": 0,
+        "rigidity": 10,
+        "lowStack": 0,
+        "terrain": 15
+      },
+      "minCoverage": 0.8
+    },
+    "mountain": {
+      "label": "Mountain",
+      "discipline": "trail",
+      "blurb": "Short and steep on technical ground. Light, close to the rock, precise and grippy.",
+      "fit": "technical",
+      "minFit": 70,
+      "price": "training",
+      "minForefootSa": 0,
+      "weights": {
+        "sa": 0,
+        "energy": 0,
+        "weight": 20,
+        "stability": 0,
+        "durability": 10,
+        "rocker": 0,
+        "price": 15,
+        "traction": 15,
+        "lugs": 5,
+        "rigidity": 5,
+        "lowStack": 10,
+        "terrain": 20
+      },
+      "foamRules": false,
+      "allowCarbonPlate": false,
+      "scaleAcrossDiscipline": true,
+      "minCoverage": 0.8
+    },
+    "fell": {
+      "label": "Fell",
+      "discipline": "trail",
+      "blurb": "Bog, grass and mud. Lug depth first, then feel for the ground; cushion isn't the point, so the foam rules don't apply.",
+      "fit": "hint",
+      "price": "training",
+      "foamRules": false,
+      "minForefootSa": 0,
+      "weights": {
+        "sa": 0,
+        "energy": 0,
+        "weight": 15,
+        "stability": 0,
+        "durability": 5,
+        "rocker": 0,
+        "price": 10,
+        "traction": 0,
+        "lugs": 50,
+        "rigidity": 5,
+        "lowStack": 15,
+        "terrain": 0
+      },
+      "allowCarbonPlate": false,
+      "scaleAcrossDiscipline": true,
+      "minCoverage": 0.8
     }
   },
   "priceScales": {

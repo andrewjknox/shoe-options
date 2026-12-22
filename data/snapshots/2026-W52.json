@@ -171,6 +171,561 @@
         "score": 33.4,
         "price": 98.99
       }
+    ],
+    "trail-daily": [
+      {
+        "shoe": "asics-blazeblast",
+        "pos": 1,
+        "score": 64.5
+      },
+      {
+        "shoe": "brooks-cascadia-elite",
+        "pos": 2,
+        "score": 62
+      },
+      {
+        "shoe": "adidas-terrex-agravic-sl",
+        "pos": 3,
+        "score": 59.2
+      },
+      {
+        "shoe": "adidas-terrex-agravic-speed-ultra-2",
+        "pos": 4,
+        "score": 58.4
+      },
+      {
+        "shoe": "mount-to-coast-m-1",
+        "pos": 5,
+        "score": 56.8
+      },
+      {
+        "shoe": "kiprun-kipsummit-max",
+        "pos": 6,
+        "score": 56.3
+      },
+      {
+        "shoe": "adidas-terrex-agravic-speed",
+        "pos": 7,
+        "score": 55.7
+      },
+      {
+        "shoe": "salomon-aero-blaze-4-grvl",
+        "pos": 8,
+        "score": 52
+      },
+      {
+        "shoe": "on-cloudultra-pro",
+        "pos": 9,
+        "score": 51.4
+      },
+      {
+        "shoe": "asics-trabuco-max-4",
+        "pos": 10,
+        "score": 49.6
+      },
+      {
+        "shoe": "saucony-peregrine-16",
+        "pos": 11,
+        "score": 48.6
+      },
+      {
+        "shoe": "asics-trabuco-14",
+        "pos": 12,
+        "score": 48
+      },
+      {
+        "shoe": "mount-to-coast-h-1",
+        "pos": 13,
+        "score": 47.3
+      },
+      {
+        "shoe": "altra-timp-6",
+        "pos": 14,
+        "score": 45.9
+      },
+      {
+        "shoe": "brooks-cascadia-20",
+        "pos": 15,
+        "score": 44.1
+      },
+      {
+        "shoe": "salomon-s-lab-pulsar-4",
+        "pos": 16,
+        "score": 43.9
+      },
+      {
+        "shoe": "nike-acg-pegasus-trail",
+        "pos": 17,
+        "score": 42.6
+      },
+      {
+        "shoe": "on-cloudultra-3",
+        "pos": 18,
+        "score": 42
+      },
+      {
+        "shoe": "salomon-ultra-glide-4",
+        "pos": 19,
+        "score": 40.3
+      },
+      {
+        "shoe": "adidas-terrex-agravic-4",
+        "pos": 20,
+        "score": 39.1
+      },
+      {
+        "shoe": "saucony-endorphin-rift",
+        "pos": 21,
+        "score": 55.5
+      },
+      {
+        "shoe": "new-balance-fresh-foam-x-hierro-v9",
+        "pos": 22,
+        "score": 52.6
+      },
+      {
+        "shoe": "new-balance-fresh-foam-x-garoe-v-2",
+        "pos": 23,
+        "score": 48
+      }
+    ],
+    "ultra": [
+      {
+        "shoe": "mount-to-coast-m-1",
+        "pos": 1,
+        "score": 59
+      },
+      {
+        "shoe": "brooks-cascadia-elite",
+        "pos": 2,
+        "score": 56.1
+      },
+      {
+        "shoe": "on-cloudultra-pro",
+        "pos": 3,
+        "score": 55
+      },
+      {
+        "shoe": "kiprun-kipsummit-max",
+        "pos": 4,
+        "score": 53.9
+      },
+      {
+        "shoe": "adidas-terrex-agravic-sl",
+        "pos": 5,
+        "score": 53.6
+      },
+      {
+        "shoe": "hoka-speedgoat-7",
+        "pos": 6,
+        "score": 52.9
+      },
+      {
+        "shoe": "la-sportiva-prodigio-max",
+        "pos": 7,
+        "score": 52.1
+      },
+      {
+        "shoe": "hoka-mafate-5",
+        "pos": 8,
+        "score": 51.2
+      },
+      {
+        "shoe": "la-sportiva-prodigio-pro",
+        "pos": 9,
+        "score": 51.1
+      },
+      {
+        "shoe": "adidas-terrex-agravic-speed",
+        "pos": 10,
+        "score": 50.1
+      },
+      {
+        "shoe": "salomon-s-lab-ultra-glide",
+        "pos": 11,
+        "score": 49.7
+      },
+      {
+        "shoe": "saucony-xodus-ultra-4",
+        "pos": 12,
+        "score": 49.6
+      },
+      {
+        "shoe": "la-sportiva-prodigio-2",
+        "pos": 13,
+        "score": 49.2
+      },
+      {
+        "shoe": "asics-trabuco-14",
+        "pos": 14,
+        "score": 47.8
+      },
+      {
+        "shoe": "hoka-challenger-8",
+        "pos": 15,
+        "score": 46.4
+      },
+      {
+        "shoe": "nike-kiger-10",
+        "pos": 16,
+        "score": 46.2
+      },
+      {
+        "shoe": "altra-timp-6",
+        "pos": 17,
+        "score": 45.9
+      },
+      {
+        "shoe": "nike-acg-zegama-trail",
+        "pos": 18,
+        "score": 45.8
+      },
+      {
+        "shoe": "icebug-jarv-rb-9-x",
+        "pos": 19,
+        "score": 45.5
+      },
+      {
+        "shoe": "saucony-peregrine-16",
+        "pos": 20,
+        "score": 45.3
+      },
+      {
+        "shoe": "salomon-ultra-glide-4",
+        "pos": 21,
+        "score": 45.2
+      },
+      {
+        "shoe": "salomon-genesis-2",
+        "pos": 22,
+        "score": 45
+      },
+      {
+        "shoe": "inov-8-trailfly-max",
+        "pos": 23,
+        "score": 44.6
+      },
+      {
+        "shoe": "brooks-cascadia-20",
+        "pos": 24,
+        "score": 44.1
+      },
+      {
+        "shoe": "brooks-caldera-8",
+        "pos": 25,
+        "score": 43.6
+      },
+      {
+        "shoe": "new-balance-fuel-cell-rebel-trail",
+        "pos": 26,
+        "score": 43.3
+      },
+      {
+        "shoe": "altra-olympus-275",
+        "pos": 27,
+        "score": 42.7
+      },
+      {
+        "shoe": "adidas-terrex-agravic-tt",
+        "pos": 28,
+        "score": 42.4
+      },
+      {
+        "shoe": "topo-terraventure-5",
+        "pos": 29,
+        "score": 41.4
+      },
+      {
+        "shoe": "altra-experience-wild-3",
+        "pos": 30,
+        "score": 40.7
+      },
+      {
+        "shoe": "salomon-s-lab-genesis",
+        "pos": 31,
+        "score": 36.3
+      },
+      {
+        "shoe": "merrell-agility-peak-6",
+        "pos": 32,
+        "score": 35.9
+      },
+      {
+        "shoe": "saucony-endorphin-rift",
+        "pos": 33,
+        "score": 57
+      },
+      {
+        "shoe": "new-balance-fresh-foam-x-hierro-v9",
+        "pos": 34,
+        "score": 56.3
+      },
+      {
+        "shoe": "the-north-face-vectiv-enduris-3",
+        "pos": 35,
+        "score": 48.9
+      },
+      {
+        "shoe": "altra-olympus-6",
+        "pos": 36,
+        "score": 47.1
+      },
+      {
+        "shoe": "hoka-zinal-2",
+        "pos": 37,
+        "score": 44.6
+      },
+      {
+        "shoe": "topo-athletic-traverse",
+        "pos": 38,
+        "score": 44.3
+      },
+      {
+        "shoe": "salomon-thundercross",
+        "pos": 39,
+        "score": 43
+      },
+      {
+        "shoe": "topo-ultraventure-4",
+        "pos": 40,
+        "score": 42.3
+      },
+      {
+        "shoe": "topo-athletic-mtn-racer-3",
+        "pos": 41,
+        "score": 40.2
+      },
+      {
+        "shoe": "altra-lone-peak-9",
+        "pos": 42,
+        "score": 39
+      },
+      {
+        "shoe": "n-normal-kjerag",
+        "pos": 43,
+        "score": 38.7
+      },
+      {
+        "shoe": "inov-8-trailtalon",
+        "pos": 44,
+        "score": 38.6
+      },
+      {
+        "shoe": "scarpa-spin-planet",
+        "pos": 45,
+        "score": 38.5
+      },
+      {
+        "shoe": "salomon-speedcross-6",
+        "pos": 46,
+        "score": 31.4
+      }
+    ],
+    "mountain-ultra": [
+      {
+        "shoe": "la-sportiva-prodigio-max",
+        "pos": 1,
+        "score": 58.1
+      },
+      {
+        "shoe": "mount-to-coast-m-1",
+        "pos": 2,
+        "score": 56.5
+      },
+      {
+        "shoe": "hoka-mafate-5",
+        "pos": 3,
+        "score": 53
+      },
+      {
+        "shoe": "icebug-jarv-rb-9-x",
+        "pos": 4,
+        "score": 50.2
+      },
+      {
+        "shoe": "on-cloudultra-pro",
+        "pos": 5,
+        "score": 49.6
+      },
+      {
+        "shoe": "la-sportiva-prodigio-pro",
+        "pos": 6,
+        "score": 49
+      },
+      {
+        "shoe": "salomon-genesis-2",
+        "pos": 7,
+        "score": 47.4
+      },
+      {
+        "shoe": "asics-trabuco-14",
+        "pos": 8,
+        "score": 46.8
+      },
+      {
+        "shoe": "topo-terraventure-5",
+        "pos": 9,
+        "score": 46.2
+      },
+      {
+        "shoe": "new-balance-fuel-cell-rebel-trail",
+        "pos": 10,
+        "score": 44.7
+      },
+      {
+        "shoe": "adidas-terrex-agravic-tt",
+        "pos": 11,
+        "score": 43.1
+      },
+      {
+        "shoe": "merrell-agility-peak-6",
+        "pos": 12,
+        "score": 41.9
+      },
+      {
+        "shoe": "salomon-s-lab-genesis",
+        "pos": 13,
+        "score": 32.3
+      },
+      {
+        "shoe": "la-sportiva-mutant",
+        "pos": 14,
+        "score": 51.4
+      },
+      {
+        "shoe": "inov-8-trailtalon",
+        "pos": 15,
+        "score": 47.8
+      },
+      {
+        "shoe": "salomon-thundercross",
+        "pos": 16,
+        "score": 46.2
+      },
+      {
+        "shoe": "salomon-speedcross-6",
+        "pos": 17,
+        "score": 42
+      }
+    ],
+    "mountain": [
+      {
+        "shoe": "topo-terraventure-5",
+        "pos": 1,
+        "score": 55.1
+      },
+      {
+        "shoe": "merrell-agility-peak-6",
+        "pos": 2,
+        "score": 51.7
+      },
+      {
+        "shoe": "la-sportiva-prodigio-max",
+        "pos": 3,
+        "score": 51.1
+      },
+      {
+        "shoe": "mount-to-coast-m-1",
+        "pos": 4,
+        "score": 48.9
+      },
+      {
+        "shoe": "salomon-genesis-2",
+        "pos": 5,
+        "score": 48.8
+      },
+      {
+        "shoe": "la-sportiva-prodigio-pro",
+        "pos": 6,
+        "score": 48.7
+      },
+      {
+        "shoe": "new-balance-fuel-cell-rebel-trail",
+        "pos": 7,
+        "score": 46.4
+      },
+      {
+        "shoe": "asics-trabuco-14",
+        "pos": 8,
+        "score": 46.1
+      },
+      {
+        "shoe": "salomon-s-lab-genesis",
+        "pos": 9,
+        "score": 45.7
+      },
+      {
+        "shoe": "on-cloudultra-pro",
+        "pos": 10,
+        "score": 44.2
+      },
+      {
+        "shoe": "adidas-terrex-agravic-tt",
+        "pos": 11,
+        "score": 42
+      },
+      {
+        "shoe": "icebug-jarv-rb-9-x",
+        "pos": 12,
+        "score": 40.3
+      },
+      {
+        "shoe": "hoka-mafate-5",
+        "pos": 13,
+        "score": 39.8
+      },
+      {
+        "shoe": "salomon-speedcross-6",
+        "pos": 14,
+        "score": 56.7
+      },
+      {
+        "shoe": "salomon-thundercross",
+        "pos": 15,
+        "score": 53.4
+      },
+      {
+        "shoe": "inov-8-trailtalon",
+        "pos": 16,
+        "score": 52.6
+      },
+      {
+        "shoe": "la-sportiva-mutant",
+        "pos": 17,
+        "score": 50.9
+      }
+    ],
+    "fell": [
+      {
+        "shoe": "salomon-speedcross-6",
+        "pos": 1,
+        "score": 73.1
+      },
+      {
+        "shoe": "inov-8-trailtalon",
+        "pos": 2,
+        "score": 65.4
+      },
+      {
+        "shoe": "merrell-agility-peak-6",
+        "pos": 3,
+        "score": 62.3
+      },
+      {
+        "shoe": "la-sportiva-mutant",
+        "pos": 4,
+        "score": 60
+      },
+      {
+        "shoe": "icebug-jarv-rb-9-x",
+        "pos": 5,
+        "score": 52.5
+      },
+      {
+        "shoe": "salomon-thundercross",
+        "pos": 6,
+        "score": 50.6
+      }
     ]
   }
 }
