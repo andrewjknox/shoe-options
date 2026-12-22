@@ -2738,107 +2738,8 @@ window.SHOES = {
       },
       "ranking": [
         {
-          "shoe": "asics-blazeblast",
-          "pos": 1,
-          "score": 79.5,
-          "coverage": 1,
-          "price": 83.99,
-          "priceSource": "reading",
-          "move": "NEW",
-          "moveKind": "new",
-          "target": {},
-          "badges": [
-            "unverified"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 131,
-              "score": 95.83333333333334,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "energy",
-              "raw": 63.3,
-              "score": 56.59722222222222,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "weight",
-              "raw": 264,
-              "score": 64.58333333333334,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.2,
-              "score": 64.44444444444444,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 10.6,
-              "score": 59.130434782608695,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 1.06,
-              "score": 96.29629629629629,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 2.3,
-              "score": 10.256410256410255,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 17.4,
-              "score": 52.04678362573099,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "lowStack",
-              "raw": 34.9,
-              "score": 8.866995073891646,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 95,
-              "score": 100,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "raw": 83.99,
-              "score": 100,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat gravel 95"
-        },
-        {
           "shoe": "adidas-terrex-agravic-sl",
-          "pos": 2,
+          "pos": 1,
           "score": 74.2,
           "coverage": 1,
           "price": 83.99,
@@ -2846,9 +2747,7 @@ window.SHOES = {
           "move": "NEW",
           "moveKind": "new",
           "target": {},
-          "badges": [
-            "unverified"
-          ],
+          "badges": [],
           "parts": [
             {
               "key": "sa",
@@ -2935,7 +2834,7 @@ window.SHOES = {
         },
         {
           "shoe": "adidas-terrex-agravic-speed",
-          "pos": 3,
+          "pos": 2,
           "score": 70.7,
           "coverage": 1,
           "price": 74.99,
@@ -2943,9 +2842,7 @@ window.SHOES = {
           "move": "NEW",
           "moveKind": "new",
           "target": {},
-          "badges": [
-            "unverified"
-          ],
+          "badges": [],
           "parts": [
             {
               "key": "sa",
@@ -3034,7 +2931,7 @@ window.SHOES = {
         },
         {
           "shoe": "adidas-terrex-agravic-speed-ultra-2",
-          "pos": 4,
+          "pos": 3,
           "score": 65.9,
           "coverage": 1,
           "price": 159.99,
@@ -3042,9 +2939,7 @@ window.SHOES = {
           "move": "NEW",
           "moveKind": "new",
           "target": {},
-          "badges": [
-            "unverified"
-          ],
+          "badges": [],
           "parts": [
             {
               "key": "sa",
@@ -3133,14 +3028,16 @@ window.SHOES = {
         },
         {
           "shoe": "brooks-cascadia-elite",
-          "pos": 5,
+          "pos": 4,
           "score": 62,
           "coverage": 1,
           "price": 225,
           "priceSource": "reading",
           "move": "NEW",
           "moveKind": "new",
-          "target": {},
+          "target": {
+            "forNumberOne": 122
+          },
           "badges": [],
           "parts": [
             {
@@ -3229,112 +3126,15 @@ window.SHOES = {
           "fitSource": "RunRepeat gravel 92"
         },
         {
-          "shoe": "altra-timp-6",
-          "pos": 6,
-          "score": 60.9,
-          "coverage": 1,
-          "price": 86.99,
-          "priceSource": "reading",
-          "target": {},
-          "badges": [
-            "unverified"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 120,
-              "score": 80.55555555555556,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "energy",
-              "raw": 58.5,
-              "score": 39.93055555555556,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "weight",
-              "raw": 289,
-              "score": 47.22222222222222,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.9,
-              "score": 57.77777777777778,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 6.5,
-              "score": 23.47826086956522,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.76,
-              "score": 40.74074074074073,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 3.3,
-              "score": 35.8974358974359,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 12.5,
-              "score": 23.391812865497073,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "lowStack",
-              "raw": 29.2,
-              "score": 36.94581280788179,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 85,
-              "score": 83.05084745762711,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "raw": 86.99,
-              "score": 100,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat gravel 85"
-        },
-        {
           "shoe": "on-cloudultra-pro",
-          "pos": 7,
+          "pos": 5,
           "score": 60.2,
           "coverage": 1,
           "price": 149.99,
           "priceSource": "reading",
-          "target": {
-            "forChart": 135
-          },
+          "move": "NEW",
+          "moveKind": "new",
+          "target": {},
           "badges": [
             "unverified"
           ],
@@ -3426,12 +3226,12 @@ window.SHOES = {
         },
         {
           "shoe": "mount-to-coast-m-1",
-          "pos": 8,
+          "pos": 6,
           "score": 56.8,
           "coverage": 0.85,
           "priceSource": "unknown",
           "target": {
-            "forChart": 177
+            "forChart": 192
           },
           "badges": [
             "no-price",
@@ -3524,12 +3324,12 @@ window.SHOES = {
         },
         {
           "shoe": "kiprun-kipsummit-max",
-          "pos": 9,
+          "pos": 7,
           "score": 56.3,
           "coverage": 0.85,
           "priceSource": "unknown",
           "target": {
-            "forChart": 173
+            "forChart": 188
           },
           "badges": [
             "no-price",
@@ -3623,7 +3423,7 @@ window.SHOES = {
         },
         {
           "shoe": "on-cloudultra-3",
-          "pos": 10,
+          "pos": 8,
           "score": 56,
           "coverage": 1,
           "price": 107.99,
@@ -3720,7 +3520,7 @@ window.SHOES = {
         },
         {
           "shoe": "nike-acg-pegasus-trail",
-          "pos": 11,
+          "pos": 9,
           "score": 54.9,
           "coverage": 1,
           "price": 121.49,
@@ -3816,211 +3616,13 @@ window.SHOES = {
           "fitSource": "RunRepeat gravel 90"
         },
         {
-          "shoe": "salomon-aero-blaze-4-grvl",
-          "pos": 12,
-          "score": 52,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forChart": 139
-          },
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "unverified"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 109,
-              "score": 65.27777777777779,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "energy",
-              "raw": 73.5,
-              "score": 92.0138888888889,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "weight",
-              "raw": 258,
-              "score": 68.75,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3,
-              "score": 60,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 10.6,
-              "score": 59.130434782608695,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.56,
-              "score": 3.703703703703707,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 2.2,
-              "score": 7.6923076923077,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 16.9,
-              "score": 49.12280701754385,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "lowStack",
-              "raw": 26.3,
-              "score": 51.231527093596064,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 94,
-              "score": 98.30508474576271,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat gravel 94"
-        },
-        {
-          "shoe": "asics-trabuco-max-4",
-          "pos": 13,
-          "score": 49.6,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forChart": 120
-          },
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "unverified"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 127,
-              "score": 90.27777777777779,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "energy",
-              "raw": 58.1,
-              "score": 38.54166666666667,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "weight",
-              "raw": 312,
-              "score": 31.25,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.7,
-              "score": 53.333333333333336,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 13.5,
-              "score": 84.34782608695652,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.81,
-              "score": 50,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 3.1,
-              "score": 30.769230769230777,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 25.6,
-              "score": 100,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "lowStack",
-              "raw": 33.2,
-              "score": 17.241379310344822,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 86,
-              "score": 84.7457627118644,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat gravel 86"
-        },
-        {
           "shoe": "saucony-peregrine-16",
-          "pos": 14,
+          "pos": 10,
           "score": 48.6,
           "coverage": 0.85,
           "priceSource": "unknown",
           "target": {
-            "forChart": 112
+            "forChart": 126
           },
           "badges": [
             "no-price",
@@ -4113,495 +3715,8 @@ window.SHOES = {
           "fitSource": "RunRepeat gravel 94"
         },
         {
-          "shoe": "asics-trabuco-14",
-          "pos": 15,
-          "score": 48,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forChart": 107
-          },
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "unverified"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 107,
-              "score": 62.5,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "energy",
-              "raw": 64.6,
-              "score": 61.11111111111109,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "weight",
-              "raw": 283,
-              "score": 51.388888888888886,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.9,
-              "score": 57.77777777777777,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 8.1,
-              "score": 37.391304347826086,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.79,
-              "score": 46.29629629629629,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 3.7,
-              "score": 46.15384615384616,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 12.4,
-              "score": 22.80701754385965,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "lowStack",
-              "raw": 25.8,
-              "score": 53.69458128078818,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 82,
-              "score": 77.96610169491525,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat gravel 82"
-        },
-        {
-          "shoe": "mount-to-coast-h-1",
-          "pos": 16,
-          "score": 47.3,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forChart": 102
-          },
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "unverified"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 110,
-              "score": 66.66666666666666,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "energy",
-              "raw": 63.9,
-              "score": 58.68055555555556,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "weight",
-              "raw": 249,
-              "score": 75,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.7,
-              "score": 53.333333333333336,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 13.3,
-              "score": 82.6086956521739,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.64,
-              "score": 18.518518518518512,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 1.9,
-              "score": 0,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 13.9,
-              "score": 31.57894736842105,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "lowStack",
-              "raw": 26.4,
-              "score": 50.73891625615765,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 91,
-              "score": 93.22033898305084,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat gravel 91"
-        },
-        {
-          "shoe": "brooks-cascadia-20",
-          "pos": 17,
-          "score": 44.1,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {},
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "unverified"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 121,
-              "score": 81.94444444444444,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "energy",
-              "raw": 59.8,
-              "score": 44.444444444444436,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "weight",
-              "raw": 298,
-              "score": 40.97222222222222,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 1.8,
-              "score": 35.55555555555555,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 10.7,
-              "score": 60,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.79,
-              "score": 46.29629629629629,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 3.4,
-              "score": 38.46153846153847,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 15.6,
-              "score": 41.5204678362573,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "lowStack",
-              "raw": 29.1,
-              "score": 37.4384236453202,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 89,
-              "score": 89.83050847457628,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat gravel 89"
-        },
-        {
-          "shoe": "salomon-s-lab-pulsar-4",
-          "pos": 18,
-          "score": 43.9,
-          "coverage": 0.8,
-          "priceSource": "unknown",
-          "target": {},
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "unverified"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 112,
-              "score": 69.44444444444444,
-              "weight": 10,
-              "share": 0.10526315789473684
-            },
-            {
-              "key": "energy",
-              "raw": 57.6,
-              "score": 36.805555555555564,
-              "weight": 15,
-              "share": 0.15789473684210525
-            },
-            {
-              "key": "weight",
-              "raw": 247,
-              "score": 76.38888888888889,
-              "weight": 10,
-              "share": 0.10526315789473684
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.2,
-              "score": 64.44444444444444,
-              "weight": 20,
-              "share": 0.21052631578947367
-            },
-            {
-              "key": "rocker",
-              "raw": 11.1,
-              "score": 63.47826086956522,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.55,
-              "score": 1.8518518518518534,
-              "weight": 15,
-              "share": 0.15789473684210525
-            },
-            {
-              "key": "lugs",
-              "raw": 3,
-              "score": 28.20512820512821,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "weight": 5,
-              "share": 0
-            },
-            {
-              "key": "lowStack",
-              "raw": 25.5,
-              "score": 55.172413793103445,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 86,
-              "score": 84.7457627118644,
-              "weight": 10,
-              "share": 0.10526315789473684
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15789473684210525
-            }
-          ],
-          "fitSource": "RunRepeat gravel 86"
-        },
-        {
-          "shoe": "salomon-ultra-glide-4",
-          "pos": 19,
-          "score": 40.3,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {},
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "unverified"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 121,
-              "score": 81.94444444444444,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "energy",
-              "raw": 51.6,
-              "score": 15.972222222222229,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "weight",
-              "raw": 295,
-              "score": 43.05555555555556,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.1,
-              "score": 62.22222222222222,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 11.1,
-              "score": 63.47826086956522,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.68,
-              "score": 25.925925925925924,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 3.9,
-              "score": 51.28205128205129,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 15.6,
-              "score": 41.5204678362573,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "lowStack",
-              "raw": 31.1,
-              "score": 27.586206896551722,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 77,
-              "score": 69.49152542372882,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat gravel 77"
-        },
-        {
           "shoe": "adidas-terrex-agravic-4",
-          "pos": 20,
+          "pos": 11,
           "score": 39.1,
           "coverage": 0.85,
           "priceSource": "unknown",
@@ -4698,7 +3813,7 @@ window.SHOES = {
         },
         {
           "shoe": "saucony-endorphin-rift",
-          "pos": 21,
+          "pos": 12,
           "score": 82.8,
           "coverage": 0.55,
           "price": 69.99,
@@ -4784,194 +3899,6 @@ window.SHOES = {
             }
           ],
           "fitSource": "RunRepeat gravel 72"
-        },
-        {
-          "shoe": "new-balance-fresh-foam-x-hierro-v9",
-          "pos": 22,
-          "score": 52.6,
-          "coverage": 0.65,
-          "priceSource": "unknown",
-          "target": {},
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "thin-data",
-            "unverified"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 124,
-              "score": 86.11111111111111,
-              "weight": 10,
-              "share": 0.125
-            },
-            {
-              "key": "energy",
-              "raw": 61.4,
-              "score": 50,
-              "weight": 15,
-              "share": 0.1875
-            },
-            {
-              "key": "weight",
-              "raw": 309,
-              "score": 33.33333333333333,
-              "weight": 10,
-              "share": 0.125
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.9,
-              "score": 77.77777777777779,
-              "weight": 20,
-              "share": 0.25
-            },
-            {
-              "key": "rocker",
-              "raw": 15.3,
-              "score": 100,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "weight": 15,
-              "share": 0
-            },
-            {
-              "key": "lugs",
-              "raw": 3.3,
-              "score": 35.8974358974359,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "weight": 5,
-              "share": 0
-            },
-            {
-              "key": "lowStack",
-              "raw": 33.1,
-              "score": 17.733990147783256,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 78,
-              "score": 71.1864406779661,
-              "weight": 10,
-              "share": 0.125
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.1875
-            }
-          ],
-          "fitSource": "RunRepeat gravel 78"
-        },
-        {
-          "shoe": "new-balance-fresh-foam-x-garoe-v-2",
-          "pos": 23,
-          "score": 48,
-          "coverage": 0.65,
-          "priceSource": "unknown",
-          "target": {},
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "thin-data",
-            "unverified"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 106,
-              "score": 61.111111111111114,
-              "weight": 10,
-              "share": 0.125
-            },
-            {
-              "key": "energy",
-              "raw": 62.7,
-              "score": 54.51388888888891,
-              "weight": 15,
-              "share": 0.1875
-            },
-            {
-              "key": "weight",
-              "raw": 269,
-              "score": 61.111111111111114,
-              "weight": 10,
-              "share": 0.125
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.6,
-              "score": 51.111111111111114,
-              "weight": 20,
-              "share": 0.25
-            },
-            {
-              "key": "rocker",
-              "raw": 10.7,
-              "score": 60,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "weight": 15,
-              "share": 0
-            },
-            {
-              "key": "lugs",
-              "raw": 3.2,
-              "score": 33.33333333333334,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "weight": 5,
-              "share": 0
-            },
-            {
-              "key": "lowStack",
-              "raw": 27.4,
-              "score": 45.81280788177341,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 82,
-              "score": 77.96610169491525,
-              "weight": 10,
-              "share": 0.125
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.1875
-            }
-          ],
-          "fitSource": "RunRepeat gravel 82"
         }
       ],
       "fit": "gravel",
@@ -15826,13 +14753,13 @@ window.SHOES = {
             "name": "ZoomX (lower layer, below the plate)",
             "chemistry": "Unknown",
             "role": "main",
-            "note": "RunRepeat: 'two different layers of ZoomX foam ... with different densities'. Chemistry not stated on this page"
+            "note": "RunRepeat: 'two different layers of ZoomX foam ... with different densities'. Chemistry not stated on this page RunRepeat foams guide (updated 9 Oct 2025): ZoomX is Pebax in some models and TPE in others; not stated for this shoe."
           },
           {
             "name": "ZoomX (upper layer)",
             "chemistry": "Unknown",
             "role": "layer",
-            "note": "Second ZoomX layer; chemistry not stated on this page"
+            "note": "Second ZoomX layer; chemistry not stated on this page RunRepeat foams guide (updated 9 Oct 2025): ZoomX is Pebax in some models and TPE in others; not stated for this shoe."
           }
         ],
         "lab": {
@@ -16196,15 +15123,15 @@ window.SHOES = {
         "foam": [
           {
             "name": "Lightstrike Pro",
-            "chemistry": "Unknown",
+            "chemistry": "TPEE",
             "role": "main",
-            "note": "Chemistry not stated on this page. Lightstrike Pro is TPEE in some models and A-TPU in others, so it isn't assumed"
+            "note": "Chemistry not stated on this page. Lightstrike Pro is TPEE in some models and A-TPU in others, so it isn't assumed RunRepeat foams guide (updated 9 Oct 2025): \"Lightstrike Pro is built from TPEE\". The guide notes some road racers (Adios Pro 5) add PEBA/A-TPU; not stated for this shoe."
           },
           {
             "name": "Lightstrike Pro (second layer)",
-            "chemistry": "Unknown",
+            "chemistry": "TPEE",
             "role": "layer",
-            "note": "RunRepeat: 'both layers use the same Lightstrike Pro foam'; chemistry not stated"
+            "note": "RunRepeat: 'both layers use the same Lightstrike Pro foam'; chemistry not stated RunRepeat foams guide (updated 9 Oct 2025): \"Lightstrike Pro is built from TPEE\"."
           }
         ],
         "lab": {
@@ -16239,8 +15166,8 @@ window.SHOES = {
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "pass",
+          "detail": "Lightstrike Pro (TPEE)"
         },
         {
           "rule": "layers",
@@ -16284,7 +15211,7 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 4,
+            "pos": 3,
             "score": 65.9
           }
         ],
@@ -16507,7 +15434,7 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 5,
+            "pos": 4,
             "score": 62
           }
         ],
@@ -16877,9 +15804,9 @@ window.SHOES = {
         "foam": [
           {
             "name": "Fresh Foam X",
-            "chemistry": "Unknown",
+            "chemistry": "EVA",
             "role": "main",
-            "note": "RunRepeat names the foam but doesn't state its chemistry"
+            "note": "RunRepeat names the foam but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): \"an advanced, single-piece EVA-based midsole material\"; some models mix in 20% PEBA, still mostly EVA."
           }
         ],
         "lab": {
@@ -16912,8 +15839,8 @@ window.SHOES = {
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "fail",
+          "detail": "Fresh Foam X (EVA) under the foot"
         },
         {
           "rule": "layers",
@@ -16939,13 +15866,7 @@ window.SHOES = {
       },
       "priceHistory": [],
       "rankHistory": {
-        "trail-daily": [
-          {
-            "week": "2026-W52",
-            "pos": 22,
-            "score": 52.6
-          }
-        ],
+        "trail-daily": [],
         "ultra": [
           {
             "week": "2026-W52",
@@ -16958,6 +15879,7 @@ window.SHOES = {
         "fell": []
       },
       "notIn": {
+        "trail-daily": "Fresh Foam X (EVA) under the foot",
         "mountain-ultra": "RunRepeat technical score 58, under 70",
         "mountain": "RunRepeat technical score 58, under 70",
         "fell": "not tagged Fell"
@@ -17759,9 +16681,9 @@ window.SHOES = {
         "foam": [
           {
             "name": "Lightstrike Pro",
-            "chemistry": "Unknown",
+            "chemistry": "TPEE",
             "role": "main",
-            "note": "RunRepeat: 'a full-length Lightstrike Pro midsole'. Chemistry not stated; Lightstrike Pro is TPEE in some models and A-TPU in others, so it isn't assumed"
+            "note": "RunRepeat: 'a full-length Lightstrike Pro midsole'. Chemistry not stated; Lightstrike Pro is TPEE in some models and A-TPU in others, so it isn't assumed RunRepeat foams guide (updated 9 Oct 2025): \"Lightstrike Pro is built from TPEE\". The guide notes some road racers (Adios Pro 5) add PEBA/A-TPU; not stated for this shoe."
           }
         ],
         "lab": {
@@ -17796,8 +16718,8 @@ window.SHOES = {
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "pass",
+          "detail": "Lightstrike Pro (TPEE)"
         },
         {
           "rule": "layers",
@@ -17841,7 +16763,7 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 2,
+            "pos": 1,
             "score": 74.2
           }
         ],
@@ -18001,9 +16923,9 @@ window.SHOES = {
         "foam": [
           {
             "name": "FF Blast Max",
-            "chemistry": "Unknown",
+            "chemistry": "POE",
             "role": "main",
-            "note": "RunRepeat names FF Blast Max but doesn't state its chemistry"
+            "note": "RunRepeat names FF Blast Max but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): \"made from POE (Polyolefin) instead of EVA + Olefin\"."
           }
         ],
         "lab": {
@@ -18035,8 +16957,8 @@ window.SHOES = {
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "fail",
+          "detail": "FF Blast Max (POE) under the foot"
         },
         {
           "rule": "layers",
@@ -18062,13 +16984,7 @@ window.SHOES = {
       },
       "priceHistory": [],
       "rankHistory": {
-        "trail-daily": [
-          {
-            "week": "2026-W52",
-            "pos": 15,
-            "score": 48
-          }
-        ],
+        "trail-daily": [],
         "ultra": [
           {
             "week": "2026-W52",
@@ -18093,6 +17009,7 @@ window.SHOES = {
         "fell": []
       },
       "notIn": {
+        "trail-daily": "FF Blast Max (POE) under the foot",
         "fell": "not tagged Fell"
       }
     },
@@ -18112,7 +17029,7 @@ window.SHOES = {
             "name": "ZoomX",
             "chemistry": "Unknown",
             "role": "main",
-            "note": "RunRepeat names ZoomX but doesn't state its chemistry on this page (the Zegama 2 page called it Pebax-based)"
+            "note": "RunRepeat names ZoomX but doesn't state its chemistry on this page (the Zegama 2 page called it Pebax-based) RunRepeat foams guide (updated 9 Oct 2025): ZoomX is Pebax in some models and TPE in others (e.g. Vomero 18); not stated for this shoe."
           },
           {
             "name": "Cushlon 3.0",
@@ -18275,7 +17192,7 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 14,
+            "pos": 10,
             "score": 48.6
           }
         ],
@@ -18308,9 +17225,9 @@ window.SHOES = {
         "foam": [
           {
             "name": "optiFOAM²",
-            "chemistry": "Unknown",
+            "chemistry": "ETPU",
             "role": "main",
-            "note": "RunRepeat names optiFOAM² but doesn't state its chemistry"
+            "note": "RunRepeat names optiFOAM² but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): \"a supercritical eTPU formulation\". Not the older optiFOAM (EVA + OBC)."
           },
           {
             "name": "eTPU",
@@ -18350,8 +17267,8 @@ window.SHOES = {
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "fail",
+          "detail": "optiFOAM² (eTPU) under the foot"
         },
         {
           "rule": "layers",
@@ -18493,7 +17410,7 @@ window.SHOES = {
             "name": "ReactX",
             "chemistry": "Unknown",
             "role": "main",
-            "note": "RunRepeat names ReactX but doesn't state its chemistry"
+            "note": "RunRepeat names ReactX but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): React is TPE + EVA; ReactX is called its successor, with no chemistry given."
           }
         ],
         "lab": {
@@ -18570,7 +17487,7 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 11,
+            "pos": 9,
             "score": 54.9
           }
         ],
@@ -18598,9 +17515,9 @@ window.SHOES = {
         "foam": [
           {
             "name": "optiFOAM²",
-            "chemistry": "Unknown",
+            "chemistry": "ETPU",
             "role": "main",
-            "note": "RunRepeat names optiFOAM² but doesn't state its chemistry"
+            "note": "RunRepeat names optiFOAM² but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): \"a supercritical eTPU formulation\". Not the older optiFOAM (EVA + OBC)."
           }
         ],
         "lab": {
@@ -18630,12 +17547,12 @@ window.SHOES = {
         ],
         "name": "Salomon Aero Blaze 4 GRVL"
       },
-      "excluded": false,
+      "excluded": true,
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "fail",
+          "detail": "optiFOAM² (eTPU) under the foot"
         },
         {
           "rule": "layers",
@@ -18661,24 +17578,13 @@ window.SHOES = {
       },
       "priceHistory": [],
       "rankHistory": {
-        "trail-daily": [
-          {
-            "week": "2026-W52",
-            "pos": 12,
-            "score": 52
-          }
-        ],
+        "trail-daily": [],
         "ultra": [],
         "mountain-ultra": [],
         "mountain": [],
         "fell": []
       },
-      "notIn": {
-        "ultra": "RunRepeat versatile score 55, under 70",
-        "mountain-ultra": "RunRepeat technical score 27, under 70",
-        "mountain": "RunRepeat technical score 27, under 70",
-        "fell": "not tagged Fell"
-      }
+      "notIn": {}
     },
     "hoka-challenger-8": {
       "shoe": {
@@ -18786,9 +17692,9 @@ window.SHOES = {
         "foam": [
           {
             "name": "FF Blast Max",
-            "chemistry": "Unknown",
+            "chemistry": "POE",
             "role": "main",
-            "note": "RunRepeat names FF Blast Max but doesn't state its chemistry"
+            "note": "RunRepeat names FF Blast Max but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): \"made from POE (Polyolefin) instead of EVA + Olefin\"."
           },
           {
             "name": "Trampoline Pod",
@@ -18824,12 +17730,12 @@ window.SHOES = {
         ],
         "name": "ASICS Blazeblast"
       },
-      "excluded": false,
+      "excluded": true,
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "fail",
+          "detail": "FF Blast Max (POE) under the foot"
         },
         {
           "rule": "layers",
@@ -18870,24 +17776,13 @@ window.SHOES = {
         }
       ],
       "rankHistory": {
-        "trail-daily": [
-          {
-            "week": "2026-W52",
-            "pos": 1,
-            "score": 79.5
-          }
-        ],
+        "trail-daily": [],
         "ultra": [],
         "mountain-ultra": [],
         "mountain": [],
         "fell": []
       },
-      "notIn": {
-        "ultra": "RunRepeat versatile score 57, under 70",
-        "mountain-ultra": "RunRepeat technical score 27, under 70",
-        "mountain": "RunRepeat technical score 27, under 70",
-        "fell": "not tagged Fell"
-      }
+      "notIn": {}
     },
     "altra-lone-peak-9": {
       "shoe": {
@@ -19013,7 +17908,7 @@ window.SHOES = {
             "name": "FuelCell",
             "chemistry": "Unknown",
             "role": "main",
-            "note": "RunRepeat names FuelCell but doesn't state its chemistry"
+            "note": "RunRepeat names FuelCell but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): FuelCell was EVA/TPU until 2024, then PEBA or a 20% PEBA / 80% EVA mix, varying by model; not stated for this shoe."
           }
         ],
         "lab": {
@@ -19360,9 +18255,9 @@ window.SHOES = {
         "foam": [
           {
             "name": "Fastech+",
-            "chemistry": "Unknown",
+            "chemistry": "ATPU",
             "role": "main",
-            "note": "RunRepeat: 'Fastech+ supercritical foam'; it mentions A-TPU once but doesn't tie it to this midsole, so the chemistry isn't assumed"
+            "note": "RunRepeat: 'Fastech+ supercritical foam'; it mentions A-TPU once but doesn't tie it to this midsole, so the chemistry isn't assumed RunRepeat foams guide (updated 9 Oct 2025): Fastech+ \"is a very strong A-TPU compound\"."
           }
         ],
         "lab": {
@@ -19396,8 +18291,8 @@ window.SHOES = {
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "pass",
+          "detail": "Fastech+ (A-TPU)"
         },
         {
           "rule": "layers",
@@ -19426,7 +18321,7 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 9,
+            "pos": 7,
             "score": 56.3
           }
         ],
@@ -19459,9 +18354,9 @@ window.SHOES = {
         "foam": [
           {
             "name": "EGO MAX",
-            "chemistry": "Unknown",
+            "chemistry": "EVA",
             "role": "main",
-            "note": "RunRepeat names EGO MAX but doesn't state its chemistry"
+            "note": "RunRepeat names EGO MAX but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): \"Ego Max combines EVA and TPU\"."
           }
         ],
         "lab": {
@@ -19496,8 +18391,8 @@ window.SHOES = {
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "fail",
+          "detail": "EGO MAX (EVA) under the foot"
         },
         {
           "rule": "layers",
@@ -19538,13 +18433,7 @@ window.SHOES = {
         }
       ],
       "rankHistory": {
-        "trail-daily": [
-          {
-            "week": "2026-W52",
-            "pos": 6,
-            "score": 60.9
-          }
-        ],
+        "trail-daily": [],
         "ultra": [
           {
             "week": "2026-W52",
@@ -19557,6 +18446,7 @@ window.SHOES = {
         "fell": []
       },
       "notIn": {
+        "trail-daily": "EGO MAX (EVA) under the foot",
         "mountain-ultra": "RunRepeat technical score 68, under 70",
         "mountain": "RunRepeat technical score 68, under 70",
         "fell": "not tagged Fell"
@@ -19575,9 +18465,9 @@ window.SHOES = {
         "foam": [
           {
             "name": "EGO P35",
-            "chemistry": "Unknown",
+            "chemistry": "POE",
             "role": "main",
-            "note": "RunRepeat names EGO P35 but doesn't state its chemistry"
+            "note": "RunRepeat names EGO P35 but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): EGO P35 \"is based on polyolefin elastomers\"."
           }
         ],
         "lab": {
@@ -19611,8 +18501,8 @@ window.SHOES = {
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "fail",
+          "detail": "EGO P35 (POE) under the foot"
         },
         {
           "rule": "layers",
@@ -19651,7 +18541,7 @@ window.SHOES = {
         "fell": []
       },
       "notIn": {
-        "trail-daily": "Forefoot SA 98, under the 100 floor for 93 kg",
+        "trail-daily": "EGO P35 (POE) under the foot",
         "mountain-ultra": "RunRepeat technical score 52, under 70",
         "mountain": "RunRepeat technical score 52, under 70",
         "fell": "not tagged Fell"
@@ -19672,13 +18562,13 @@ window.SHOES = {
             "name": "Helion HF (lower layer)",
             "chemistry": "Unknown",
             "role": "main",
-            "note": "RunRepeat names Helion HF (lower layer) but doesn't state its chemistry"
+            "note": "RunRepeat names Helion HF (lower layer) but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): Helion HF is PEBA, but a 2025 TPEE variant exists for training shoes; not stated for this shoe."
           },
           {
             "name": "Helion HF (upper layer)",
             "chemistry": "Unknown",
             "role": "layer",
-            "note": "RunRepeat names Helion HF (upper layer) but doesn't state its chemistry"
+            "note": "RunRepeat names Helion HF (upper layer) but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): Helion HF is PEBA, but a 2025 TPEE variant exists for training shoes; not stated for this shoe."
           }
         ],
         "lab": {
@@ -19757,7 +18647,7 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 7,
+            "pos": 5,
             "score": 60.2
           }
         ],
@@ -19801,9 +18691,9 @@ window.SHOES = {
         "foam": [
           {
             "name": "DNA Flash v2",
-            "chemistry": "Unknown",
+            "chemistry": "EVA",
             "role": "main",
-            "note": "Chemistry not stated on this page (the Catamount 4 page calls DNA Flash v2 EVA-based)"
+            "note": "Chemistry not stated on this page (the Catamount 4 page calls DNA Flash v2 EVA-based) RunRepeat foams guide (updated 9 Oct 2025): DNA Flash is nitrogen-infused EVA (listed under \"DNA Flash (EVA)\")."
           }
         ],
         "lab": {
@@ -19835,8 +18725,8 @@ window.SHOES = {
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "fail",
+          "detail": "DNA Flash v2 (EVA) under the foot"
         },
         {
           "rule": "layers",
@@ -19862,13 +18752,7 @@ window.SHOES = {
       },
       "priceHistory": [],
       "rankHistory": {
-        "trail-daily": [
-          {
-            "week": "2026-W52",
-            "pos": 17,
-            "score": 44.1
-          }
-        ],
+        "trail-daily": [],
         "ultra": [
           {
             "week": "2026-W52",
@@ -19881,6 +18765,7 @@ window.SHOES = {
         "fell": []
       },
       "notIn": {
+        "trail-daily": "DNA Flash v2 (EVA) under the foot",
         "mountain-ultra": "RunRepeat technical score 61, under 70",
         "mountain": "RunRepeat technical score 61, under 70",
         "fell": "not tagged Fell"
@@ -19899,9 +18784,9 @@ window.SHOES = {
         "foam": [
           {
             "name": "Energy Foam",
-            "chemistry": "Unknown",
+            "chemistry": "EVA",
             "role": "main",
-            "note": "RunRepeat names Energy Foam but doesn't state its chemistry"
+            "note": "RunRepeat names Energy Foam but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): Energy Foam is EVA + OBC (\"Salomon blended EVA with Olefin Block Co-polymers\")."
           }
         ],
         "lab": {
@@ -19933,8 +18818,8 @@ window.SHOES = {
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "fail",
+          "detail": "Energy Foam (EVA) under the foot"
         },
         {
           "rule": "layers",
@@ -19960,13 +18845,7 @@ window.SHOES = {
       },
       "priceHistory": [],
       "rankHistory": {
-        "trail-daily": [
-          {
-            "week": "2026-W52",
-            "pos": 19,
-            "score": 40.3
-          }
-        ],
+        "trail-daily": [],
         "ultra": [
           {
             "week": "2026-W52",
@@ -19979,6 +18858,7 @@ window.SHOES = {
         "fell": []
       },
       "notIn": {
+        "trail-daily": "Energy Foam (EVA) under the foot",
         "mountain-ultra": "RunRepeat technical score 60, under 70",
         "mountain": "RunRepeat technical score 60, under 70",
         "fell": "not tagged Fell"
@@ -20089,9 +18969,9 @@ window.SHOES = {
         "foam": [
           {
             "name": "Lightstrike Pro",
-            "chemistry": "Unknown",
+            "chemistry": "TPEE",
             "role": "main",
-            "note": "Chemistry not stated; Lightstrike Pro is TPEE in some models and A-TPU in others, so it isn't assumed"
+            "note": "Chemistry not stated; Lightstrike Pro is TPEE in some models and A-TPU in others, so it isn't assumed RunRepeat foams guide (updated 9 Oct 2025): \"Lightstrike Pro is built from TPEE\". The guide notes some road racers (Adios Pro 5) add PEBA/A-TPU; not stated for this shoe."
           }
         ],
         "lab": {
@@ -20123,8 +19003,8 @@ window.SHOES = {
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "pass",
+          "detail": "Lightstrike Pro (TPEE)"
         },
         {
           "rule": "layers",
@@ -20168,7 +19048,7 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 3,
+            "pos": 2,
             "score": 70.7
           }
         ],
@@ -20204,7 +19084,7 @@ window.SHOES = {
             "name": "Helion HF",
             "chemistry": "Unknown",
             "role": "main",
-            "note": "RunRepeat names Helion HF but doesn't state its chemistry"
+            "note": "RunRepeat names Helion HF but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): Helion HF is PEBA, but On released a TPEE variant for training shoes in 2025; not stated for this shoe."
           }
         ],
         "lab": {
@@ -20283,7 +19163,7 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 10,
+            "pos": 8,
             "score": 56
           }
         ],
@@ -20312,9 +19192,9 @@ window.SHOES = {
         "foam": [
           {
             "name": "FF Blast+",
-            "chemistry": "Unknown",
+            "chemistry": "EVA",
             "role": "main",
-            "note": "RunRepeat names FF Blast+ but doesn't state its chemistry"
+            "note": "RunRepeat names FF Blast+ but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): FF Blast+ is EVA + OBC (\"ASICS mixes EVA with OBC\")."
           }
         ],
         "lab": {
@@ -20342,12 +19222,12 @@ window.SHOES = {
         "notes": [],
         "name": "ASICS Trabuco Max 4"
       },
-      "excluded": false,
+      "excluded": true,
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "fail",
+          "detail": "FF Blast+ (EVA) under the foot"
         },
         {
           "rule": "layers",
@@ -20373,24 +19253,13 @@ window.SHOES = {
       },
       "priceHistory": [],
       "rankHistory": {
-        "trail-daily": [
-          {
-            "week": "2026-W52",
-            "pos": 13,
-            "score": 49.6
-          }
-        ],
+        "trail-daily": [],
         "ultra": [],
         "mountain-ultra": [],
         "mountain": [],
         "fell": []
       },
-      "notIn": {
-        "ultra": "RunRepeat versatile score 62, under 70",
-        "mountain-ultra": "RunRepeat technical score 39, under 70",
-        "mountain": "RunRepeat technical score 39, under 70",
-        "fell": "not tagged Fell"
-      }
+      "notIn": {}
     },
     "nike-kiger-10": {
       "shoe": {
@@ -20502,7 +19371,7 @@ window.SHOES = {
             "name": "Lightstrike",
             "chemistry": "Unknown",
             "role": "main",
-            "note": "RunRepeat names Lightstrike but doesn't state its chemistry"
+            "note": "RunRepeat names Lightstrike but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): Lightstrike was TPU, Lightstrike EVA / 2.0 are EVA; not stated which this shoe uses (either fails the foam rules)."
           }
         ],
         "lab": {
@@ -20564,7 +19433,7 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 20,
+            "pos": 11,
             "score": 39.1
           }
         ],
@@ -20828,15 +19697,15 @@ window.SHOES = {
         "foam": [
           {
             "name": "Lightstrike Pro (top layer)",
-            "chemistry": "Unknown",
+            "chemistry": "TPEE",
             "role": "main",
-            "note": "Chemistry not stated; Lightstrike Pro is TPEE in some models and A-TPU in others"
+            "note": "Chemistry not stated; Lightstrike Pro is TPEE in some models and A-TPU in others RunRepeat foams guide (updated 9 Oct 2025): \"Lightstrike Pro is built from TPEE\"."
           },
           {
             "name": "Lightstrike (bottom layer)",
             "chemistry": "Unknown",
             "role": "layer",
-            "note": "RunRepeat: 'a bottom layer of standard Lightstrike'; it also mentions 'the EVA carrier foam' without tying it to this layer"
+            "note": "RunRepeat: 'a bottom layer of standard Lightstrike'; it also mentions 'the EVA carrier foam' without tying it to this layer RunRepeat foams guide (updated 9 Oct 2025): Lightstrike was TPU, Lightstrike 2.0 is EVA; not stated which this shoe uses (either fails the foam rules)."
           }
         ],
         "lab": {
@@ -20870,8 +19739,8 @@ window.SHOES = {
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "pass",
+          "detail": "Lightstrike Pro (top layer) (TPEE)"
         },
         {
           "rule": "layers",
@@ -20939,9 +19808,9 @@ window.SHOES = {
         "foam": [
           {
             "name": "ZipFoam",
-            "chemistry": "Unknown",
+            "chemistry": "EVA",
             "role": "main",
-            "note": "RunRepeat names ZipFoam but doesn't state its chemistry"
+            "note": "RunRepeat names ZipFoam but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): ZipFoam is \"an EVA and TPU blend\"."
           }
         ],
         "lab": {
@@ -20973,8 +19842,8 @@ window.SHOES = {
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "fail",
+          "detail": "ZipFoam (EVA) under the foot"
         },
         {
           "rule": "layers",
@@ -21040,7 +19909,7 @@ window.SHOES = {
         "fell": []
       },
       "notIn": {
-        "trail-daily": "Forefoot SA 77, under the 100 floor for 93 kg",
+        "trail-daily": "ZipFoam (EVA) under the foot",
         "fell": "not tagged Fell"
       }
     },
@@ -21669,7 +20538,7 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 8,
+            "pos": 6,
             "score": 56.8
           }
         ],
@@ -21713,9 +20582,9 @@ window.SHOES = {
         "foam": [
           {
             "name": "CircleCELL",
-            "chemistry": "Unknown",
+            "chemistry": "PBAT",
             "role": "main",
-            "note": "RunRepeat: 'a supercritical foam'; base polymer not stated"
+            "note": "RunRepeat: 'a supercritical foam'; base polymer not stated RunRepeat foams guide (updated 9 Oct 2025): \"a nitrogen-infused, bio-based PBAT\"."
           }
         ],
         "lab": {
@@ -21743,12 +20612,12 @@ window.SHOES = {
         "notes": [],
         "name": "Mount to Coast H1"
       },
-      "excluded": false,
+      "excluded": true,
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "fail",
+          "detail": "CircleCELL (PBAT) under the foot"
         },
         {
           "rule": "layers",
@@ -21774,24 +20643,13 @@ window.SHOES = {
       },
       "priceHistory": [],
       "rankHistory": {
-        "trail-daily": [
-          {
-            "week": "2026-W52",
-            "pos": 16,
-            "score": 47.3
-          }
-        ],
+        "trail-daily": [],
         "ultra": [],
         "mountain-ultra": [],
         "mountain": [],
         "fell": []
       },
-      "notIn": {
-        "ultra": "RunRepeat versatile score 59, under 70",
-        "mountain-ultra": "RunRepeat technical score 25, under 70",
-        "mountain": "RunRepeat technical score 25, under 70",
-        "fell": "not tagged Fell"
-      }
+      "notIn": {}
     },
     "brooks-caldera-8": {
       "shoe": {
@@ -22109,9 +20967,9 @@ window.SHOES = {
         "foam": [
           {
             "name": "Energy Foam",
-            "chemistry": "Unknown",
+            "chemistry": "EVA",
             "role": "main",
-            "note": "RunRepeat's only chemistry wording is 'a cheap EVA foam', not tied clearly to this layer"
+            "note": "RunRepeat's only chemistry wording is 'a cheap EVA foam', not tied clearly to this layer RunRepeat foams guide (updated 9 Oct 2025): Energy Foam is EVA + OBC (\"Salomon blended EVA with Olefin Block Co-polymers\")."
           },
           {
             "name": "Second foam",
@@ -22144,12 +21002,12 @@ window.SHOES = {
         "notes": [],
         "name": "Salomon S/Lab Pulsar 4"
       },
-      "excluded": false,
+      "excluded": true,
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "fail",
+          "detail": "Energy Foam (EVA) under the foot"
         },
         {
           "rule": "layers",
@@ -22175,24 +21033,13 @@ window.SHOES = {
       },
       "priceHistory": [],
       "rankHistory": {
-        "trail-daily": [
-          {
-            "week": "2026-W52",
-            "pos": 18,
-            "score": 43.9
-          }
-        ],
+        "trail-daily": [],
         "ultra": [],
         "mountain-ultra": [],
         "mountain": [],
         "fell": []
       },
-      "notIn": {
-        "ultra": "RunRepeat versatile score 62, under 70",
-        "mountain-ultra": "RunRepeat technical score 42, under 70",
-        "mountain": "RunRepeat technical score 42, under 70",
-        "fell": "not tagged Fell"
-      }
+      "notIn": {}
     },
     "altra-olympus-275": {
       "shoe": {
@@ -22582,7 +21429,7 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 21,
+            "pos": 12,
             "score": 82.8
           }
         ],
@@ -22616,9 +21463,9 @@ window.SHOES = {
         "foam": [
           {
             "name": "ZipFoam",
-            "chemistry": "Unknown",
+            "chemistry": "EVA",
             "role": "main",
-            "note": "RunRepeat names ZipFoam but doesn't state its chemistry"
+            "note": "RunRepeat names ZipFoam but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): ZipFoam is \"an EVA and TPU blend\"."
           }
         ],
         "lab": {
@@ -22645,8 +21492,8 @@ window.SHOES = {
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "fail",
+          "detail": "ZipFoam (EVA) under the foot"
         },
         {
           "rule": "layers",
@@ -22883,9 +21730,9 @@ window.SHOES = {
         "foam": [
           {
             "name": "Powerflow Pro",
-            "chemistry": "Unknown",
+            "chemistry": "EVA",
             "role": "main",
-            "note": "RunRepeat names Powerflow Pro but doesn't state its chemistry"
+            "note": "RunRepeat names Powerflow Pro but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): standard-foam table lists \"Powerflow Pro (EVA)\"."
           }
         ],
         "lab": {
@@ -22917,8 +21764,8 @@ window.SHOES = {
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "fail",
+          "detail": "Powerflow Pro (EVA) under the foot"
         },
         {
           "rule": "layers",
@@ -23047,9 +21894,9 @@ window.SHOES = {
         "foam": [
           {
             "name": "Helion",
-            "chemistry": "Unknown",
+            "chemistry": "EVA",
             "role": "main",
-            "note": "RunRepeat names Helion but doesn't state its chemistry"
+            "note": "RunRepeat names Helion but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): Helion is EVA + OBC (\"mix the EVA with OBC\")."
           }
         ],
         "lab": {
@@ -23083,8 +21930,8 @@ window.SHOES = {
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "fail",
+          "detail": "Helion (EVA) under the foot"
         },
         {
           "rule": "layers",
@@ -23131,9 +21978,9 @@ window.SHOES = {
         "foam": [
           {
             "name": "Fresh Foam X",
-            "chemistry": "Unknown",
+            "chemistry": "EVA",
             "role": "main",
-            "note": "RunRepeat names Fresh Foam X but doesn't state its chemistry"
+            "note": "RunRepeat names Fresh Foam X but doesn't state its chemistry RunRepeat foams guide (updated 9 Oct 2025): \"an advanced, single-piece EVA-based midsole material\"; some models mix in 20% PEBA, still mostly EVA."
           }
         ],
         "lab": {
@@ -23159,12 +22006,12 @@ window.SHOES = {
         "notes": [],
         "name": "New Balance Fresh Foam X Garoe v2"
       },
-      "excluded": false,
+      "excluded": true,
       "checks": [
         {
           "rule": "foam",
-          "status": "unverified",
-          "detail": "Main foam chemistry not confirmed"
+          "status": "fail",
+          "detail": "Fresh Foam X (EVA) under the foot"
         },
         {
           "rule": "layers",
@@ -23190,24 +22037,13 @@ window.SHOES = {
       },
       "priceHistory": [],
       "rankHistory": {
-        "trail-daily": [
-          {
-            "week": "2026-W52",
-            "pos": 23,
-            "score": 48
-          }
-        ],
+        "trail-daily": [],
         "ultra": [],
         "mountain-ultra": [],
         "mountain": [],
         "fell": []
       },
-      "notIn": {
-        "ultra": "RunRepeat versatile score 56, under 70",
-        "mountain-ultra": "RunRepeat technical score 39, under 70",
-        "mountain": "RunRepeat technical score 39, under 70",
-        "fell": "not tagged Fell"
-      }
+      "notIn": {}
     },
     "nnormal-tomir-2": {
       "shoe": {
