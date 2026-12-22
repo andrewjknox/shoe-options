@@ -250,249 +250,63 @@
         "price": 83.99
       },
       {
-        "shoe": "hoka-speedgoat-7",
-        "pos": 2,
-        "score": 67.9,
-        "price": 86.99
-      },
-      {
-        "shoe": "hoka-mafate-5",
-        "pos": 3,
-        "score": 65.9,
-        "price": 101.99
-      },
-      {
         "shoe": "adidas-terrex-agravic-speed",
-        "pos": 4,
+        "pos": 2,
         "score": 65.1,
         "price": 74.99
       },
       {
         "shoe": "on-cloudultra-pro",
-        "pos": 5,
+        "pos": 3,
         "score": 63.7,
         "price": 149.99
       },
       {
-        "shoe": "salomon-s-lab-ultra-glide",
-        "pos": 6,
-        "score": 62.8,
-        "price": 114.99
-      },
-      {
-        "shoe": "la-sportiva-prodigio-max",
-        "pos": 7,
-        "score": 62.2,
-        "price": 139.49
-      },
-      {
-        "shoe": "altra-timp-6",
-        "pos": 8,
-        "score": 60.9,
-        "price": 86.99
-      },
-      {
-        "shoe": "la-sportiva-prodigio-pro",
-        "pos": 9,
-        "score": 59.4,
-        "price": 152.99
-      },
-      {
-        "shoe": "la-sportiva-prodigio-2",
-        "pos": 10,
-        "score": 59.2,
-        "price": 139.99
-      },
-      {
         "shoe": "mount-to-coast-m-1",
-        "pos": 11,
+        "pos": 4,
         "score": 59
       },
       {
-        "shoe": "brooks-caldera-8",
-        "pos": 12,
-        "score": 58.6,
-        "price": 70
-      },
-      {
         "shoe": "brooks-cascadia-elite",
-        "pos": 13,
+        "pos": 5,
         "score": 56.1,
         "price": 225
       },
       {
-        "shoe": "salomon-genesis-2",
-        "pos": 14,
-        "score": 55,
-        "price": 139.99
-      },
-      {
         "shoe": "kiprun-kipsummit-max",
-        "pos": 15,
+        "pos": 6,
         "score": 53.9
       },
       {
-        "shoe": "topo-terraventure-5",
-        "pos": 16,
-        "score": 52.1,
-        "price": 134.99
-      },
-      {
-        "shoe": "merrell-agility-peak-6",
-        "pos": 17,
-        "score": 50.9,
-        "price": 86.99
-      },
-      {
         "shoe": "saucony-xodus-ultra-4",
-        "pos": 18,
+        "pos": 7,
         "score": 49.6
       },
       {
-        "shoe": "asics-trabuco-14",
-        "pos": 19,
-        "score": 47.8
-      },
-      {
-        "shoe": "hoka-challenger-8",
-        "pos": 20,
-        "score": 46.4
-      },
-      {
-        "shoe": "nike-kiger-10",
-        "pos": 21,
-        "score": 46.2
-      },
-      {
         "shoe": "nike-acg-zegama-trail",
-        "pos": 22,
+        "pos": 8,
         "score": 45.8
       },
       {
-        "shoe": "icebug-jarv-rb-9-x",
-        "pos": 23,
-        "score": 45.5
-      },
-      {
         "shoe": "saucony-peregrine-16",
-        "pos": 24,
+        "pos": 9,
         "score": 45.3
       },
       {
-        "shoe": "salomon-ultra-glide-4",
-        "pos": 25,
-        "score": 45.2
-      },
-      {
-        "shoe": "inov-8-trailfly-max",
-        "pos": 26,
-        "score": 44.6
-      },
-      {
-        "shoe": "brooks-cascadia-20",
-        "pos": 27,
-        "score": 44.1
-      },
-      {
         "shoe": "new-balance-fuel-cell-rebel-trail",
-        "pos": 28,
+        "pos": 10,
         "score": 43.3
       },
       {
-        "shoe": "altra-olympus-275",
-        "pos": 29,
-        "score": 42.7
-      },
-      {
         "shoe": "adidas-terrex-agravic-tt",
-        "pos": 30,
+        "pos": 11,
         "score": 42.4
       },
       {
-        "shoe": "salomon-s-lab-genesis",
-        "pos": 31,
-        "score": 41.3,
-        "price": 179.99
-      },
-      {
-        "shoe": "altra-experience-wild-3",
-        "pos": 32,
-        "score": 40.7
-      },
-      {
         "shoe": "saucony-endorphin-rift",
-        "pos": 33,
+        "pos": 12,
         "score": 84.3,
         "price": 69.99
-      },
-      {
-        "shoe": "scarpa-spin-planet",
-        "pos": 34,
-        "score": 65.8,
-        "price": 74.99
-      },
-      {
-        "shoe": "inov-8-trailtalon",
-        "pos": 35,
-        "score": 62,
-        "price": 116.99
-      },
-      {
-        "shoe": "altra-lone-peak-9",
-        "pos": 36,
-        "score": 57.8,
-        "price": 74.99
-      },
-      {
-        "shoe": "new-balance-fresh-foam-x-hierro-v9",
-        "pos": 37,
-        "score": 56.3
-      },
-      {
-        "shoe": "salomon-speedcross-6",
-        "pos": 38,
-        "score": 50.1,
-        "price": 69.99
-      },
-      {
-        "shoe": "the-north-face-vectiv-enduris-3",
-        "pos": 39,
-        "score": 48.9
-      },
-      {
-        "shoe": "altra-olympus-6",
-        "pos": 40,
-        "score": 47.1
-      },
-      {
-        "shoe": "hoka-zinal-2",
-        "pos": 41,
-        "score": 44.6
-      },
-      {
-        "shoe": "topo-athletic-traverse",
-        "pos": 42,
-        "score": 44.3
-      },
-      {
-        "shoe": "salomon-thundercross",
-        "pos": 43,
-        "score": 43
-      },
-      {
-        "shoe": "topo-ultraventure-4",
-        "pos": 44,
-        "score": 42.3
-      },
-      {
-        "shoe": "topo-athletic-mtn-racer-3",
-        "pos": 45,
-        "score": 40.2
-      },
-      {
-        "shoe": "n-normal-kjerag",
-        "pos": 46,
-        "score": 38.7
       }
     ],
     "mountain-ultra": [
