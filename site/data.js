@@ -22366,5 +22366,1069 @@ window.SHOES = {
   "weeks": [
     "2026-W51",
     "2026-W52"
-  ]
+  ],
+  "foamGuide": {
+    "source": {
+      "title": "RunRepeat: running shoe foams guide",
+      "url": "https://runrepeat.com/guides/running-shoe-foams-guide",
+      "updated": "2025-10-09",
+      "read": "2026-12-22"
+    },
+    "families": [
+      {
+        "family": "EVA",
+        "verdict": "out",
+        "overview": "The default midsole foam. Cheap and durable, but low energy return, and it firms up in the cold."
+      },
+      {
+        "family": "Supercritical EVA",
+        "verdict": "out",
+        "overview": "EVA foamed with nitrogen or CO₂ (and compression-moulded EVA). Lighter and bouncier than plain EVA, still well short of a superfoam."
+      },
+      {
+        "family": "EVA blends",
+        "verdict": "out",
+        "overview": "EVA mixed with OBC, TPU, rubber or a little PEBA for bounce, durability or cold resistance. Still mostly EVA, and it rides like it."
+      },
+      {
+        "family": "TPU / eTPU",
+        "verdict": "out",
+        "overview": "Expanded TPU beads, Boost-style. Springy, durable and barely changes in the cold, but heavy."
+      },
+      {
+        "family": "A-TPU",
+        "verdict": "in",
+        "overview": "Aliphatic TPU: the superfoam-grade TPU. High energy return, and keeps its bounce longer than PEBA."
+      },
+      {
+        "family": "TPEE",
+        "verdict": "in",
+        "overview": "Polyester elastomer. Some of the highest energy return measured, and durable."
+      },
+      {
+        "family": "PEBA / Pebax",
+        "verdict": "in",
+        "overview": "The original superfoam: very light and lively, but expensive, and it can lose its pop after 160–320 km."
+      },
+      {
+        "family": "POE",
+        "verdict": "out",
+        "overview": "Polyolefin elastomer. Softer and bouncier than raw EVA, durable and fine in the cold, but not a superfoam."
+      },
+      {
+        "family": "PBAT",
+        "verdict": "out",
+        "overview": "A bio-based co-polyester. Livelier than EVA, short of PEBA."
+      },
+      {
+        "family": "TPE",
+        "verdict": "unclear",
+        "overview": "A broad family (TPEE is one member), used alone or blended with EVA. Mid energy return; ambiguous unless the brand says which."
+      }
+    ],
+    "foams": [
+      {
+        "brand": "361º",
+        "foam": "Quickflame",
+        "chemistry": "PEBA",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": ""
+      },
+      {
+        "brand": "361º",
+        "foam": "CQT",
+        "chemistry": "eTPU",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": ""
+      },
+      {
+        "brand": "361º",
+        "foam": "Quikfoam Lite",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": ""
+      },
+      {
+        "brand": "361º",
+        "foam": "Quikspring",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": ""
+      },
+      {
+        "brand": "adidas",
+        "foam": "Lightstrike Pro",
+        "chemistry": "TPEE / PEBA / A-TPU",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "TPEE in the first versions and Adios Pro 4 (80.3% energy return); Adios Pro 5 adds PEBA and A-TPU. Takes a few runs to break in."
+      },
+      {
+        "brand": "adidas",
+        "foam": "Lightstrike Pro Evo",
+        "chemistry": "TPEE",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "CNC-cut from blocks rather than moulded. Evo 3 (2026) is much lighter and softer."
+      },
+      {
+        "brand": "adidas",
+        "foam": "Dreamstrike Pro",
+        "chemistry": "A-TPU",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "Replaces Dreamstrike+, from the Supernova Prima 3. Strong energy return, cold resistance and durability."
+      },
+      {
+        "brand": "adidas",
+        "foam": "Hyperboost Pro",
+        "chemistry": "Expanded PEBA",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "Beaded like PWRRUN PB but softer. In the Hyperboost Edge."
+      },
+      {
+        "brand": "adidas",
+        "foam": "Dreamstrike+",
+        "chemistry": "PEBA (part bio-based)",
+        "tier": "standard",
+        "verdict": "in",
+        "overview": "PEBA in the Supernova Rise, but tested closer to TPU or supercritical EVA."
+      },
+      {
+        "brand": "adidas",
+        "foam": "Boost",
+        "chemistry": "TPU",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "BASF's expanded TPU beads. Bouncy and durable but heavy; largely retired from running."
+      },
+      {
+        "brand": "adidas",
+        "foam": "Light Boost",
+        "chemistry": "TPU",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "About 30% lighter than Boost. In the Ultraboost Light and Ultraboost 5."
+      },
+      {
+        "brand": "adidas",
+        "foam": "Boost+",
+        "chemistry": "Expanded TPU",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Lighter than Boost, from the Zenboost (2026): 70% forefoot energy return."
+      },
+      {
+        "brand": "adidas",
+        "foam": "Lightstrike",
+        "chemistry": "TPU, later EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "First marketed as TPU, later as EVA. Firm and dull either way."
+      },
+      {
+        "brand": "adidas",
+        "foam": "Lightstrike EVA",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "adidas's own name for the EVA Lightstrike (Adizero SL)."
+      },
+      {
+        "brand": "adidas",
+        "foam": "Lightstrike 2.0",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "A softer 2023 compound, in the Adios 8 and Boston 12."
+      },
+      {
+        "brand": "Altra",
+        "foam": "EGO",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Entry-level foam; soft and responsive for EVA."
+      },
+      {
+        "brand": "Altra",
+        "foam": "EGO PRO",
+        "chemistry": "TPE (also listed as EVA)",
+        "tier": "standard",
+        "verdict": "unclear",
+        "overview": "Racing foam in the Vanish Carbon, still short of premium foams. The guide lists it as both TPE and EVA."
+      },
+      {
+        "brand": "Altra",
+        "foam": "EGO MAX",
+        "chemistry": "EVA + TPU",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "More durable and lively than EGO, but heavier and firmer."
+      },
+      {
+        "brand": "Altra",
+        "foam": "EGO FLO",
+        "chemistry": "Supercritical EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Altra's first supercritical EVA. Flat ride and disappointing energy return."
+      },
+      {
+        "brand": "Altra",
+        "foam": "EGO P35",
+        "chemistry": "POE",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "2025 foam, similar to FF Blast MAX: up to 68% forefoot energy return."
+      },
+      {
+        "brand": "Altra",
+        "foam": "FAST PCE",
+        "chemistry": "Supercritical EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "In the Vanish Pulse: decent energy return, but 31% firmer when cold."
+      },
+      {
+        "brand": "ANTA",
+        "foam": "Nitrogen 90",
+        "chemistry": "PEBA",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "Lab results close to super trainers that cost twice as much."
+      },
+      {
+        "brand": "ANTA",
+        "foam": "NitroEdge",
+        "chemistry": "PEBA",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": ""
+      },
+      {
+        "brand": "ASICS",
+        "foam": "FF Leap",
+        "chemistry": "A-TPU",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "2025, more energy return than FF Turbo+. Only the Metaspeed Ray is all FF Leap."
+      },
+      {
+        "brand": "ASICS",
+        "foam": "FF Turbo²",
+        "chemistry": "A-TPU",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "First in the Megablast; more durable than PEBA."
+      },
+      {
+        "brand": "ASICS",
+        "foam": "FF Turbo+",
+        "chemistry": "PEBA",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "2024 upgrade: lighter, larger cells, still a step behind the top foams."
+      },
+      {
+        "brand": "ASICS",
+        "foam": "FF Turbo",
+        "chemistry": "PEBA (possibly nylon-based)",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "Firmer and more stable than Pebax or ZoomX."
+      },
+      {
+        "brand": "ASICS",
+        "foam": "FF Blast",
+        "chemistry": "EVA + OBC",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "EVA blended with an olefin copolymer; much lighter than standard EVA."
+      },
+      {
+        "brand": "ASICS",
+        "foam": "FF Blast+",
+        "chemistry": "EVA + OBC",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Same family as FF Blast, in the Novablast 4. There's an ECO version too."
+      },
+      {
+        "brand": "ASICS",
+        "foam": "FF Blast MAX",
+        "chemistry": "POE",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Polyolefin, not EVA. ASICS claims 8.5% more energy return than FF Blast+; first in the Novablast 5."
+      },
+      {
+        "brand": "ASICS",
+        "foam": "FlyteFoam",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Lighter than FF Blast but less bouncy; entry-level models."
+      },
+      {
+        "brand": "ASICS",
+        "foam": "AmpliFoam",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Budget EVA below FlyteFoam, in the Versablast 4."
+      },
+      {
+        "brand": "ASICS",
+        "foam": "AmpliFoam+",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Updated AmpliFoam; fine for daily training on a budget."
+      },
+      {
+        "brand": "Brooks",
+        "foam": "DNA Gold",
+        "chemistry": "PEBA",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "The PEBA midsole of the Hyperion Elite 4 PB."
+      },
+      {
+        "brand": "Brooks",
+        "foam": "DNA Tuned",
+        "chemistry": "Supercritical EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Glue-free, dual-density slab from the Glycerin Max (2024). An improvement, not a game changer."
+      },
+      {
+        "brand": "Brooks",
+        "foam": "DNA Rise Tuned",
+        "chemistry": "EVA + TPEE (75/25)",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Glycerin Max 3: about 53% energy return, little bounce."
+      },
+      {
+        "brand": "Brooks",
+        "foam": "DNA Hype",
+        "chemistry": "PEBA + EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Supercritical blend in the Ghost Amp; lighter than DNA Loft, could use more bounce."
+      },
+      {
+        "brand": "Brooks",
+        "foam": "DNA Loft",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Brooks's staple, EVA with rubber for durability and stability. v3 is nitrogen-infused and lighter."
+      },
+      {
+        "brand": "Brooks",
+        "foam": "DNA Flash",
+        "chemistry": "Supercritical EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Snappier than DNA Loft. v2 (2024) is still weak on energy return."
+      },
+      {
+        "brand": "Brooks",
+        "foam": "DNA Amp",
+        "chemistry": "TPU",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "More return than DNA Flash, but heavier. In the Levitate 6."
+      },
+      {
+        "brand": "Brooks",
+        "foam": "BioMoGo DNA",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Stays soft in the cold; Brooks says it biodegrades much faster than typical foam."
+      },
+      {
+        "brand": "Diadora",
+        "foam": "ANIMA PBX",
+        "chemistry": "Pebax",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "In the Gara Carbon: 78% energy return, slightly behind A-TPU."
+      },
+      {
+        "brand": "Diadora",
+        "foam": "ANIMA",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Daily-trainer EVA; energy return below expectations."
+      },
+      {
+        "brand": "Diadora",
+        "foam": "ANIMA N2",
+        "chemistry": "Supercritical EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Nitrogen-infused ANIMA: a little lighter and livelier."
+      },
+      {
+        "brand": "HOKA",
+        "foam": "Unnamed premium foam",
+        "chemistry": "PEBA / A-TPU",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "PEBA in the Rocket X 2, A-TPU in the Rocket X Trail."
+      },
+      {
+        "brand": "HOKA",
+        "foam": "ProFly",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Durable and bouncy for EVA, but disappointing energy return."
+      },
+      {
+        "brand": "HOKA",
+        "foam": "ProFly+",
+        "chemistry": "Supercritical EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Softer and bouncier than ProFly. In the Mach 5."
+      },
+      {
+        "brand": "HOKA",
+        "foam": "PROGLIDE+",
+        "chemistry": "Supercritical EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "In the Clifton 11; better than CMEVA, short of the best supercritical EVA."
+      },
+      {
+        "brand": "Inov-8",
+        "foam": "Powerflow Pro",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": ""
+      },
+      {
+        "brand": "KEEN",
+        "foam": "QuantumFoamX",
+        "chemistry": "PEBA + EVA (20/80)",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Average energy return; the PEBA helps in the cold."
+      },
+      {
+        "brand": "KIPRUN",
+        "foam": "VFOAM",
+        "chemistry": "Pebax",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "Pebax pellets like PWRRUN PB, in the KD900X; just below the best premium foams."
+      },
+      {
+        "brand": "KIPRUN",
+        "foam": "VFOAM PLUS",
+        "chemistry": "Pebax + EVA",
+        "tier": "premium",
+        "verdict": "out",
+        "overview": "2024 upgrade in the KD900X LD: softer, less pellet-like. Decathlon's house brand."
+      },
+      {
+        "brand": "KIPRUN",
+        "foam": "Fastech+",
+        "chemistry": "A-TPU",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "On a par with ZoomX and Lightstrike Pro in the lab, at a lower price. In the Kipsummit Max."
+      },
+      {
+        "brand": "KIPRUN",
+        "foam": "Kalensole",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": ""
+      },
+      {
+        "brand": "La Sportiva",
+        "foam": "XFlow",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": ""
+      },
+      {
+        "brand": "La Sportiva",
+        "foam": "XFlow Speed",
+        "chemistry": "EVA / TPU",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": ""
+      },
+      {
+        "brand": "La Sportiva",
+        "foam": "XFlow Endurance",
+        "chemistry": "eTPU + EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": ""
+      },
+      {
+        "brand": "Lems",
+        "foam": "ZENCELL",
+        "chemistry": "EVA + 10% PEBA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Very firm, around 40% energy return."
+      },
+      {
+        "brand": "Li-Ning",
+        "foam": "BOOM",
+        "chemistry": "Pebax",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "Supercritical Pebax, in the Feidian racers."
+      },
+      {
+        "brand": "Merrell",
+        "foam": "FloatPro Foam",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": ""
+      },
+      {
+        "brand": "Merrell",
+        "foam": "Super Rebound Compound",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": ""
+      },
+      {
+        "brand": "Mizuno",
+        "foam": "Enerzy Lite+",
+        "chemistry": "PEBA",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "Cloud-soft but unstable; paired with Enerzy Lite in the Wave Rebellion Pro 2."
+      },
+      {
+        "brand": "Mizuno",
+        "foam": "Enerzy XP",
+        "chemistry": "TPEE / PEBA",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "Mostly TPEE, with a PEBA version too; still short of the top foams."
+      },
+      {
+        "brand": "Mizuno",
+        "foam": "Enerzy",
+        "chemistry": "TPE",
+        "tier": "standard",
+        "verdict": "unclear",
+        "overview": "More compliant and resilient than Mizuno's EVA; durable, a bit heavy."
+      },
+      {
+        "brand": "Mizuno",
+        "foam": "Enerzy Core",
+        "chemistry": "TPE",
+        "tier": "standard",
+        "verdict": "unclear",
+        "overview": ""
+      },
+      {
+        "brand": "Mizuno",
+        "foam": "Enerzy Lite",
+        "chemistry": "Nylon",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "More stable, less soft than Enerzy Lite+."
+      },
+      {
+        "brand": "Mizuno",
+        "foam": "Enerzy NXT",
+        "chemistry": "EVA, then supercritical TPU (2025)",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "The 2025 TPU version improved energy return and shock absorption."
+      },
+      {
+        "brand": "Mizuno",
+        "foam": "U4ic",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": ""
+      },
+      {
+        "brand": "Mizuno",
+        "foam": "U4icX",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": ""
+      },
+      {
+        "brand": "Mount to Coast",
+        "foam": "JetCell",
+        "chemistry": "A-TPU",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "In the M1: 75.8% forefoot energy return."
+      },
+      {
+        "brand": "Mount to Coast",
+        "foam": "CircleCELL",
+        "chemistry": "PBAT",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Bio-based and nitrogen-infused. Between EVA and PEBA."
+      },
+      {
+        "brand": "New Balance",
+        "foam": "FuelCell",
+        "chemistry": "PEBA / PEBA + EVA",
+        "tier": "premium",
+        "verdict": "varies",
+        "overview": "PEBA in the SuperComp Elite v4, but the Rebel v4's FuelCell is 20% PEBA, 80% EVA.",
+        "years": "2024+"
+      },
+      {
+        "brand": "New Balance",
+        "foam": "Infinion (racing)",
+        "chemistry": "A-TPU",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "From the SuperComp Elite v6, replacing FuelCell."
+      },
+      {
+        "brand": "New Balance",
+        "foam": "Fresh Foam",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Single-piece EVA midsole, Boost's rival in 2013."
+      },
+      {
+        "brand": "New Balance",
+        "foam": "Fresh Foam X",
+        "chemistry": "EVA / EVA + PEBA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Plush. Some models add 20% PEBA, still EVA-grade energy return (55%)."
+      },
+      {
+        "brand": "New Balance",
+        "foam": "Infinion (training)",
+        "chemistry": "TPEE + EVA (80/20)",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "From the 1080 v15 (2026): Fresh Foam X-like ride with more return."
+      },
+      {
+        "brand": "New Balance",
+        "foam": "FuelCell",
+        "chemistry": "TPU / EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Formula changed from model to model; firmer in the cold.",
+        "years": "until 2024"
+      },
+      {
+        "brand": "Nike",
+        "foam": "ZoomX",
+        "chemistry": "Pebax / TPE",
+        "tier": "premium",
+        "verdict": "varies",
+        "overview": "Pebax in racers like the Alphafly 3; TPE in the Vomero 18 and Vomero Plus."
+      },
+      {
+        "brand": "Nike",
+        "foam": "ZoomX LT",
+        "chemistry": "Pebax",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "Lighter, softer ZoomX, from the Alphafly 4 (2026)."
+      },
+      {
+        "brand": "Nike",
+        "foam": "Cushlon",
+        "chemistry": "EVA (with rubber)",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Durable and cheap; Cushlon 3.0 is in the Vomero 17."
+      },
+      {
+        "brand": "Nike",
+        "foam": "Phylon",
+        "chemistry": "Compression-moulded EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Pressed foam pellets; holds up in the cold. Budget models."
+      },
+      {
+        "brand": "Nike",
+        "foam": "ComfiRide",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Budget foam: average softness, weak energy return."
+      },
+      {
+        "brand": "Nike",
+        "foam": "React",
+        "chemistry": "TPE + EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Resilient, soft and cheap: training and trail, not racing."
+      },
+      {
+        "brand": "Nike",
+        "foam": "ReactX",
+        "chemistry": "Not stated (successor to React)",
+        "tier": "standard",
+        "verdict": "unclear",
+        "overview": "Nike claims 13% more energy return than React."
+      },
+      {
+        "brand": "Nike",
+        "foam": "SR-02",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": ""
+      },
+      {
+        "brand": "Nike",
+        "foam": "Lunarlon",
+        "chemistry": "EVA + nitrile rubber",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Older foam that lagged behind Boost."
+      },
+      {
+        "brand": "NNormal",
+        "foam": "EExpure",
+        "chemistry": "Supercritical EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Light, and one of the most durable supercritical foams. In the Kjerag."
+      },
+      {
+        "brand": "On",
+        "foam": "Helion HF",
+        "chemistry": "PEBA / TPEE",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "PEBA in the Cloudboom Strike; a TPEE training version since 2025."
+      },
+      {
+        "brand": "On",
+        "foam": "Helion",
+        "chemistry": "EVA + OBC",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Firmer than you'd want; 56.5% energy return in the Cloudmonster 2."
+      },
+      {
+        "brand": "On",
+        "foam": "Surreal",
+        "chemistry": "Supercritical EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Cloudsurfer 3 (2026): about 46% energy return."
+      },
+      {
+        "brand": "Ortuseight",
+        "foam": "Cirrostratus",
+        "chemistry": "Pebax",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "Affordable; one tier below the top foams."
+      },
+      {
+        "brand": "PUMA",
+        "foam": "Nitro",
+        "chemistry": "PEBA / A-TPU",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "PUMA's flagship Nitro moved to A-TPU and PEBA from 2024."
+      },
+      {
+        "brand": "PUMA",
+        "foam": "Nitro Elite",
+        "chemistry": "A-TPU",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "Was a PEBA + EVA blend; A-TPU since the Fast-R Nitro Elite 2 (2023)."
+      },
+      {
+        "brand": "PUMA",
+        "foam": "Nitro (older)",
+        "chemistry": "TPEE",
+        "tier": "standard",
+        "verdict": "in",
+        "overview": "Being phased out of flagships, still in budget models like the MagMax Nitro."
+      },
+      {
+        "brand": "PUMA",
+        "foam": "Profoam",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Firmer budget foam; helps durability and stability."
+      },
+      {
+        "brand": "PUMA",
+        "foam": "Profoam Lite",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Lighter Profoam, paired with Nitro in the Velocity Nitro 2."
+      },
+      {
+        "brand": "R.A.D",
+        "foam": "SUPEFOAM",
+        "chemistry": "PEBA",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "Dual-density PEBA in the UFO: 77.5% forefoot energy return, no plate."
+      },
+      {
+        "brand": "Reebok",
+        "foam": "Floatride",
+        "chemistry": "Pebax",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "Premium models only. Not to be confused with Floatride Energy."
+      },
+      {
+        "brand": "Reebok",
+        "foam": "Floatride Energy",
+        "chemistry": "TPU / TPE",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Budget, Boost-like TPU."
+      },
+      {
+        "brand": "Reebok",
+        "foam": "Floatride Fuel",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": ""
+      },
+      {
+        "brand": "Salomon",
+        "foam": "optiFOAM²",
+        "chemistry": "eTPU",
+        "tier": "premium",
+        "verdict": "out",
+        "overview": "Supercritical eTPU, barely changes in the cold; strong return in the Aero Glide 4."
+      },
+      {
+        "brand": "Salomon",
+        "foam": "Energy Foam",
+        "chemistry": "EVA + OBC",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Better than average EVA and softer in the cold."
+      },
+      {
+        "brand": "Salomon",
+        "foam": "Energy Foam+",
+        "chemistry": "PEBA + EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": ""
+      },
+      {
+        "brand": "Salomon",
+        "foam": "Energy Foam EVO",
+        "chemistry": "eTPU",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "No EVA; light, with better energy return. Aero Glide 3."
+      },
+      {
+        "brand": "Salomon",
+        "foam": "EnergyCell",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": ""
+      },
+      {
+        "brand": "Salomon",
+        "foam": "EnergyCell+",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": ""
+      },
+      {
+        "brand": "Salomon",
+        "foam": "optiFOAM",
+        "chemistry": "EVA + OBC",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "In pricey S/Lab shoes, with standard-EVA energy return."
+      },
+      {
+        "brand": "Salomon",
+        "foam": "optiFOAM+",
+        "chemistry": "PEBA + EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": ""
+      },
+      {
+        "brand": "Saucony",
+        "foam": "PWRRUN PB",
+        "chemistry": "Pebax",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "Pebax pellets: 78.2% forefoot energy return in the Endorphin Speed 5."
+      },
+      {
+        "brand": "Saucony",
+        "foam": "PWRRUN PBX",
+        "chemistry": "Expanded PEBA",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "Endorphin Speed 6: softer than PB, but forefoot return fell to 74.6%."
+      },
+      {
+        "brand": "Saucony",
+        "foam": "PWRRUN HG",
+        "chemistry": "Pebax (probably)",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "Firmer, more stable than PB, but no better in the lab."
+      },
+      {
+        "brand": "Saucony",
+        "foam": "incrediRUN",
+        "chemistry": "TPEE",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "Record energy return and softness in RunRepeat's lab. Endorphin Elite 2, Endorphin Trainer."
+      },
+      {
+        "brand": "Saucony",
+        "foam": "incrediLUX",
+        "chemistry": "A-TPU",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "Daily-mileage A-TPU: lively and soft in the Hurricane 26."
+      },
+      {
+        "brand": "Saucony",
+        "foam": "PWRRUN",
+        "chemistry": "EVA + TPU",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "One of the softest EVA-based foams measured."
+      },
+      {
+        "brand": "Saucony",
+        "foam": "PWRRUN+",
+        "chemistry": "TPU",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Expanded TPU: heavy but springy, and hardly firms up in the cold."
+      },
+      {
+        "brand": "Saucony",
+        "foam": "EVERUN",
+        "chemistry": "Not stated",
+        "tier": "standard",
+        "verdict": "unclear",
+        "overview": "2015 foam: durable, but heavy and flat."
+      },
+      {
+        "brand": "Skechers",
+        "foam": "Hyper Burst Pro",
+        "chemistry": "A-TPU",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "Pellet A-TPU in the Aero Razor, a big step up from the original."
+      },
+      {
+        "brand": "Skechers",
+        "foam": "Hyper Burst",
+        "chemistry": "Supercritical EVA (CO₂)",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Lighter and bouncier than regular EVA."
+      },
+      {
+        "brand": "Skechers",
+        "foam": "Hyper Burst ICE",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": ""
+      },
+      {
+        "brand": "Topo",
+        "foam": "Pebax Powered",
+        "chemistry": "Pebax",
+        "tier": "premium",
+        "verdict": "in",
+        "overview": "Pellets like PWRRUN PB, slightly firmer and affordable. In the Cyclone 2."
+      },
+      {
+        "brand": "Topo",
+        "foam": "ZipFoam",
+        "chemistry": "EVA + TPU",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Most of Topo's range: moderate return, the TPU adds life and weight."
+      },
+      {
+        "brand": "Under Armour",
+        "foam": "HOVR+",
+        "chemistry": "TPU",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Light Boost-like: more bounce, more weight. Infinite Elite."
+      },
+      {
+        "brand": "Under Armour",
+        "foam": "HOVR",
+        "chemistry": "EVA + OBC",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Made with Dow. Firm: the Sonic 6 is among the firmest measured."
+      },
+      {
+        "brand": "Under Armour",
+        "foam": "FLOW",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": "Basketball first; low energy return for running."
+      },
+      {
+        "brand": "Under Armour",
+        "foam": "Charged",
+        "chemistry": "EVA",
+        "tier": "standard",
+        "verdict": "out",
+        "overview": ""
+      }
+    ]
+  }
 };
