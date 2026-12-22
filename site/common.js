@@ -29,6 +29,28 @@ const shortDate = iso => new Date(iso + "T12:00:00").toLocaleDateString("en-GB",
 const CHEM = { ATPU: "A-TPU", ETPU: "eTPU" };
 const chem = c => CHEM[c] || c;
 
+// ---- Foam reference links ---------------------------------------------------
+// Each row on foams.html has an id from foamSlug. foamHref finds the row for a shoe's
+// foam layer: same brand, and the layer's name is the foam's name plus at most a
+// version or a layer word ("DNA Flash v2", "FF Blast+ lower layer"). Anything vaguer
+// ("Midsole", "CMEVA") stays unlinked rather than pointing somewhere wrong.
+const foamNorm = s => String(s).toLowerCase().replace(/\(.*?\)/g, "").replace(/[^a-z0-9²+]/g, "");
+const foamSlug = (brand, foam, years) => [brand, foam, years].filter(Boolean).join("-").toLowerCase()
+  .replace(/²/g, "2").replace(/\+/g, "-plus").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const FOAM_REST = /^(v\d+|\d+(\.\d+)?|frame|layer|foam|(lower|upper|top|bottom|second|main)layer)?$/;
+function foamHref(brand, name) {
+  const g = D.foamGuide;
+  if (!g) return null;
+  const b = foamNorm(brand), n = foamNorm(name).replace(new RegExp("^" + b), "");
+  let best = null;
+  for (const f of g.foams) {
+    if (foamNorm(f.brand) !== b) continue;
+    const k = foamNorm(f.foam);
+    if (k && ((n.startsWith(k) && FOAM_REST.test(n.slice(k.length))) || n + "foam" === k) && (!best || k.length > foamNorm(best.foam).length)) best = f;
+  }
+  return best ? `foams.html#${foamSlug(best.brand, best.foam, best.years)}` : null;
+}
+
 const PARTS = {
   sa:         { label: "Forefoot SA",   fmt: v => `${v} SA` },
   energy:     { label: "Energy return", fmt: v => `${v}%` },

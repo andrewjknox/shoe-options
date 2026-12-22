@@ -572,6 +572,8 @@ table.foams tr:first-child td { border-top: 0; }
 table.foams td.fm { font-weight: 600; white-space: nowrap; }
 table.foams td.ch { white-space: nowrap; color: var(--muted); }
 table.foams .tier, table.foams .yr { font-size: 10px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; padding: 1px 5px; border: 1px solid var(--ink); margin-left: 4px; vertical-align: 1px; }
+table.foams tr:target td { background: var(--lime); }
+table.foams tr:target td.br:empty { background: none; }
 table.foams td.ov .na { color: var(--muted); font-size: 13px; }
 table.foams .tier { background: var(--ink); color: var(--lime); border-color: var(--ink); }
 @media (max-width: 560px) {

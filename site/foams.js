@@ -38,7 +38,7 @@
       <thead><tr><th>Brand</th><th>Foam</th><th>Chemistry</th><th>Gets in?</th><th>Overview</th></tr></thead>
       <tbody>${foams.map((f, i) => {
         const first = i === 0 || foams[i - 1].brand !== f.brand;
-        return `<tr class="${first ? "first" : ""}">
+        return `<tr class="${first ? "first" : ""}" id="${foamSlug(f.brand, f.foam, f.years)}">
         <td class="br">${first ? esc(f.brand) : ""}</td>
         <td class="fm">${esc(f.foam)}${f.years ? ` <span class="yr">${esc(f.years)}</span>` : ""}${f.tier === "premium" ? ` <span class="tier">Premium</span>` : ""}</td>
         <td class="ch">${esc(f.chemistry)}</td>
@@ -48,4 +48,6 @@
     </table></div>
     <p class="note">Chemistry and lab figures from <a href="${esc(g.source.url)}">${esc(g.source.title)}</a> (updated ${date(g.source.updated)}, read ${date(g.source.read)}), summarised in our words. A shoe’s own review wins where the two disagree.</p>
   </div></section>`;
+  // Arriving from a shoe page: the rows are drawn by script, so jump to the anchor once they exist.
+  if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ block: "center" });
 })();

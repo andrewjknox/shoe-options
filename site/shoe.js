@@ -35,7 +35,7 @@
   const floor = saFloor(s.discipline);
   const saOk = L.forefootSa != null && L.forefootSa >= floor;
   // Not excluded, yet a rule fails: only a lane that waives that rule (Fell) takes it.
-  const waivedBy = lanes.filter(c => !c.foamRules || c.minForefootSa < floor).map(c => c.label);
+  const waivedBy = lanes.filter(c => !(v.notIn || {})[c.key] && (!c.foamRules || c.minForefootSa < floor)).map(c => c.label);
   const bentRules = !v.excluded && v.checks.some(c => c.status === "fail");
 
   main.innerHTML = `
@@ -74,7 +74,7 @@
           const ok = f.role === "main" ? D.rules.allowedMainFoams.includes(f.chemistry)
             : f.role === "frame" ? D.rules.allowedFrameFoams.includes(f.chemistry) || !D.rules.bannedLayerFoams.includes(f.chemistry)
             : !D.rules.bannedLayerFoams.includes(f.chemistry);
-          return `<div class="layer ${f.role === "frame" ? "frame" : ok ? "ok" : "bad"}"><span><b>${esc(f.name)}</b><br>${esc(f.role)}${f.note ? " · " + esc(f.note) : ""}</span><span>${esc(chem(f.chemistry))}</span></div>`;
+          return `<div class="layer ${f.role === "frame" ? "frame" : ok ? "ok" : "bad"}"><span><b>${(h => h ? `<a href="${h}" title="What ${esc(f.name.replace(/\s*\(.*?\)/g, ""))} is made of">${esc(f.name)}</a>` : esc(f.name))(foamHref(v.shoe.brand, f.name))}</b><br>${esc(f.role)}${f.note ? " · " + esc(f.note) : ""}</span><span>${esc(chem(f.chemistry))}</span></div>`;
         }).join("")}
         <div class="sole" aria-hidden="true"></div><div class="foot">${trail ? "Trail" : "Road"}</div>
       </div>` : `<p class="empty">Foam not recorded</p>`}
