@@ -2740,15 +2740,14 @@ window.SHOES = {
         {
           "shoe": "asics-blazeblast",
           "pos": 1,
-          "score": 64.5,
-          "coverage": 0.85,
-          "priceSource": "unknown",
+          "score": 79.5,
+          "coverage": 1,
+          "price": 83.99,
+          "priceSource": "reading",
           "move": "NEW",
           "moveKind": "new",
           "target": {},
           "badges": [
-            "no-price",
-            "data-gaps",
             "unverified"
           ],
           "parts": [
@@ -2829,7 +2828,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "score": 0,
+              "raw": 83.99,
+              "score": 100,
               "weight": 15,
               "share": 0.15
             }
@@ -2837,119 +2837,16 @@ window.SHOES = {
           "fitSource": "RunRepeat gravel 95"
         },
         {
-          "shoe": "brooks-cascadia-elite",
-          "pos": 2,
-          "score": 62,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "move": "NEW",
-          "moveKind": "new",
-          "target": {
-            "forNumberOne": 199
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 116,
-              "score": 75,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "energy",
-              "raw": 68.9,
-              "score": 76.0416666666667,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "weight",
-              "raw": 275,
-              "score": 56.94444444444444,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.7,
-              "score": 53.333333333333336,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 15.3,
-              "score": 100,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 1.08,
-              "score": 100,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 3.2,
-              "score": 33.33333333333334,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 16.3,
-              "score": 45.6140350877193,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "lowStack",
-              "raw": 27.3,
-              "score": 46.30541871921182,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 92,
-              "score": 94.91525423728814,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat gravel 92"
-        },
-        {
           "shoe": "adidas-terrex-agravic-sl",
-          "pos": 3,
-          "score": 59.2,
-          "coverage": 0.85,
-          "priceSource": "unknown",
+          "pos": 2,
+          "score": 74.2,
+          "coverage": 1,
+          "price": 83.99,
+          "priceSource": "reading",
           "move": "NEW",
           "moveKind": "new",
-          "target": {
-            "forNumberOne": 177
-          },
+          "target": {},
           "badges": [
-            "no-price",
-            "data-gaps",
             "unverified"
           ],
           "parts": [
@@ -3028,7 +2925,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "score": 0,
+              "raw": 83.99,
+              "score": 100,
               "weight": 15,
               "share": 0.15
             }
@@ -3036,19 +2934,115 @@ window.SHOES = {
           "fitSource": "RunRepeat gravel 93"
         },
         {
-          "shoe": "adidas-terrex-agravic-speed-ultra-2",
-          "pos": 4,
-          "score": 58.4,
-          "coverage": 0.85,
-          "priceSource": "unknown",
+          "shoe": "adidas-terrex-agravic-speed",
+          "pos": 3,
+          "score": 70.7,
+          "coverage": 1,
+          "price": 74.99,
+          "priceSource": "reading",
           "move": "NEW",
           "moveKind": "new",
-          "target": {
-            "forNumberOne": 170
-          },
+          "target": {},
           "badges": [
-            "no-price",
-            "data-gaps",
+            "unverified"
+          ],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 107,
+              "score": 62.5,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "energy",
+              "raw": 67.8,
+              "score": 72.22222222222221,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "weight",
+              "raw": 232,
+              "score": 86.80555555555556,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 3.6,
+              "score": 71.11111111111111,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "rocker",
+              "raw": 12.9,
+              "score": 79.1304347826087,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.75,
+              "score": 38.88888888888888,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "lugs",
+              "raw": 3,
+              "score": 28.20512820512821,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 10.3,
+              "score": 10.526315789473689,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "lowStack",
+              "raw": 24,
+              "score": 62.5615763546798,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 91,
+              "score": 93.22033898305084,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "price",
+              "raw": 74.99,
+              "score": 100,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat gravel 91"
+        },
+        {
+          "shoe": "adidas-terrex-agravic-speed-ultra-2",
+          "pos": 4,
+          "score": 65.9,
+          "coverage": 1,
+          "price": 159.99,
+          "priceSource": "reading",
+          "move": "NEW",
+          "moveKind": "new",
+          "target": {},
+          "badges": [
             "unverified"
           ],
           "parts": [
@@ -3129,7 +3123,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "score": 0,
+              "raw": 159.99,
+              "score": 50.00833333333332,
               "weight": 15,
               "share": 0.15
             }
@@ -3137,15 +3132,306 @@ window.SHOES = {
           "fitSource": "RunRepeat gravel 95"
         },
         {
-          "shoe": "mount-to-coast-m-1",
+          "shoe": "brooks-cascadia-elite",
           "pos": 5,
+          "score": 62,
+          "coverage": 1,
+          "price": 225,
+          "priceSource": "reading",
+          "move": "NEW",
+          "moveKind": "new",
+          "target": {},
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 116,
+              "score": 75,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "energy",
+              "raw": 68.9,
+              "score": 76.0416666666667,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "weight",
+              "raw": 275,
+              "score": 56.94444444444444,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 2.7,
+              "score": 53.333333333333336,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "rocker",
+              "raw": 15.3,
+              "score": 100,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 1.08,
+              "score": 100,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "lugs",
+              "raw": 3.2,
+              "score": 33.33333333333334,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 16.3,
+              "score": 45.6140350877193,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "lowStack",
+              "raw": 27.3,
+              "score": 46.30541871921182,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 92,
+              "score": 94.91525423728814,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "price",
+              "raw": 225,
+              "score": 0,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat gravel 92"
+        },
+        {
+          "shoe": "altra-timp-6",
+          "pos": 6,
+          "score": 60.9,
+          "coverage": 1,
+          "price": 86.99,
+          "priceSource": "reading",
+          "target": {},
+          "badges": [
+            "unverified"
+          ],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 120,
+              "score": 80.55555555555556,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "energy",
+              "raw": 58.5,
+              "score": 39.93055555555556,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "weight",
+              "raw": 289,
+              "score": 47.22222222222222,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 2.9,
+              "score": 57.77777777777778,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "rocker",
+              "raw": 6.5,
+              "score": 23.47826086956522,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.76,
+              "score": 40.74074074074073,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "lugs",
+              "raw": 3.3,
+              "score": 35.8974358974359,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 12.5,
+              "score": 23.391812865497073,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "lowStack",
+              "raw": 29.2,
+              "score": 36.94581280788179,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 85,
+              "score": 83.05084745762711,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "price",
+              "raw": 86.99,
+              "score": 100,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat gravel 85"
+        },
+        {
+          "shoe": "on-cloudultra-pro",
+          "pos": 7,
+          "score": 60.2,
+          "coverage": 1,
+          "price": 149.99,
+          "priceSource": "reading",
+          "target": {
+            "forChart": 135
+          },
+          "badges": [
+            "unverified"
+          ],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 120,
+              "score": 80.55555555555556,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "energy",
+              "raw": 72.7,
+              "score": 89.23611111111113,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "weight",
+              "raw": 266,
+              "score": 63.19444444444444,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 2.8,
+              "score": 55.55555555555555,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "rocker",
+              "raw": 10.4,
+              "score": 57.391304347826086,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.65,
+              "score": 20.370370370370367,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "lugs",
+              "raw": 4.3,
+              "score": 61.53846153846154,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 17.3,
+              "score": 51.461988304093566,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "lowStack",
+              "raw": 31.1,
+              "score": 27.586206896551722,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 77,
+              "score": 69.49152542372882,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "price",
+              "raw": 149.99,
+              "score": 58.34166666666666,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat gravel 77"
+        },
+        {
+          "shoe": "mount-to-coast-m-1",
+          "pos": 8,
           "score": 56.8,
           "coverage": 0.85,
           "priceSource": "unknown",
-          "move": "NEW",
-          "moveKind": "new",
           "target": {
-            "forNumberOne": 157
+            "forChart": 177
           },
           "badges": [
             "no-price",
@@ -3238,13 +3524,12 @@ window.SHOES = {
         },
         {
           "shoe": "kiprun-kipsummit-max",
-          "pos": 6,
+          "pos": 9,
           "score": 56.3,
           "coverage": 0.85,
           "priceSource": "unknown",
           "target": {
-            "forNumberOne": 153,
-            "forChart": 215
+            "forChart": 173
           },
           "badges": [
             "no-price",
@@ -3337,39 +3622,35 @@ window.SHOES = {
           "fitSource": "RunRepeat gravel 85"
         },
         {
-          "shoe": "adidas-terrex-agravic-speed",
-          "pos": 7,
-          "score": 55.7,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 148,
-            "forChart": 210
-          },
+          "shoe": "on-cloudultra-3",
+          "pos": 10,
+          "score": 56,
+          "coverage": 1,
+          "price": 107.99,
+          "priceSource": "reading",
+          "target": {},
           "badges": [
-            "no-price",
-            "data-gaps",
             "unverified"
           ],
           "parts": [
             {
               "key": "sa",
-              "raw": 107,
-              "score": 62.5,
+              "raw": 110,
+              "score": 66.66666666666666,
               "weight": 10,
               "share": 0.1
             },
             {
               "key": "energy",
-              "raw": 67.8,
-              "score": 72.22222222222221,
+              "raw": 54,
+              "score": 24.305555555555557,
               "weight": 15,
               "share": 0.15
             },
             {
               "key": "weight",
-              "raw": 232,
-              "score": 86.80555555555556,
+              "raw": 278,
+              "score": 54.861111111111114,
               "weight": 10,
               "share": 0.1
             },
@@ -3380,22 +3661,22 @@ window.SHOES = {
             },
             {
               "key": "durability",
-              "raw": 3.6,
-              "score": 71.11111111111111,
+              "raw": 3.8,
+              "score": 75.55555555555556,
               "weight": 20,
               "share": 0.2
             },
             {
               "key": "rocker",
-              "raw": 12.9,
-              "score": 79.1304347826087,
+              "raw": 10.7,
+              "score": 60,
               "weight": 0,
               "share": 0
             },
             {
               "key": "traction",
-              "raw": 0.75,
-              "score": 38.88888888888888,
+              "raw": 0.56,
+              "score": 3.703703703703707,
               "weight": 15,
               "share": 0.15
             },
@@ -3408,43 +3689,140 @@ window.SHOES = {
             },
             {
               "key": "rigidity",
-              "raw": 10.3,
-              "score": 10.526315789473689,
+              "raw": 15,
+              "score": 38.01169590643275,
               "weight": 5,
               "share": 0.05
             },
             {
               "key": "lowStack",
-              "raw": 24,
-              "score": 62.5615763546798,
+              "raw": 26.7,
+              "score": 49.26108374384237,
               "weight": 0,
               "share": 0
             },
             {
               "key": "terrain",
-              "raw": 91,
-              "score": 93.22033898305084,
+              "raw": 87,
+              "score": 86.4406779661017,
               "weight": 10,
               "share": 0.1
             },
             {
               "key": "price",
-              "score": 0,
+              "raw": 107.99,
+              "score": 93.34166666666667,
               "weight": 15,
               "share": 0.15
             }
           ],
-          "fitSource": "RunRepeat gravel 91"
+          "fitSource": "RunRepeat gravel 87"
+        },
+        {
+          "shoe": "nike-acg-pegasus-trail",
+          "pos": 11,
+          "score": 54.9,
+          "coverage": 1,
+          "price": 121.49,
+          "priceSource": "reading",
+          "target": {},
+          "badges": [
+            "unverified"
+          ],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 106,
+              "score": 61.111111111111114,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "energy",
+              "raw": 56.3,
+              "score": 32.29166666666666,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "weight",
+              "raw": 289,
+              "score": 47.22222222222222,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 3.1,
+              "score": 62.22222222222222,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "rocker",
+              "raw": 8.6,
+              "score": 41.73913043478261,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.69,
+              "score": 27.777777777777757,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "lugs",
+              "raw": 3.1,
+              "score": 30.769230769230777,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 12.5,
+              "score": 23.391812865497073,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "lowStack",
+              "raw": 25.6,
+              "score": 54.679802955665025,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 90,
+              "score": 91.52542372881356,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "price",
+              "raw": 121.49,
+              "score": 82.09166666666667,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat gravel 90"
         },
         {
           "shoe": "salomon-aero-blaze-4-grvl",
-          "pos": 8,
+          "pos": 12,
           "score": 52,
           "coverage": 0.85,
           "priceSource": "unknown",
           "target": {
-            "forNumberOne": 119,
-            "forChart": 181
+            "forChart": 139
           },
           "badges": [
             "no-price",
@@ -3537,114 +3915,13 @@ window.SHOES = {
           "fitSource": "RunRepeat gravel 94"
         },
         {
-          "shoe": "on-cloudultra-pro",
-          "pos": 9,
-          "score": 51.4,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 115,
-            "forChart": 176
-          },
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "unverified"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 120,
-              "score": 80.55555555555556,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "energy",
-              "raw": 72.7,
-              "score": 89.23611111111113,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "weight",
-              "raw": 266,
-              "score": 63.19444444444444,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.8,
-              "score": 55.55555555555555,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 10.4,
-              "score": 57.391304347826086,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.65,
-              "score": 20.370370370370367,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 4.3,
-              "score": 61.53846153846154,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 17.3,
-              "score": 51.461988304093566,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "lowStack",
-              "raw": 31.1,
-              "score": 27.586206896551722,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 77,
-              "score": 69.49152542372882,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat gravel 77"
-        },
-        {
           "shoe": "asics-trabuco-max-4",
-          "pos": 10,
+          "pos": 13,
           "score": 49.6,
           "coverage": 0.85,
           "priceSource": "unknown",
           "target": {
-            "forNumberOne": 100,
-            "forChart": 161
+            "forChart": 120
           },
           "badges": [
             "no-price",
@@ -3738,12 +4015,12 @@ window.SHOES = {
         },
         {
           "shoe": "saucony-peregrine-16",
-          "pos": 11,
+          "pos": 14,
           "score": 48.6,
           "coverage": 0.85,
           "priceSource": "unknown",
           "target": {
-            "forChart": 153
+            "forChart": 112
           },
           "badges": [
             "no-price",
@@ -3837,12 +4114,12 @@ window.SHOES = {
         },
         {
           "shoe": "asics-trabuco-14",
-          "pos": 12,
+          "pos": 15,
           "score": 48,
           "coverage": 0.85,
           "priceSource": "unknown",
           "target": {
-            "forChart": 149
+            "forChart": 107
           },
           "badges": [
             "no-price",
@@ -3936,12 +4213,12 @@ window.SHOES = {
         },
         {
           "shoe": "mount-to-coast-h-1",
-          "pos": 13,
+          "pos": 16,
           "score": 47.3,
           "coverage": 0.85,
           "priceSource": "unknown",
           "target": {
-            "forChart": 143
+            "forChart": 102
           },
           "badges": [
             "no-price",
@@ -4034,113 +4311,12 @@ window.SHOES = {
           "fitSource": "RunRepeat gravel 91"
         },
         {
-          "shoe": "altra-timp-6",
-          "pos": 14,
-          "score": 45.9,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forChart": 132
-          },
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "unverified"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 120,
-              "score": 80.55555555555556,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "energy",
-              "raw": 58.5,
-              "score": 39.93055555555556,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "weight",
-              "raw": 289,
-              "score": 47.22222222222222,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.9,
-              "score": 57.77777777777778,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 6.5,
-              "score": 23.47826086956522,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.76,
-              "score": 40.74074074074073,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 3.3,
-              "score": 35.8974358974359,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 12.5,
-              "score": 23.391812865497073,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "lowStack",
-              "raw": 29.2,
-              "score": 36.94581280788179,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 85,
-              "score": 83.05084745762711,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat gravel 85"
-        },
-        {
           "shoe": "brooks-cascadia-20",
-          "pos": 15,
+          "pos": 17,
           "score": 44.1,
           "coverage": 0.85,
           "priceSource": "unknown",
-          "target": {
-            "forChart": 117
-          },
+          "target": {},
           "badges": [
             "no-price",
             "data-gaps",
@@ -4233,13 +4409,11 @@ window.SHOES = {
         },
         {
           "shoe": "salomon-s-lab-pulsar-4",
-          "pos": 16,
+          "pos": 18,
           "score": 43.9,
           "coverage": 0.8,
           "priceSource": "unknown",
-          "target": {
-            "forChart": 121
-          },
+          "target": {},
           "badges": [
             "no-price",
             "data-gaps",
@@ -4327,204 +4501,6 @@ window.SHOES = {
             }
           ],
           "fitSource": "RunRepeat gravel 86"
-        },
-        {
-          "shoe": "nike-acg-pegasus-trail",
-          "pos": 17,
-          "score": 42.6,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forChart": 106
-          },
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "unverified"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 106,
-              "score": 61.111111111111114,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "energy",
-              "raw": 56.3,
-              "score": 32.29166666666666,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "weight",
-              "raw": 289,
-              "score": 47.22222222222222,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.1,
-              "score": 62.22222222222222,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 8.6,
-              "score": 41.73913043478261,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.69,
-              "score": 27.777777777777757,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 3.1,
-              "score": 30.769230769230777,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 12.5,
-              "score": 23.391812865497073,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "lowStack",
-              "raw": 25.6,
-              "score": 54.679802955665025,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 90,
-              "score": 91.52542372881356,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat gravel 90"
-        },
-        {
-          "shoe": "on-cloudultra-3",
-          "pos": 18,
-          "score": 42,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forChart": 101
-          },
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "unverified"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 110,
-              "score": 66.66666666666666,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "energy",
-              "raw": 54,
-              "score": 24.305555555555557,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "weight",
-              "raw": 278,
-              "score": 54.861111111111114,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.8,
-              "score": 75.55555555555556,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 10.7,
-              "score": 60,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.56,
-              "score": 3.703703703703707,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 3,
-              "score": 28.20512820512821,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 15,
-              "score": 38.01169590643275,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "lowStack",
-              "raw": 26.7,
-              "score": 49.26108374384237,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 87,
-              "score": 86.4406779661017,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat gravel 87"
         },
         {
           "shoe": "salomon-ultra-glide-4",
@@ -4723,12 +4699,12 @@ window.SHOES = {
         {
           "shoe": "saucony-endorphin-rift",
           "pos": 21,
-          "score": 55.5,
-          "coverage": 0.4,
-          "priceSource": "unknown",
+          "score": 82.8,
+          "coverage": 0.55,
+          "price": 69.99,
+          "priceSource": "reading",
           "target": {},
           "badges": [
-            "no-price",
             "data-gaps",
             "thin-data",
             "unverified"
@@ -4801,7 +4777,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "score": 0,
+              "raw": 69.99,
+              "score": 100,
               "weight": 15,
               "share": 0.2727272727272727
             }
@@ -5028,14 +5005,983 @@ window.SHOES = {
       },
       "ranking": [
         {
-          "shoe": "mount-to-coast-m-1",
+          "shoe": "adidas-terrex-agravic-sl",
           "pos": 1,
-          "score": 59,
-          "coverage": 0.85,
-          "priceSource": "unknown",
+          "score": 68.6,
+          "coverage": 1,
+          "price": 83.99,
+          "priceSource": "reading",
           "move": "NEW",
           "moveKind": "new",
           "target": {},
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 121,
+              "score": 81.94444444444444,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "energy",
+              "raw": 68.4,
+              "score": 74.30555555555559,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "weight",
+              "raw": 281,
+              "score": 52.77777777777778,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 3.3,
+              "score": 66.66666666666667,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "rocker",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.89,
+              "score": 64.81481481481481,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lugs",
+              "raw": 3,
+              "score": 28.20512820512821,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 15,
+              "score": 38.01169590643275,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lowStack",
+              "raw": 28.4,
+              "score": 40.886699507389174,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 71,
+              "score": 50,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "price",
+              "raw": 83.99,
+              "score": 100,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat versatile 71"
+        },
+        {
+          "shoe": "hoka-speedgoat-7",
+          "pos": 2,
+          "score": 67.9,
+          "coverage": 1,
+          "price": 86.99,
+          "priceSource": "reading",
+          "move": "NEW",
+          "moveKind": "new",
+          "target": {},
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 116,
+              "score": 75,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "energy",
+              "raw": 60.4,
+              "score": 46.52777777777778,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "weight",
+              "raw": 281,
+              "score": 52.77777777777778,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 3.2,
+              "score": 64.44444444444444,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "rocker",
+              "raw": 11.2,
+              "score": 64.34782608695652,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.77,
+              "score": 42.59259259259259,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lugs",
+              "raw": 4.5,
+              "score": 66.66666666666667,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 18.6,
+              "score": 59.06432748538012,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lowStack",
+              "raw": 30.3,
+              "score": 31.527093596059117,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 88,
+              "score": 86.95652173913044,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "price",
+              "raw": 86.99,
+              "score": 100,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat versatile 88"
+        },
+        {
+          "shoe": "hoka-mafate-5",
+          "pos": 3,
+          "score": 65.9,
+          "coverage": 1,
+          "price": 101.99,
+          "priceSource": "reading",
+          "move": "NEW",
+          "moveKind": "new",
+          "target": {},
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 117,
+              "score": 76.38888888888889,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "energy",
+              "raw": 63.1,
+              "score": 55.90277777777779,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "weight",
+              "raw": 315,
+              "score": 29.166666666666668,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 3.3,
+              "score": 66.66666666666667,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "rocker",
+              "raw": 11.5,
+              "score": 66.95652173913044,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.66,
+              "score": 22.22222222222222,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lugs",
+              "raw": 4.4,
+              "score": 64.10256410256412,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 20,
+              "score": 67.25146198830409,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lowStack",
+              "raw": 33.9,
+              "score": 13.79310344827588,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 89,
+              "score": 89.13043478260869,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "price",
+              "raw": 101.99,
+              "score": 98.34166666666667,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat versatile 89"
+        },
+        {
+          "shoe": "adidas-terrex-agravic-speed",
+          "pos": 4,
+          "score": 65.1,
+          "coverage": 1,
+          "price": 74.99,
+          "priceSource": "reading",
+          "move": "NEW",
+          "moveKind": "new",
+          "target": {},
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 107,
+              "score": 62.5,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "energy",
+              "raw": 67.8,
+              "score": 72.22222222222221,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "weight",
+              "raw": 232,
+              "score": 86.80555555555556,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 3.6,
+              "score": 71.11111111111111,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "rocker",
+              "raw": 12.9,
+              "score": 79.1304347826087,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.75,
+              "score": 38.88888888888888,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lugs",
+              "raw": 3,
+              "score": 28.20512820512821,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 10.3,
+              "score": 10.526315789473689,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lowStack",
+              "raw": 24,
+              "score": 62.5615763546798,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 74,
+              "score": 56.52173913043478,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "price",
+              "raw": 74.99,
+              "score": 100,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat versatile 74"
+        },
+        {
+          "shoe": "on-cloudultra-pro",
+          "pos": 5,
+          "score": 63.7,
+          "coverage": 1,
+          "price": 149.99,
+          "priceSource": "reading",
+          "move": "NEW",
+          "moveKind": "new",
+          "target": {
+            "forNumberOne": 110
+          },
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 120,
+              "score": 80.55555555555556,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "energy",
+              "raw": 72.7,
+              "score": 89.23611111111113,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "weight",
+              "raw": 266,
+              "score": 63.19444444444444,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 2.8,
+              "score": 55.55555555555555,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "rocker",
+              "raw": 10.4,
+              "score": 57.391304347826086,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.65,
+              "score": 20.370370370370367,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lugs",
+              "raw": 4.3,
+              "score": 61.53846153846154,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 17.3,
+              "score": 51.461988304093566,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lowStack",
+              "raw": 31.1,
+              "score": 27.586206896551722,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 91,
+              "score": 93.47826086956522,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "price",
+              "raw": 149.99,
+              "score": 58.34166666666666,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat versatile 91"
+        },
+        {
+          "shoe": "salomon-s-lab-ultra-glide",
+          "pos": 6,
+          "score": 62.8,
+          "coverage": 1,
+          "price": 114.99,
+          "priceSource": "reading",
+          "target": {
+            "forChart": 107
+          },
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 127,
+              "score": 90.27777777777779,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "energy",
+              "raw": 59.8,
+              "score": 44.444444444444436,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "weight",
+              "raw": 305,
+              "score": 36.11111111111111,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 4.1,
+              "score": 82.22222222222221,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "rocker",
+              "raw": 12.7,
+              "score": 77.39130434782608,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.57,
+              "score": 5.555555555555539,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lugs",
+              "raw": 3.2,
+              "score": 33.33333333333334,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 17,
+              "score": 49.707602339181285,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lowStack",
+              "raw": 33.8,
+              "score": 14.28571428571431,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 76,
+              "score": 60.86956521739131,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "price",
+              "raw": 114.99,
+              "score": 87.50833333333333,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat versatile 76"
+        },
+        {
+          "shoe": "la-sportiva-prodigio-max",
+          "pos": 7,
+          "score": 62.2,
+          "coverage": 1,
+          "price": 139.49,
+          "priceSource": "reading",
+          "target": {
+            "forChart": 127
+          },
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 108,
+              "score": 63.888888888888886,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "energy",
+              "raw": 65.9,
+              "score": 65.62500000000003,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "weight",
+              "raw": 306,
+              "score": 35.41666666666667,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 3.9,
+              "score": 77.77777777777779,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "rocker",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.68,
+              "score": 25.925925925925924,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lugs",
+              "raw": 5.5,
+              "score": 92.3076923076923,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 20.3,
+              "score": 69.00584795321637,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lowStack",
+              "raw": 28,
+              "score": 42.85714285714286,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 82,
+              "score": 73.91304347826086,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "price",
+              "raw": 139.49,
+              "score": 67.09166666666665,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat versatile 82"
+        },
+        {
+          "shoe": "altra-timp-6",
+          "pos": 8,
+          "score": 60.9,
+          "coverage": 1,
+          "price": 86.99,
+          "priceSource": "reading",
+          "target": {},
+          "badges": [
+            "unverified"
+          ],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 120,
+              "score": 80.55555555555556,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "energy",
+              "raw": 58.5,
+              "score": 39.93055555555556,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "weight",
+              "raw": 289,
+              "score": 47.22222222222222,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 2.9,
+              "score": 57.77777777777778,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "rocker",
+              "raw": 6.5,
+              "score": 23.47826086956522,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.76,
+              "score": 40.74074074074073,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lugs",
+              "raw": 3.3,
+              "score": 35.8974358974359,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 12.5,
+              "score": 23.391812865497073,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lowStack",
+              "raw": 29.2,
+              "score": 36.94581280788179,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 81,
+              "score": 71.73913043478261,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "price",
+              "raw": 86.99,
+              "score": 100,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat versatile 81"
+        },
+        {
+          "shoe": "la-sportiva-prodigio-pro",
+          "pos": 9,
+          "score": 59.4,
+          "coverage": 1,
+          "price": 152.99,
+          "priceSource": "reading",
+          "target": {
+            "forChart": 118
+          },
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 98,
+              "score": 50,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "energy",
+              "raw": 72.1,
+              "score": 87.15277777777777,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "weight",
+              "raw": 272,
+              "score": 59.02777777777778,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 3.2,
+              "score": 64.44444444444444,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "rocker",
+              "raw": 10.1,
+              "score": 54.78260869565217,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.74,
+              "score": 37.037037037037024,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lugs",
+              "raw": 3,
+              "score": 28.20512820512821,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 14,
+              "score": 32.16374269005848,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lowStack",
+              "raw": 25.3,
+              "score": 56.15763546798029,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 90,
+              "score": 91.30434782608695,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "price",
+              "raw": 152.99,
+              "score": 55.841666666666654,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat versatile 90"
+        },
+        {
+          "shoe": "la-sportiva-prodigio-2",
+          "pos": 10,
+          "score": 59.2,
+          "coverage": 1,
+          "price": 139.99,
+          "priceSource": "reading",
+          "target": {
+            "forChart": 103
+          },
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 94,
+              "score": 44.44444444444444,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "energy",
+              "raw": 68.1,
+              "score": 73.26388888888887,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "weight",
+              "raw": 281,
+              "score": 52.77777777777778,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 3.2,
+              "score": 64.44444444444444,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "rocker",
+              "raw": 10,
+              "score": 53.91304347826087,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.87,
+              "score": 61.11111111111111,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lugs",
+              "raw": 3.2,
+              "score": 33.33333333333334,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 18.3,
+              "score": 57.30994152046783,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lowStack",
+              "raw": 24.5,
+              "score": 60.09852216748769,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 72,
+              "score": 52.17391304347826,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "price",
+              "raw": 139.99,
+              "score": 66.675,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat versatile 72"
+        },
+        {
+          "shoe": "mount-to-coast-m-1",
+          "pos": 11,
+          "score": 59,
+          "coverage": 0.85,
+          "priceSource": "unknown",
+          "target": {
+            "forNumberOne": 142,
+            "forChart": 181
+          },
           "badges": [
             "no-price",
             "data-gaps"
@@ -5126,20 +6072,114 @@ window.SHOES = {
           "fitSource": "RunRepeat versatile 94"
         },
         {
-          "shoe": "brooks-cascadia-elite",
-          "pos": 2,
-          "score": 56.1,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "move": "NEW",
-          "moveKind": "new",
-          "target": {
-            "forNumberOne": 196
-          },
+          "shoe": "brooks-caldera-8",
+          "pos": 12,
+          "score": 58.6,
+          "coverage": 1,
+          "price": 70,
+          "priceSource": "reading",
+          "target": {},
           "badges": [
-            "no-price",
-            "data-gaps"
+            "unverified"
           ],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 111,
+              "score": 68.05555555555556,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "energy",
+              "raw": 58.7,
+              "score": 40.625000000000014,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "weight",
+              "raw": 309,
+              "score": 33.33333333333333,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 2.8,
+              "score": 55.55555555555555,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "rocker",
+              "raw": 11.3,
+              "score": 65.21739130434784,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.59,
+              "score": 9.259259259259247,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lugs",
+              "raw": 3.6,
+              "score": 43.5897435897436,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 19.4,
+              "score": 63.742690058479525,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lowStack",
+              "raw": 27.9,
+              "score": 43.349753694581295,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 83,
+              "score": 76.08695652173914,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "price",
+              "raw": 70,
+              "score": 100,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat versatile 83"
+        },
+        {
+          "shoe": "brooks-cascadia-elite",
+          "pos": 13,
+          "score": 56.1,
+          "coverage": 1,
+          "price": 225,
+          "priceSource": "reading",
+          "target": {
+            "forNumberOne": 119,
+            "forChart": 158
+          },
+          "badges": [],
           "parts": [
             {
               "key": "sa",
@@ -5218,6 +6258,7 @@ window.SHOES = {
             },
             {
               "key": "price",
+              "raw": 225,
               "score": 0,
               "weight": 15,
               "share": 0.15
@@ -5226,39 +6267,33 @@ window.SHOES = {
           "fitSource": "RunRepeat versatile 77"
         },
         {
-          "shoe": "on-cloudultra-pro",
-          "pos": 3,
+          "shoe": "salomon-genesis-2",
+          "pos": 14,
           "score": 55,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "move": "NEW",
-          "moveKind": "new",
-          "target": {
-            "forNumberOne": 187
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
+          "coverage": 1,
+          "price": 139.99,
+          "priceSource": "reading",
+          "target": {},
+          "badges": [],
           "parts": [
             {
               "key": "sa",
-              "raw": 120,
-              "score": 80.55555555555556,
+              "raw": 94,
+              "score": 44.44444444444444,
               "weight": 15,
               "share": 0.15
             },
             {
               "key": "energy",
-              "raw": 72.7,
-              "score": 89.23611111111113,
+              "raw": 51.9,
+              "score": 17.013888888888886,
               "weight": 10,
               "share": 0.1
             },
             {
               "key": "weight",
-              "raw": 266,
-              "score": 63.19444444444444,
+              "raw": 286,
+              "score": 49.30555555555556,
               "weight": 10,
               "share": 0.1
             },
@@ -5269,72 +6304,72 @@ window.SHOES = {
             },
             {
               "key": "durability",
-              "raw": 2.8,
-              "score": 55.55555555555555,
+              "raw": 3.8,
+              "score": 75.55555555555556,
               "weight": 20,
               "share": 0.2
             },
             {
               "key": "rocker",
-              "raw": 10.4,
-              "score": 57.391304347826086,
+              "raw": 9.7,
+              "score": 51.304347826086946,
               "weight": 0,
               "share": 0
             },
             {
               "key": "traction",
-              "raw": 0.65,
-              "score": 20.370370370370367,
+              "raw": 0.7,
+              "score": 29.629629629629612,
               "weight": 10,
               "share": 0.1
             },
             {
               "key": "lugs",
-              "raw": 4.3,
-              "score": 61.53846153846154,
+              "raw": 3.9,
+              "score": 51.28205128205129,
               "weight": 0,
               "share": 0
             },
             {
               "key": "rigidity",
-              "raw": 17.3,
-              "score": 51.461988304093566,
+              "raw": 16.6,
+              "score": 47.36842105263158,
               "weight": 10,
               "share": 0.1
             },
             {
               "key": "lowStack",
-              "raw": 31.1,
-              "score": 27.586206896551722,
+              "raw": 24,
+              "score": 62.5615763546798,
               "weight": 0,
               "share": 0
             },
             {
               "key": "terrain",
-              "raw": 91,
-              "score": 93.47826086956522,
+              "raw": 89,
+              "score": 89.13043478260869,
               "weight": 10,
               "share": 0.1
             },
             {
               "key": "price",
-              "score": 0,
+              "raw": 139.99,
+              "score": 66.675,
               "weight": 15,
               "share": 0.15
             }
           ],
-          "fitSource": "RunRepeat versatile 91"
+          "fitSource": "RunRepeat versatile 89"
         },
         {
           "shoe": "kiprun-kipsummit-max",
-          "pos": 4,
+          "pos": 15,
           "score": 53.9,
           "coverage": 0.85,
           "priceSource": "unknown",
-          "move": "NEW",
-          "moveKind": "new",
           "target": {
-            "forNumberOne": 178
+            "forNumberOne": 101,
+            "forChart": 141
           },
           "badges": [
             "no-price",
@@ -5427,235 +6462,33 @@ window.SHOES = {
           "fitSource": "RunRepeat versatile 81"
         },
         {
-          "shoe": "adidas-terrex-agravic-sl",
-          "pos": 5,
-          "score": 53.6,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "move": "NEW",
-          "moveKind": "new",
-          "target": {
-            "forNumberOne": 176
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 121,
-              "score": 81.94444444444444,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "energy",
-              "raw": 68.4,
-              "score": 74.30555555555559,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "weight",
-              "raw": 281,
-              "score": 52.77777777777778,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.3,
-              "score": 66.66666666666667,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.89,
-              "score": 64.81481481481481,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lugs",
-              "raw": 3,
-              "score": 28.20512820512821,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 15,
-              "score": 38.01169590643275,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lowStack",
-              "raw": 28.4,
-              "score": 40.886699507389174,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 71,
-              "score": 50,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat versatile 71"
-        },
-        {
-          "shoe": "hoka-speedgoat-7",
-          "pos": 6,
-          "score": 52.9,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 171,
-            "forChart": 214
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 116,
-              "score": 75,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "energy",
-              "raw": 60.4,
-              "score": 46.52777777777778,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "weight",
-              "raw": 281,
-              "score": 52.77777777777778,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.2,
-              "score": 64.44444444444444,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 11.2,
-              "score": 64.34782608695652,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.77,
-              "score": 42.59259259259259,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lugs",
-              "raw": 4.5,
-              "score": 66.66666666666667,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 18.6,
-              "score": 59.06432748538012,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lowStack",
-              "raw": 30.3,
-              "score": 31.527093596059117,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 88,
-              "score": 86.95652173913044,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat versatile 88"
-        },
-        {
-          "shoe": "la-sportiva-prodigio-max",
-          "pos": 7,
+          "shoe": "topo-terraventure-5",
+          "pos": 16,
           "score": 52.1,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 164,
-            "forChart": 207
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
+          "coverage": 1,
+          "price": 134.99,
+          "priceSource": "reading",
+          "target": {},
+          "badges": [],
           "parts": [
             {
               "key": "sa",
-              "raw": 108,
-              "score": 63.888888888888886,
+              "raw": 77,
+              "score": 20.833333333333336,
               "weight": 15,
               "share": 0.15
             },
             {
               "key": "energy",
-              "raw": 65.9,
-              "score": 65.62500000000003,
+              "raw": 52.8,
+              "score": 20.138888888888882,
               "weight": 10,
               "share": 0.1
             },
             {
               "key": "weight",
-              "raw": 306,
-              "score": 35.41666666666667,
+              "raw": 301,
+              "score": 38.88888888888889,
               "weight": 10,
               "share": 0.1
             },
@@ -5666,93 +6499,91 @@ window.SHOES = {
             },
             {
               "key": "durability",
-              "raw": 3.9,
-              "score": 77.77777777777779,
+              "raw": 2.6,
+              "score": 51.111111111111114,
               "weight": 20,
               "share": 0.2
             },
             {
               "key": "rocker",
+              "raw": 9.4,
+              "score": 48.69565217391305,
               "weight": 0,
               "share": 0
             },
             {
               "key": "traction",
-              "raw": 0.68,
-              "score": 25.925925925925924,
+              "raw": 1.07,
+              "score": 98.14814814814815,
               "weight": 10,
               "share": 0.1
             },
             {
               "key": "lugs",
-              "raw": 5.5,
-              "score": 92.3076923076923,
+              "raw": 4,
+              "score": 53.846153846153854,
               "weight": 0,
               "share": 0
             },
             {
               "key": "rigidity",
-              "raw": 20.3,
-              "score": 69.00584795321637,
+              "raw": 13.3,
+              "score": 28.070175438596497,
               "weight": 10,
               "share": 0.1
             },
             {
               "key": "lowStack",
-              "raw": 28,
-              "score": 42.85714285714286,
+              "raw": 21.2,
+              "score": 76.35467980295567,
               "weight": 0,
               "share": 0
             },
             {
               "key": "terrain",
-              "raw": 82,
-              "score": 73.91304347826086,
+              "raw": 92,
+              "score": 95.65217391304348,
               "weight": 10,
               "share": 0.1
             },
             {
               "key": "price",
-              "score": 0,
+              "raw": 134.99,
+              "score": 70.84166666666665,
               "weight": 15,
               "share": 0.15
             }
           ],
-          "fitSource": "RunRepeat versatile 82"
+          "fitSource": "RunRepeat versatile 92"
         },
         {
-          "shoe": "hoka-mafate-5",
-          "pos": 8,
-          "score": 51.2,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 156,
-            "forChart": 200
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
+          "shoe": "merrell-agility-peak-6",
+          "pos": 17,
+          "score": 50.9,
+          "coverage": 1,
+          "price": 86.99,
+          "priceSource": "reading",
+          "target": {},
+          "badges": [],
           "parts": [
             {
               "key": "sa",
-              "raw": 117,
-              "score": 76.38888888888889,
+              "raw": 85,
+              "score": 31.944444444444443,
               "weight": 15,
               "share": 0.15
             },
             {
               "key": "energy",
-              "raw": 63.1,
-              "score": 55.90277777777779,
+              "raw": 47,
+              "score": 0,
               "weight": 10,
               "share": 0.1
             },
             {
               "key": "weight",
-              "raw": 315,
-              "score": 29.166666666666668,
+              "raw": 278,
+              "score": 54.861111111111114,
               "weight": 10,
               "share": 0.1
             },
@@ -5763,368 +6594,71 @@ window.SHOES = {
             },
             {
               "key": "durability",
-              "raw": 3.3,
-              "score": 66.66666666666667,
+              "raw": 2.9,
+              "score": 57.77777777777778,
               "weight": 20,
               "share": 0.2
             },
             {
               "key": "rocker",
-              "raw": 11.5,
-              "score": 66.95652173913044,
+              "raw": 13.3,
+              "score": 82.6086956521739,
               "weight": 0,
               "share": 0
             },
             {
               "key": "traction",
-              "raw": 0.66,
-              "score": 22.22222222222222,
+              "raw": 0.64,
+              "score": 18.518518518518512,
               "weight": 10,
               "share": 0.1
             },
             {
               "key": "lugs",
-              "raw": 4.4,
-              "score": 64.10256410256412,
+              "raw": 5,
+              "score": 79.48717948717949,
               "weight": 0,
               "share": 0
             },
             {
               "key": "rigidity",
-              "raw": 20,
-              "score": 67.25146198830409,
+              "raw": 17.2,
+              "score": 50.87719298245613,
               "weight": 10,
               "share": 0.1
             },
             {
               "key": "lowStack",
-              "raw": 33.9,
-              "score": 13.79310344827588,
+              "raw": 24.6,
+              "score": 59.60591133004925,
               "weight": 0,
               "share": 0
             },
             {
               "key": "terrain",
-              "raw": 89,
-              "score": 89.13043478260869,
+              "raw": 81,
+              "score": 71.73913043478261,
               "weight": 10,
               "share": 0.1
             },
             {
               "key": "price",
-              "score": 0,
+              "raw": 86.99,
+              "score": 100,
               "weight": 15,
               "share": 0.15
             }
           ],
-          "fitSource": "RunRepeat versatile 89"
-        },
-        {
-          "shoe": "la-sportiva-prodigio-pro",
-          "pos": 9,
-          "score": 51.1,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 156,
-            "forChart": 199
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 98,
-              "score": 50,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "energy",
-              "raw": 72.1,
-              "score": 87.15277777777777,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "weight",
-              "raw": 272,
-              "score": 59.02777777777778,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.2,
-              "score": 64.44444444444444,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 10.1,
-              "score": 54.78260869565217,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.74,
-              "score": 37.037037037037024,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lugs",
-              "raw": 3,
-              "score": 28.20512820512821,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 14,
-              "score": 32.16374269005848,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lowStack",
-              "raw": 25.3,
-              "score": 56.15763546798029,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 90,
-              "score": 91.30434782608695,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat versatile 90"
-        },
-        {
-          "shoe": "adidas-terrex-agravic-speed",
-          "pos": 10,
-          "score": 50.1,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 148,
-            "forChart": 191
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 107,
-              "score": 62.5,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "energy",
-              "raw": 67.8,
-              "score": 72.22222222222221,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "weight",
-              "raw": 232,
-              "score": 86.80555555555556,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.6,
-              "score": 71.11111111111111,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 12.9,
-              "score": 79.1304347826087,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.75,
-              "score": 38.88888888888888,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lugs",
-              "raw": 3,
-              "score": 28.20512820512821,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 10.3,
-              "score": 10.526315789473689,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lowStack",
-              "raw": 24,
-              "score": 62.5615763546798,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 74,
-              "score": 56.52173913043478,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat versatile 74"
-        },
-        {
-          "shoe": "salomon-s-lab-ultra-glide",
-          "pos": 11,
-          "score": 49.7,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 144,
-            "forChart": 188
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 127,
-              "score": 90.27777777777779,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "energy",
-              "raw": 59.8,
-              "score": 44.444444444444436,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "weight",
-              "raw": 305,
-              "score": 36.11111111111111,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 4.1,
-              "score": 82.22222222222221,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 12.7,
-              "score": 77.39130434782608,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.57,
-              "score": 5.555555555555539,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lugs",
-              "raw": 3.2,
-              "score": 33.33333333333334,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 17,
-              "score": 49.707602339181285,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lowStack",
-              "raw": 33.8,
-              "score": 14.28571428571431,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 76,
-              "score": 60.86956521739131,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat versatile 76"
+          "fitSource": "RunRepeat versatile 81"
         },
         {
           "shoe": "saucony-xodus-ultra-4",
-          "pos": 12,
+          "pos": 18,
           "score": 49.6,
           "coverage": 0.85,
           "priceSource": "unknown",
           "target": {
-            "forNumberOne": 144,
-            "forChart": 187
+            "forChart": 107
           },
           "badges": [
             "no-price",
@@ -6216,114 +6750,12 @@ window.SHOES = {
           "fitSource": "RunRepeat versatile 89"
         },
         {
-          "shoe": "la-sportiva-prodigio-2",
-          "pos": 13,
-          "score": 49.2,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 141,
-            "forChart": 184
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 94,
-              "score": 44.44444444444444,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "energy",
-              "raw": 68.1,
-              "score": 73.26388888888887,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "weight",
-              "raw": 281,
-              "score": 52.77777777777778,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.2,
-              "score": 64.44444444444444,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 10,
-              "score": 53.91304347826087,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.87,
-              "score": 61.11111111111111,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lugs",
-              "raw": 3.2,
-              "score": 33.33333333333334,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 18.3,
-              "score": 57.30994152046783,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lowStack",
-              "raw": 24.5,
-              "score": 60.09852216748769,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 72,
-              "score": 52.17391304347826,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat versatile 72"
-        },
-        {
           "shoe": "asics-trabuco-14",
-          "pos": 14,
+          "pos": 19,
           "score": 47.8,
           "coverage": 0.85,
           "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 129,
-            "forChart": 173
-          },
+          "target": {},
           "badges": [
             "no-price",
             "data-gaps"
@@ -6415,14 +6847,11 @@ window.SHOES = {
         },
         {
           "shoe": "hoka-challenger-8",
-          "pos": 15,
+          "pos": 20,
           "score": 46.4,
           "coverage": 0.85,
           "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 118,
-            "forChart": 162
-          },
+          "target": {},
           "badges": [
             "no-price",
             "data-gaps",
@@ -6515,14 +6944,11 @@ window.SHOES = {
         },
         {
           "shoe": "nike-kiger-10",
-          "pos": 16,
+          "pos": 21,
           "score": 46.2,
           "coverage": 0.75,
           "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 127,
-            "forChart": 166
-          },
+          "target": {},
           "badges": [
             "no-price",
             "data-gaps"
@@ -6611,115 +7037,12 @@ window.SHOES = {
           "fitSource": "RunRepeat versatile 77"
         },
         {
-          "shoe": "altra-timp-6",
-          "pos": 17,
-          "score": 45.9,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 115,
-            "forChart": 158
-          },
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "unverified"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 120,
-              "score": 80.55555555555556,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "energy",
-              "raw": 58.5,
-              "score": 39.93055555555556,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "weight",
-              "raw": 289,
-              "score": 47.22222222222222,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.9,
-              "score": 57.77777777777778,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 6.5,
-              "score": 23.47826086956522,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.76,
-              "score": 40.74074074074073,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lugs",
-              "raw": 3.3,
-              "score": 35.8974358974359,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 12.5,
-              "score": 23.391812865497073,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lowStack",
-              "raw": 29.2,
-              "score": 36.94581280788179,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 81,
-              "score": 71.73913043478261,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat versatile 81"
-        },
-        {
           "shoe": "nike-acg-zegama-trail",
-          "pos": 18,
+          "pos": 22,
           "score": 45.8,
           "coverage": 0.85,
           "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 113,
-            "forChart": 156
-          },
+          "target": {},
           "badges": [
             "no-price",
             "data-gaps"
@@ -6811,14 +7134,11 @@ window.SHOES = {
         },
         {
           "shoe": "icebug-jarv-rb-9-x",
-          "pos": 19,
+          "pos": 23,
           "score": 45.5,
           "coverage": 0.75,
           "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 122,
-            "forChart": 161
-          },
+          "target": {},
           "badges": [
             "no-price",
             "data-gaps"
@@ -6906,14 +7226,11 @@ window.SHOES = {
         },
         {
           "shoe": "saucony-peregrine-16",
-          "pos": 20,
+          "pos": 24,
           "score": 45.3,
           "coverage": 0.85,
           "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 109,
-            "forChart": 153
-          },
+          "target": {},
           "badges": [
             "no-price",
             "data-gaps"
@@ -7005,14 +7322,11 @@ window.SHOES = {
         },
         {
           "shoe": "salomon-ultra-glide-4",
-          "pos": 21,
+          "pos": 25,
           "score": 45.2,
           "coverage": 0.85,
           "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 109,
-            "forChart": 152
-          },
+          "target": {},
           "badges": [
             "no-price",
             "data-gaps"
@@ -7103,114 +7417,12 @@ window.SHOES = {
           "fitSource": "RunRepeat versatile 84"
         },
         {
-          "shoe": "salomon-genesis-2",
-          "pos": 22,
-          "score": 45,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 107,
-            "forChart": 150
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 94,
-              "score": 44.44444444444444,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "energy",
-              "raw": 51.9,
-              "score": 17.013888888888886,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "weight",
-              "raw": 286,
-              "score": 49.30555555555556,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.8,
-              "score": 75.55555555555556,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 9.7,
-              "score": 51.304347826086946,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.7,
-              "score": 29.629629629629612,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lugs",
-              "raw": 3.9,
-              "score": 51.28205128205129,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 16.6,
-              "score": 47.36842105263158,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lowStack",
-              "raw": 24,
-              "score": 62.5615763546798,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 89,
-              "score": 89.13043478260869,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat versatile 89"
-        },
-        {
           "shoe": "inov-8-trailfly-max",
-          "pos": 23,
+          "pos": 26,
           "score": 44.6,
           "coverage": 0.75,
           "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 115,
-            "forChart": 154
-          },
+          "target": {},
           "badges": [
             "no-price",
             "data-gaps"
@@ -7300,14 +7512,11 @@ window.SHOES = {
         },
         {
           "shoe": "brooks-cascadia-20",
-          "pos": 24,
+          "pos": 27,
           "score": 44.1,
           "coverage": 0.85,
           "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 100,
-            "forChart": 143
-          },
+          "target": {},
           "badges": [
             "no-price",
             "data-gaps"
@@ -7398,113 +7607,12 @@ window.SHOES = {
           "fitSource": "RunRepeat versatile 82"
         },
         {
-          "shoe": "brooks-caldera-8",
-          "pos": 25,
-          "score": 43.6,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forChart": 139
-          },
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "unverified"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 111,
-              "score": 68.05555555555556,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "energy",
-              "raw": 58.7,
-              "score": 40.625000000000014,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "weight",
-              "raw": 309,
-              "score": 33.33333333333333,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.8,
-              "score": 55.55555555555555,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 11.3,
-              "score": 65.21739130434784,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.59,
-              "score": 9.259259259259247,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lugs",
-              "raw": 3.6,
-              "score": 43.5897435897436,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 19.4,
-              "score": 63.742690058479525,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lowStack",
-              "raw": 27.9,
-              "score": 43.349753694581295,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 83,
-              "score": 76.08695652173914,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat versatile 83"
-        },
-        {
           "shoe": "new-balance-fuel-cell-rebel-trail",
-          "pos": 26,
+          "pos": 28,
           "score": 43.3,
           "coverage": 0.85,
           "priceSource": "unknown",
-          "target": {
-            "forChart": 136
-          },
+          "target": {},
           "badges": [
             "no-price",
             "data-gaps"
@@ -7596,13 +7704,11 @@ window.SHOES = {
         },
         {
           "shoe": "altra-olympus-275",
-          "pos": 27,
+          "pos": 29,
           "score": 42.7,
           "coverage": 0.85,
           "priceSource": "unknown",
-          "target": {
-            "forChart": 132
-          },
+          "target": {},
           "badges": [
             "no-price",
             "data-gaps",
@@ -7695,13 +7801,11 @@ window.SHOES = {
         },
         {
           "shoe": "adidas-terrex-agravic-tt",
-          "pos": 28,
+          "pos": 30,
           "score": 42.4,
           "coverage": 0.85,
           "priceSource": "unknown",
-          "target": {
-            "forChart": 130
-          },
+          "target": {},
           "badges": [
             "no-price",
             "data-gaps"
@@ -7792,37 +7896,33 @@ window.SHOES = {
           "fitSource": "RunRepeat versatile 84"
         },
         {
-          "shoe": "topo-terraventure-5",
-          "pos": 29,
-          "score": 41.4,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forChart": 122
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
+          "shoe": "salomon-s-lab-genesis",
+          "pos": 31,
+          "score": 41.3,
+          "coverage": 1,
+          "price": 179.99,
+          "priceSource": "reading",
+          "target": {},
+          "badges": [],
           "parts": [
             {
               "key": "sa",
-              "raw": 77,
-              "score": 20.833333333333336,
+              "raw": 87,
+              "score": 34.72222222222222,
               "weight": 15,
               "share": 0.15
             },
             {
               "key": "energy",
-              "raw": 52.8,
-              "score": 20.138888888888882,
+              "raw": 59.4,
+              "score": 43.05555555555555,
               "weight": 10,
               "share": 0.1
             },
             {
               "key": "weight",
-              "raw": 301,
-              "score": 38.88888888888889,
+              "raw": 249,
+              "score": 75,
               "weight": 10,
               "share": 0.1
             },
@@ -7833,71 +7933,70 @@ window.SHOES = {
             },
             {
               "key": "durability",
-              "raw": 2.6,
-              "score": 51.111111111111114,
+              "raw": 2,
+              "score": 40,
               "weight": 20,
               "share": 0.2
             },
             {
               "key": "rocker",
-              "raw": 9.4,
-              "score": 48.69565217391305,
+              "raw": 10.6,
+              "score": 59.130434782608695,
               "weight": 0,
               "share": 0
             },
             {
               "key": "traction",
-              "raw": 1.07,
-              "score": 98.14814814814815,
+              "raw": 0.55,
+              "score": 1.8518518518518534,
               "weight": 10,
               "share": 0.1
             },
             {
               "key": "lugs",
-              "raw": 4,
-              "score": 53.846153846153854,
+              "raw": 4.3,
+              "score": 61.53846153846154,
               "weight": 0,
               "share": 0
             },
             {
               "key": "rigidity",
-              "raw": 13.3,
-              "score": 28.070175438596497,
+              "raw": 13.4,
+              "score": 28.654970760233915,
               "weight": 10,
               "share": 0.1
             },
             {
               "key": "lowStack",
-              "raw": 21.2,
-              "score": 76.35467980295567,
+              "raw": 24.1,
+              "score": 62.06896551724137,
               "weight": 0,
               "share": 0
             },
             {
               "key": "terrain",
-              "raw": 92,
-              "score": 95.65217391304348,
+              "raw": 86,
+              "score": 82.6086956521739,
               "weight": 10,
               "share": 0.1
             },
             {
               "key": "price",
-              "score": 0,
+              "raw": 179.99,
+              "score": 33.34166666666666,
               "weight": 15,
               "share": 0.15
             }
           ],
-          "fitSource": "RunRepeat versatile 92"
+          "fitSource": "RunRepeat versatile 86"
         },
         {
           "shoe": "altra-experience-wild-3",
-          "pos": 30,
+          "pos": 32,
           "score": 40.7,
           "coverage": 0.85,
           "priceSource": "unknown",
-          "target": {
-            "forChart": 116
-          },
+          "target": {},
           "badges": [
             "no-price",
             "data-gaps"
@@ -7988,206 +8087,14 @@ window.SHOES = {
           "fitSource": "RunRepeat versatile 70"
         },
         {
-          "shoe": "salomon-s-lab-genesis",
-          "pos": 31,
-          "score": 36.3,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {},
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 87,
-              "score": 34.72222222222222,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "energy",
-              "raw": 59.4,
-              "score": 43.05555555555555,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "weight",
-              "raw": 249,
-              "score": 75,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2,
-              "score": 40,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 10.6,
-              "score": 59.130434782608695,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.55,
-              "score": 1.8518518518518534,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lugs",
-              "raw": 4.3,
-              "score": 61.53846153846154,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 13.4,
-              "score": 28.654970760233915,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lowStack",
-              "raw": 24.1,
-              "score": 62.06896551724137,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 86,
-              "score": 82.6086956521739,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat versatile 86"
-        },
-        {
-          "shoe": "merrell-agility-peak-6",
-          "pos": 32,
-          "score": 35.9,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {},
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 85,
-              "score": 31.944444444444443,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "energy",
-              "raw": 47,
-              "score": 0,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "weight",
-              "raw": 278,
-              "score": 54.861111111111114,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.9,
-              "score": 57.77777777777778,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 13.3,
-              "score": 82.6086956521739,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.64,
-              "score": 18.518518518518512,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lugs",
-              "raw": 5,
-              "score": 79.48717948717949,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 17.2,
-              "score": 50.87719298245613,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lowStack",
-              "raw": 24.6,
-              "score": 59.60591133004925,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 81,
-              "score": 71.73913043478261,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat versatile 81"
-        },
-        {
           "shoe": "saucony-endorphin-rift",
           "pos": 33,
-          "score": 57,
-          "coverage": 0.4,
-          "priceSource": "unknown",
+          "score": 84.3,
+          "coverage": 0.55,
+          "price": 69.99,
+          "priceSource": "reading",
           "target": {},
           "badges": [
-            "no-price",
             "data-gaps",
             "thin-data"
           ],
@@ -8259,7 +8166,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "score": 0,
+              "raw": 69.99,
+              "score": 100,
               "weight": 15,
               "share": 0.2727272727272727
             }
@@ -8267,8 +8175,279 @@ window.SHOES = {
           "fitSource": "RunRepeat versatile 80"
         },
         {
-          "shoe": "new-balance-fresh-foam-x-hierro-v9",
+          "shoe": "scarpa-spin-planet",
           "pos": 34,
+          "score": 65.8,
+          "coverage": 0.55,
+          "price": 74.99,
+          "priceSource": "reading",
+          "target": {},
+          "badges": [
+            "data-gaps",
+            "thin-data"
+          ],
+          "parts": [
+            {
+              "key": "sa",
+              "weight": 15,
+              "share": 0
+            },
+            {
+              "key": "energy",
+              "weight": 10,
+              "share": 0
+            },
+            {
+              "key": "weight",
+              "raw": 322,
+              "score": 24.305555555555554,
+              "weight": 10,
+              "share": 0.18181818181818182
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 3.2,
+              "score": 64.44444444444444,
+              "weight": 20,
+              "share": 0.36363636363636365
+            },
+            {
+              "key": "rocker",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "weight": 10,
+              "share": 0
+            },
+            {
+              "key": "lugs",
+              "raw": 3.2,
+              "score": 33.33333333333334,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "weight": 10,
+              "share": 0
+            },
+            {
+              "key": "lowStack",
+              "raw": 26.6,
+              "score": 49.75369458128078,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 75,
+              "score": 58.69565217391305,
+              "weight": 10,
+              "share": 0.18181818181818182
+            },
+            {
+              "key": "price",
+              "raw": 74.99,
+              "score": 100,
+              "weight": 15,
+              "share": 0.2727272727272727
+            }
+          ],
+          "fitSource": "RunRepeat versatile 75"
+        },
+        {
+          "shoe": "inov-8-trailtalon",
+          "pos": 35,
+          "score": 62,
+          "coverage": 0.55,
+          "price": 116.99,
+          "priceSource": "reading",
+          "target": {},
+          "badges": [
+            "data-gaps",
+            "thin-data",
+            "unverified"
+          ],
+          "parts": [
+            {
+              "key": "sa",
+              "weight": 15,
+              "share": 0
+            },
+            {
+              "key": "energy",
+              "weight": 10,
+              "share": 0
+            },
+            {
+              "key": "weight",
+              "raw": 289,
+              "score": 47.22222222222222,
+              "weight": 10,
+              "share": 0.18181818181818182
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 2.6,
+              "score": 51.111111111111114,
+              "weight": 20,
+              "share": 0.36363636363636365
+            },
+            {
+              "key": "rocker",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "weight": 10,
+              "share": 0
+            },
+            {
+              "key": "lugs",
+              "raw": 5.4,
+              "score": 89.74358974358975,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "weight": 10,
+              "share": 0
+            },
+            {
+              "key": "lowStack",
+              "raw": 26.4,
+              "score": 50.73891625615765,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 77,
+              "score": 63.04347826086957,
+              "weight": 10,
+              "share": 0.18181818181818182
+            },
+            {
+              "key": "price",
+              "raw": 116.99,
+              "score": 85.84166666666667,
+              "weight": 15,
+              "share": 0.2727272727272727
+            }
+          ],
+          "fitSource": "RunRepeat versatile 77"
+        },
+        {
+          "shoe": "altra-lone-peak-9",
+          "pos": 36,
+          "score": 57.8,
+          "coverage": 0.8,
+          "price": 74.99,
+          "priceSource": "reading",
+          "target": {},
+          "badges": [
+            "data-gaps",
+            "thin-data"
+          ],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 82,
+              "score": 27.77777777777778,
+              "weight": 15,
+              "share": 0.1875
+            },
+            {
+              "key": "energy",
+              "raw": 57.6,
+              "score": 36.805555555555564,
+              "weight": 10,
+              "share": 0.125
+            },
+            {
+              "key": "weight",
+              "raw": 309,
+              "score": 33.33333333333333,
+              "weight": 10,
+              "share": 0.125
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 3,
+              "score": 60,
+              "weight": 20,
+              "share": 0.25
+            },
+            {
+              "key": "rocker",
+              "raw": 6.7,
+              "score": 25.21739130434783,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "weight": 10,
+              "share": 0
+            },
+            {
+              "key": "lugs",
+              "raw": 3.8,
+              "score": 48.717948717948715,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "weight": 10,
+              "share": 0
+            },
+            {
+              "key": "lowStack",
+              "raw": 23.3,
+              "score": 66.00985221674877,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 85,
+              "score": 80.43478260869566,
+              "weight": 10,
+              "share": 0.125
+            },
+            {
+              "key": "price",
+              "raw": 74.99,
+              "score": 100,
+              "weight": 15,
+              "share": 0.1875
+            }
+          ],
+          "fitSource": "RunRepeat versatile 85"
+        },
+        {
+          "shoe": "new-balance-fresh-foam-x-hierro-v9",
+          "pos": 37,
           "score": 56.3,
           "coverage": 0.65,
           "priceSource": "unknown",
@@ -8361,8 +8540,100 @@ window.SHOES = {
           "fitSource": "RunRepeat versatile 86"
         },
         {
+          "shoe": "salomon-speedcross-6",
+          "pos": 38,
+          "score": 50.1,
+          "coverage": 0.8,
+          "price": 69.99,
+          "priceSource": "reading",
+          "target": {},
+          "badges": [
+            "data-gaps",
+            "thin-data"
+          ],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 80,
+              "score": 25,
+              "weight": 15,
+              "share": 0.1875
+            },
+            {
+              "key": "energy",
+              "raw": 48.1,
+              "score": 3.8194444444444495,
+              "weight": 10,
+              "share": 0.125
+            },
+            {
+              "key": "weight",
+              "raw": 296,
+              "score": 42.36111111111111,
+              "weight": 10,
+              "share": 0.125
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 2.6,
+              "score": 51.11111111111111,
+              "weight": 20,
+              "share": 0.25
+            },
+            {
+              "key": "rocker",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "weight": 10,
+              "share": 0
+            },
+            {
+              "key": "lugs",
+              "raw": 5.8,
+              "score": 100,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "weight": 10,
+              "share": 0
+            },
+            {
+              "key": "lowStack",
+              "raw": 22.4,
+              "score": 70.44334975369459,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 78,
+              "score": 65.21739130434783,
+              "weight": 10,
+              "share": 0.125
+            },
+            {
+              "key": "price",
+              "raw": 69.99,
+              "score": 100,
+              "weight": 15,
+              "share": 0.1875
+            }
+          ],
+          "fitSource": "RunRepeat versatile 78"
+        },
+        {
           "shoe": "the-north-face-vectiv-enduris-3",
-          "pos": 35,
+          "pos": 39,
           "score": 48.9,
           "coverage": 0.4,
           "priceSource": "unknown",
@@ -8451,7 +8722,7 @@ window.SHOES = {
         },
         {
           "shoe": "altra-olympus-6",
-          "pos": 36,
+          "pos": 40,
           "score": 47.1,
           "coverage": 0.65,
           "priceSource": "unknown",
@@ -8542,7 +8813,7 @@ window.SHOES = {
         },
         {
           "shoe": "hoka-zinal-2",
-          "pos": 37,
+          "pos": 41,
           "score": 44.6,
           "coverage": 0.4,
           "priceSource": "unknown",
@@ -8629,7 +8900,7 @@ window.SHOES = {
         },
         {
           "shoe": "topo-athletic-traverse",
-          "pos": 38,
+          "pos": 42,
           "score": 44.3,
           "coverage": 0.4,
           "priceSource": "unknown",
@@ -8718,7 +8989,7 @@ window.SHOES = {
         },
         {
           "shoe": "salomon-thundercross",
-          "pos": 39,
+          "pos": 43,
           "score": 43,
           "coverage": 0.65,
           "priceSource": "unknown",
@@ -8809,7 +9080,7 @@ window.SHOES = {
         },
         {
           "shoe": "topo-ultraventure-4",
-          "pos": 40,
+          "pos": 44,
           "score": 42.3,
           "coverage": 0.65,
           "priceSource": "unknown",
@@ -8901,7 +9172,7 @@ window.SHOES = {
         },
         {
           "shoe": "topo-athletic-mtn-racer-3",
-          "pos": 41,
+          "pos": 45,
           "score": 40.2,
           "coverage": 0.4,
           "priceSource": "unknown",
@@ -8989,101 +9260,8 @@ window.SHOES = {
           "fitSource": "RunRepeat versatile 78"
         },
         {
-          "shoe": "altra-lone-peak-9",
-          "pos": 42,
-          "score": 39,
-          "coverage": 0.65,
-          "priceSource": "unknown",
-          "target": {},
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "thin-data"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 82,
-              "score": 27.77777777777778,
-              "weight": 15,
-              "share": 0.1875
-            },
-            {
-              "key": "energy",
-              "raw": 57.6,
-              "score": 36.805555555555564,
-              "weight": 10,
-              "share": 0.125
-            },
-            {
-              "key": "weight",
-              "raw": 309,
-              "score": 33.33333333333333,
-              "weight": 10,
-              "share": 0.125
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3,
-              "score": 60,
-              "weight": 20,
-              "share": 0.25
-            },
-            {
-              "key": "rocker",
-              "raw": 6.7,
-              "score": 25.21739130434783,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "weight": 10,
-              "share": 0
-            },
-            {
-              "key": "lugs",
-              "raw": 3.8,
-              "score": 48.717948717948715,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "weight": 10,
-              "share": 0
-            },
-            {
-              "key": "lowStack",
-              "raw": 23.3,
-              "score": 66.00985221674877,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 85,
-              "score": 80.43478260869566,
-              "weight": 10,
-              "share": 0.125
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.1875
-            }
-          ],
-          "fitSource": "RunRepeat versatile 85"
-        },
-        {
           "shoe": "n-normal-kjerag",
-          "pos": 43,
+          "pos": 46,
           "score": 38.7,
           "coverage": 0.65,
           "priceSource": "unknown",
@@ -9171,272 +9349,6 @@ window.SHOES = {
             }
           ],
           "fitSource": "RunRepeat versatile 75"
-        },
-        {
-          "shoe": "inov-8-trailtalon",
-          "pos": 44,
-          "score": 38.6,
-          "coverage": 0.4,
-          "priceSource": "unknown",
-          "target": {},
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "thin-data",
-            "unverified"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "weight": 15,
-              "share": 0
-            },
-            {
-              "key": "energy",
-              "weight": 10,
-              "share": 0
-            },
-            {
-              "key": "weight",
-              "raw": 289,
-              "score": 47.22222222222222,
-              "weight": 10,
-              "share": 0.18181818181818182
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.6,
-              "score": 51.111111111111114,
-              "weight": 20,
-              "share": 0.36363636363636365
-            },
-            {
-              "key": "rocker",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "weight": 10,
-              "share": 0
-            },
-            {
-              "key": "lugs",
-              "raw": 5.4,
-              "score": 89.74358974358975,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "weight": 10,
-              "share": 0
-            },
-            {
-              "key": "lowStack",
-              "raw": 26.4,
-              "score": 50.73891625615765,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 77,
-              "score": 63.04347826086957,
-              "weight": 10,
-              "share": 0.18181818181818182
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.2727272727272727
-            }
-          ],
-          "fitSource": "RunRepeat versatile 77"
-        },
-        {
-          "shoe": "scarpa-spin-planet",
-          "pos": 45,
-          "score": 38.5,
-          "coverage": 0.4,
-          "priceSource": "unknown",
-          "target": {},
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "thin-data"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "weight": 15,
-              "share": 0
-            },
-            {
-              "key": "energy",
-              "weight": 10,
-              "share": 0
-            },
-            {
-              "key": "weight",
-              "raw": 322,
-              "score": 24.305555555555554,
-              "weight": 10,
-              "share": 0.18181818181818182
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.2,
-              "score": 64.44444444444444,
-              "weight": 20,
-              "share": 0.36363636363636365
-            },
-            {
-              "key": "rocker",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "weight": 10,
-              "share": 0
-            },
-            {
-              "key": "lugs",
-              "raw": 3.2,
-              "score": 33.33333333333334,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "weight": 10,
-              "share": 0
-            },
-            {
-              "key": "lowStack",
-              "raw": 26.6,
-              "score": 49.75369458128078,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 75,
-              "score": 58.69565217391305,
-              "weight": 10,
-              "share": 0.18181818181818182
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.2727272727272727
-            }
-          ],
-          "fitSource": "RunRepeat versatile 75"
-        },
-        {
-          "shoe": "salomon-speedcross-6",
-          "pos": 46,
-          "score": 31.4,
-          "coverage": 0.65,
-          "priceSource": "unknown",
-          "target": {},
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "thin-data"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 80,
-              "score": 25,
-              "weight": 15,
-              "share": 0.1875
-            },
-            {
-              "key": "energy",
-              "raw": 48.1,
-              "score": 3.8194444444444495,
-              "weight": 10,
-              "share": 0.125
-            },
-            {
-              "key": "weight",
-              "raw": 296,
-              "score": 42.36111111111111,
-              "weight": 10,
-              "share": 0.125
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.6,
-              "score": 51.11111111111111,
-              "weight": 20,
-              "share": 0.25
-            },
-            {
-              "key": "rocker",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "weight": 10,
-              "share": 0
-            },
-            {
-              "key": "lugs",
-              "raw": 5.8,
-              "score": 100,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "weight": 10,
-              "share": 0
-            },
-            {
-              "key": "lowStack",
-              "raw": 22.4,
-              "score": 70.44334975369459,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 78,
-              "score": 65.21739130434783,
-              "weight": 10,
-              "share": 0.125
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.1875
-            }
-          ],
-          "fitSource": "RunRepeat versatile 78"
         }
       ],
       "fit": "versatile",
@@ -9472,16 +9384,14 @@ window.SHOES = {
         {
           "shoe": "la-sportiva-prodigio-max",
           "pos": 1,
-          "score": 58.1,
-          "coverage": 0.85,
-          "priceSource": "unknown",
+          "score": 68.2,
+          "coverage": 1,
+          "price": 139.49,
+          "priceSource": "reading",
           "move": "NEW",
           "moveKind": "new",
           "target": {},
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
+          "badges": [],
           "parts": [
             {
               "key": "sa",
@@ -9558,7 +9468,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "score": 0,
+              "raw": 139.49,
+              "score": 67.09166666666665,
               "weight": 15,
               "share": 0.15
             }
@@ -9566,15 +9477,594 @@ window.SHOES = {
           "fitSource": "RunRepeat technical 90"
         },
         {
-          "shoe": "mount-to-coast-m-1",
+          "shoe": "hoka-mafate-5",
           "pos": 2,
+          "score": 67.7,
+          "coverage": 1,
+          "price": 101.99,
+          "priceSource": "reading",
+          "move": "NEW",
+          "moveKind": "new",
+          "target": {},
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 117,
+              "score": 76.38888888888889,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "energy",
+              "raw": 63.1,
+              "score": 55.90277777777779,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "weight",
+              "raw": 315,
+              "score": 29.166666666666668,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 3.3,
+              "score": 66.66666666666667,
+              "weight": 25,
+              "share": 0.25
+            },
+            {
+              "key": "rocker",
+              "raw": 11.5,
+              "score": 66.95652173913044,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.66,
+              "score": 22.22222222222222,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "lugs",
+              "raw": 4.4,
+              "score": 64.10256410256412,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 20,
+              "score": 67.25146198830409,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lowStack",
+              "raw": 33.9,
+              "score": 13.79310344827588,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 76,
+              "score": 80,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "price",
+              "raw": 101.99,
+              "score": 98.34166666666667,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat technical 76"
+        },
+        {
+          "shoe": "on-cloudultra-pro",
+          "pos": 3,
+          "score": 58.3,
+          "coverage": 1,
+          "price": 149.99,
+          "priceSource": "reading",
+          "move": "NEW",
+          "moveKind": "new",
+          "target": {},
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 120,
+              "score": 80.55555555555556,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "energy",
+              "raw": 72.7,
+              "score": 89.23611111111113,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "weight",
+              "raw": 266,
+              "score": 63.19444444444444,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 2.8,
+              "score": 55.55555555555555,
+              "weight": 25,
+              "share": 0.25
+            },
+            {
+              "key": "rocker",
+              "raw": 10.4,
+              "score": 57.391304347826086,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.65,
+              "score": 20.370370370370367,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "lugs",
+              "raw": 4.3,
+              "score": 61.53846153846154,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 17.3,
+              "score": 51.461988304093566,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lowStack",
+              "raw": 31.1,
+              "score": 27.586206896551722,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 71,
+              "score": 72.85714285714285,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "price",
+              "raw": 149.99,
+              "score": 58.34166666666666,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat technical 71"
+        },
+        {
+          "shoe": "salomon-genesis-2",
+          "pos": 4,
+          "score": 57.4,
+          "coverage": 1,
+          "price": 139.99,
+          "priceSource": "reading",
+          "move": "NEW",
+          "moveKind": "new",
+          "target": {},
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 94,
+              "score": 44.44444444444444,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "energy",
+              "raw": 51.9,
+              "score": 17.013888888888886,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "weight",
+              "raw": 286,
+              "score": 49.30555555555556,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 3.8,
+              "score": 75.55555555555556,
+              "weight": 25,
+              "share": 0.25
+            },
+            {
+              "key": "rocker",
+              "raw": 9.7,
+              "score": 51.304347826086946,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.7,
+              "score": 29.629629629629612,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "lugs",
+              "raw": 3.9,
+              "score": 51.28205128205129,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 16.6,
+              "score": 47.36842105263158,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lowStack",
+              "raw": 24,
+              "score": 62.5615763546798,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 75,
+              "score": 78.57142857142857,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "price",
+              "raw": 139.99,
+              "score": 66.675,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat technical 75"
+        },
+        {
+          "shoe": "la-sportiva-prodigio-pro",
+          "pos": 5,
+          "score": 57.3,
+          "coverage": 1,
+          "price": 152.99,
+          "priceSource": "reading",
+          "move": "NEW",
+          "moveKind": "new",
+          "target": {},
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 98,
+              "score": 50,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "energy",
+              "raw": 72.1,
+              "score": 87.15277777777777,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "weight",
+              "raw": 272,
+              "score": 59.02777777777778,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 3.2,
+              "score": 64.44444444444444,
+              "weight": 25,
+              "share": 0.25
+            },
+            {
+              "key": "rocker",
+              "raw": 10.1,
+              "score": 54.78260869565217,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.74,
+              "score": 37.037037037037024,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "lugs",
+              "raw": 3,
+              "score": 28.20512820512821,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 14,
+              "score": 32.16374269005848,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lowStack",
+              "raw": 25.3,
+              "score": 56.15763546798029,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 77,
+              "score": 81.42857142857143,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "price",
+              "raw": 152.99,
+              "score": 55.841666666666654,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat technical 77"
+        },
+        {
+          "shoe": "merrell-agility-peak-6",
+          "pos": 6,
+          "score": 56.9,
+          "coverage": 1,
+          "price": 86.99,
+          "priceSource": "reading",
+          "target": {},
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 85,
+              "score": 31.944444444444443,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "energy",
+              "raw": 47,
+              "score": 0,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "weight",
+              "raw": 278,
+              "score": 54.861111111111114,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 2.9,
+              "score": 57.77777777777778,
+              "weight": 25,
+              "share": 0.25
+            },
+            {
+              "key": "rocker",
+              "raw": 13.3,
+              "score": 82.6086956521739,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.64,
+              "score": 18.518518518518512,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "lugs",
+              "raw": 5,
+              "score": 79.48717948717949,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 17.2,
+              "score": 50.87719298245613,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lowStack",
+              "raw": 24.6,
+              "score": 59.60591133004925,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 89,
+              "score": 98.57142857142858,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "price",
+              "raw": 86.99,
+              "score": 100,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat technical 89"
+        },
+        {
+          "shoe": "topo-terraventure-5",
+          "pos": 7,
+          "score": 56.9,
+          "coverage": 1,
+          "price": 134.99,
+          "priceSource": "reading",
+          "target": {
+            "forChart": 130
+          },
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 77,
+              "score": 20.833333333333336,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "energy",
+              "raw": 52.8,
+              "score": 20.138888888888882,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "weight",
+              "raw": 301,
+              "score": 38.88888888888889,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 2.6,
+              "score": 51.111111111111114,
+              "weight": 25,
+              "share": 0.25
+            },
+            {
+              "key": "rocker",
+              "raw": 9.4,
+              "score": 48.69565217391305,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 1.07,
+              "score": 98.14814814814815,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "lugs",
+              "raw": 4,
+              "score": 53.846153846153854,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 13.3,
+              "score": 28.070175438596497,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lowStack",
+              "raw": 21.2,
+              "score": 76.35467980295567,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 75,
+              "score": 78.57142857142857,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "price",
+              "raw": 134.99,
+              "score": 70.84166666666665,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat technical 75"
+        },
+        {
+          "shoe": "mount-to-coast-m-1",
+          "pos": 8,
           "score": 56.5,
           "coverage": 0.85,
           "priceSource": "unknown",
-          "move": "NEW",
-          "moveKind": "new",
           "target": {
-            "forNumberOne": 206
+            "forNumberOne": 125,
+            "forChart": 212
           },
           "badges": [
             "no-price",
@@ -9666,115 +10156,13 @@ window.SHOES = {
           "fitSource": "RunRepeat technical 81"
         },
         {
-          "shoe": "hoka-mafate-5",
-          "pos": 3,
-          "score": 53,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "move": "NEW",
-          "moveKind": "new",
-          "target": {
-            "forNumberOne": 178
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 117,
-              "score": 76.38888888888889,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "energy",
-              "raw": 63.1,
-              "score": 55.90277777777779,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "weight",
-              "raw": 315,
-              "score": 29.166666666666668,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.3,
-              "score": 66.66666666666667,
-              "weight": 25,
-              "share": 0.25
-            },
-            {
-              "key": "rocker",
-              "raw": 11.5,
-              "score": 66.95652173913044,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.66,
-              "score": 22.22222222222222,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 4.4,
-              "score": 64.10256410256412,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 20,
-              "score": 67.25146198830409,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lowStack",
-              "raw": 33.9,
-              "score": 13.79310344827588,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 76,
-              "score": 80,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat technical 76"
-        },
-        {
           "shoe": "icebug-jarv-rb-9-x",
-          "pos": 4,
+          "pos": 9,
           "score": 50.2,
           "coverage": 0.75,
           "priceSource": "unknown",
-          "move": "NEW",
-          "moveKind": "new",
           "target": {
-            "forNumberOne": 162
+            "forChart": 168
           },
           "badges": [
             "no-price",
@@ -9862,312 +10250,13 @@ window.SHOES = {
           "fitSource": "RunRepeat technical 80"
         },
         {
-          "shoe": "on-cloudultra-pro",
-          "pos": 5,
-          "score": 49.6,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "move": "NEW",
-          "moveKind": "new",
-          "target": {
-            "forNumberOne": 151
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 120,
-              "score": 80.55555555555556,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "energy",
-              "raw": 72.7,
-              "score": 89.23611111111113,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "weight",
-              "raw": 266,
-              "score": 63.19444444444444,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.8,
-              "score": 55.55555555555555,
-              "weight": 25,
-              "share": 0.25
-            },
-            {
-              "key": "rocker",
-              "raw": 10.4,
-              "score": 57.391304347826086,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.65,
-              "score": 20.370370370370367,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 4.3,
-              "score": 61.53846153846154,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 17.3,
-              "score": 51.461988304093566,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lowStack",
-              "raw": 31.1,
-              "score": 27.586206896551722,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 71,
-              "score": 72.85714285714285,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat technical 71"
-        },
-        {
-          "shoe": "la-sportiva-prodigio-pro",
-          "pos": 6,
-          "score": 49,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 146,
-            "forChart": 214
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 98,
-              "score": 50,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "energy",
-              "raw": 72.1,
-              "score": 87.15277777777777,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "weight",
-              "raw": 272,
-              "score": 59.02777777777778,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.2,
-              "score": 64.44444444444444,
-              "weight": 25,
-              "share": 0.25
-            },
-            {
-              "key": "rocker",
-              "raw": 10.1,
-              "score": 54.78260869565217,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.74,
-              "score": 37.037037037037024,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 3,
-              "score": 28.20512820512821,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 14,
-              "score": 32.16374269005848,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lowStack",
-              "raw": 25.3,
-              "score": 56.15763546798029,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 77,
-              "score": 81.42857142857143,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat technical 77"
-        },
-        {
-          "shoe": "salomon-genesis-2",
-          "pos": 7,
-          "score": 47.4,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 133,
-            "forChart": 201
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 94,
-              "score": 44.44444444444444,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "energy",
-              "raw": 51.9,
-              "score": 17.013888888888886,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "weight",
-              "raw": 286,
-              "score": 49.30555555555556,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.8,
-              "score": 75.55555555555556,
-              "weight": 25,
-              "share": 0.25
-            },
-            {
-              "key": "rocker",
-              "raw": 9.7,
-              "score": 51.304347826086946,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.7,
-              "score": 29.629629629629612,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 3.9,
-              "score": 51.28205128205129,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 16.6,
-              "score": 47.36842105263158,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lowStack",
-              "raw": 24,
-              "score": 62.5615763546798,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 75,
-              "score": 78.57142857142857,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat technical 75"
-        },
-        {
           "shoe": "asics-trabuco-14",
-          "pos": 8,
+          "pos": 10,
           "score": 46.8,
           "coverage": 0.85,
           "priceSource": "unknown",
           "target": {
-            "forNumberOne": 129,
-            "forChart": 197
+            "forChart": 135
           },
           "badges": [
             "no-price",
@@ -10259,113 +10348,13 @@ window.SHOES = {
           "fitSource": "RunRepeat technical 70"
         },
         {
-          "shoe": "topo-terraventure-5",
-          "pos": 9,
-          "score": 46.2,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 124,
-            "forChart": 192
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 77,
-              "score": 20.833333333333336,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "energy",
-              "raw": 52.8,
-              "score": 20.138888888888882,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "weight",
-              "raw": 301,
-              "score": 38.88888888888889,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.6,
-              "score": 51.111111111111114,
-              "weight": 25,
-              "share": 0.25
-            },
-            {
-              "key": "rocker",
-              "raw": 9.4,
-              "score": 48.69565217391305,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 1.07,
-              "score": 98.14814814814815,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 4,
-              "score": 53.846153846153854,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 13.3,
-              "score": 28.070175438596497,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lowStack",
-              "raw": 21.2,
-              "score": 76.35467980295567,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 75,
-              "score": 78.57142857142857,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat technical 75"
-        },
-        {
           "shoe": "new-balance-fuel-cell-rebel-trail",
-          "pos": 10,
+          "pos": 11,
           "score": 44.7,
           "coverage": 0.85,
           "priceSource": "unknown",
           "target": {
-            "forNumberOne": 112,
-            "forChart": 180
+            "forChart": 118
           },
           "badges": [
             "no-price",
@@ -10458,12 +10447,12 @@ window.SHOES = {
         },
         {
           "shoe": "adidas-terrex-agravic-tt",
-          "pos": 11,
+          "pos": 12,
           "score": 43.1,
           "coverage": 0.85,
           "priceSource": "unknown",
           "target": {
-            "forChart": 167
+            "forChart": 106
           },
           "badges": [
             "no-price",
@@ -10555,114 +10544,14 @@ window.SHOES = {
           "fitSource": "RunRepeat technical 72"
         },
         {
-          "shoe": "merrell-agility-peak-6",
-          "pos": 12,
-          "score": 41.9,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forChart": 157
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 85,
-              "score": 31.944444444444443,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "energy",
-              "raw": 47,
-              "score": 0,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "weight",
-              "raw": 278,
-              "score": 54.861111111111114,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.9,
-              "score": 57.77777777777778,
-              "weight": 25,
-              "share": 0.25
-            },
-            {
-              "key": "rocker",
-              "raw": 13.3,
-              "score": 82.6086956521739,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.64,
-              "score": 18.518518518518512,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 5,
-              "score": 79.48717948717949,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 17.2,
-              "score": 50.87719298245613,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lowStack",
-              "raw": 24.6,
-              "score": 59.60591133004925,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 89,
-              "score": 98.57142857142858,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat technical 89"
-        },
-        {
           "shoe": "salomon-s-lab-genesis",
           "pos": 13,
-          "score": 32.3,
-          "coverage": 0.85,
-          "priceSource": "unknown",
+          "score": 37.3,
+          "coverage": 1,
+          "price": 179.99,
+          "priceSource": "reading",
           "target": {},
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
+          "badges": [],
           "parts": [
             {
               "key": "sa",
@@ -10741,7 +10630,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "score": 0,
+              "raw": 179.99,
+              "score": 33.34166666666666,
               "weight": 15,
               "share": 0.15
             }
@@ -10749,101 +10639,14 @@ window.SHOES = {
           "fitSource": "RunRepeat technical 75"
         },
         {
-          "shoe": "la-sportiva-mutant",
-          "pos": 14,
-          "score": 51.4,
-          "coverage": 0.4,
-          "priceSource": "unknown",
-          "target": {},
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "thin-data"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "weight": 15,
-              "share": 0
-            },
-            {
-              "key": "energy",
-              "weight": 5,
-              "share": 0
-            },
-            {
-              "key": "weight",
-              "raw": 323,
-              "score": 23.61111111111111,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.8,
-              "score": 55.55555555555555,
-              "weight": 25,
-              "share": 0.45454545454545453
-            },
-            {
-              "key": "rocker",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "weight": 15,
-              "share": 0
-            },
-            {
-              "key": "lugs",
-              "raw": 5,
-              "score": 79.48717948717949,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "weight": 10,
-              "share": 0
-            },
-            {
-              "key": "lowStack",
-              "raw": 21.9,
-              "score": 72.9064039408867,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 87,
-              "score": 95.71428571428572,
-              "weight": 15,
-              "share": 0.2727272727272727
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.2727272727272727
-            }
-          ],
-          "fitSource": "RunRepeat technical 87"
-        },
-        {
           "shoe": "inov-8-trailtalon",
-          "pos": 15,
-          "score": 47.8,
-          "coverage": 0.4,
-          "priceSource": "unknown",
+          "pos": 14,
+          "score": 71.2,
+          "coverage": 0.55,
+          "price": 116.99,
+          "priceSource": "reading",
           "target": {},
           "badges": [
-            "no-price",
             "data-gaps",
             "thin-data",
             "unverified"
@@ -10916,7 +10719,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "score": 0,
+              "raw": 116.99,
+              "score": 85.84166666666667,
               "weight": 15,
               "share": 0.2727272727272727
             }
@@ -10924,8 +10728,188 @@ window.SHOES = {
           "fitSource": "RunRepeat technical 83"
         },
         {
-          "shoe": "salomon-thundercross",
+          "shoe": "la-sportiva-mutant",
+          "pos": 15,
+          "score": 69.7,
+          "coverage": 0.55,
+          "price": 139.49,
+          "priceSource": "reading",
+          "target": {},
+          "badges": [
+            "data-gaps",
+            "thin-data"
+          ],
+          "parts": [
+            {
+              "key": "sa",
+              "weight": 15,
+              "share": 0
+            },
+            {
+              "key": "energy",
+              "weight": 5,
+              "share": 0
+            },
+            {
+              "key": "weight",
+              "raw": 323,
+              "score": 23.61111111111111,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 2.8,
+              "score": 55.55555555555555,
+              "weight": 25,
+              "share": 0.45454545454545453
+            },
+            {
+              "key": "rocker",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "weight": 15,
+              "share": 0
+            },
+            {
+              "key": "lugs",
+              "raw": 5,
+              "score": 79.48717948717949,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "weight": 10,
+              "share": 0
+            },
+            {
+              "key": "lowStack",
+              "raw": 21.9,
+              "score": 72.9064039408867,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 87,
+              "score": 95.71428571428572,
+              "weight": 15,
+              "share": 0.2727272727272727
+            },
+            {
+              "key": "price",
+              "raw": 139.49,
+              "score": 67.09166666666665,
+              "weight": 15,
+              "share": 0.2727272727272727
+            }
+          ],
+          "fitSource": "RunRepeat technical 87"
+        },
+        {
+          "shoe": "salomon-speedcross-6",
           "pos": 16,
+          "score": 62,
+          "coverage": 0.75,
+          "price": 69.99,
+          "priceSource": "reading",
+          "target": {},
+          "badges": [
+            "data-gaps",
+            "thin-data"
+          ],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 80,
+              "score": 25,
+              "weight": 15,
+              "share": 0.2
+            },
+            {
+              "key": "energy",
+              "raw": 48.1,
+              "score": 3.8194444444444495,
+              "weight": 5,
+              "share": 0.06666666666666667
+            },
+            {
+              "key": "weight",
+              "raw": 296,
+              "score": 42.36111111111111,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 2.6,
+              "score": 51.11111111111111,
+              "weight": 25,
+              "share": 0.3333333333333333
+            },
+            {
+              "key": "rocker",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "weight": 15,
+              "share": 0
+            },
+            {
+              "key": "lugs",
+              "raw": 5.8,
+              "score": 100,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "weight": 10,
+              "share": 0
+            },
+            {
+              "key": "lowStack",
+              "raw": 22.4,
+              "score": 70.44334975369459,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 89,
+              "score": 98.57142857142858,
+              "weight": 15,
+              "share": 0.2
+            },
+            {
+              "key": "price",
+              "raw": 69.99,
+              "score": 100,
+              "weight": 15,
+              "share": 0.2
+            }
+          ],
+          "fitSource": "RunRepeat technical 89"
+        },
+        {
+          "shoe": "salomon-thundercross",
+          "pos": 17,
           "score": 46.2,
           "coverage": 0.6,
           "priceSource": "unknown",
@@ -11013,97 +10997,6 @@ window.SHOES = {
             }
           ],
           "fitSource": "RunRepeat technical 75"
-        },
-        {
-          "shoe": "salomon-speedcross-6",
-          "pos": 17,
-          "score": 42,
-          "coverage": 0.6,
-          "priceSource": "unknown",
-          "target": {},
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "thin-data"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 80,
-              "score": 25,
-              "weight": 15,
-              "share": 0.2
-            },
-            {
-              "key": "energy",
-              "raw": 48.1,
-              "score": 3.8194444444444495,
-              "weight": 5,
-              "share": 0.06666666666666667
-            },
-            {
-              "key": "weight",
-              "raw": 296,
-              "score": 42.36111111111111,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.6,
-              "score": 51.11111111111111,
-              "weight": 25,
-              "share": 0.3333333333333333
-            },
-            {
-              "key": "rocker",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "weight": 15,
-              "share": 0
-            },
-            {
-              "key": "lugs",
-              "raw": 5.8,
-              "score": 100,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "weight": 10,
-              "share": 0
-            },
-            {
-              "key": "lowStack",
-              "raw": 22.4,
-              "score": 70.44334975369459,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 89,
-              "score": 98.57142857142858,
-              "weight": 15,
-              "share": 0.2
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.2
-            }
-          ],
-          "fitSource": "RunRepeat technical 89"
         }
       ],
       "fit": "technical",
@@ -11137,118 +11030,16 @@ window.SHOES = {
       },
       "ranking": [
         {
-          "shoe": "topo-terraventure-5",
+          "shoe": "merrell-agility-peak-6",
           "pos": 1,
-          "score": 55.1,
-          "coverage": 0.85,
-          "priceSource": "unknown",
+          "score": 66.7,
+          "coverage": 1,
+          "price": 86.99,
+          "priceSource": "reading",
           "move": "NEW",
           "moveKind": "new",
           "target": {},
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 77,
-              "score": 20.833333333333336,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "energy",
-              "raw": 52.8,
-              "score": 20.138888888888882,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "weight",
-              "raw": 301,
-              "score": 38.88888888888889,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.6,
-              "score": 51.111111111111114,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "rocker",
-              "raw": 9.4,
-              "score": 48.69565217391305,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 1.07,
-              "score": 98.14814814814815,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 4,
-              "score": 53.846153846153854,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "rigidity",
-              "raw": 13.3,
-              "score": 28.070175438596497,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "lowStack",
-              "raw": 21.2,
-              "score": 76.35467980295567,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "terrain",
-              "raw": 75,
-              "score": 78.57142857142857,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat technical 75"
-        },
-        {
-          "shoe": "merrell-agility-peak-6",
-          "pos": 2,
-          "score": 51.7,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "move": "NEW",
-          "moveKind": "new",
-          "target": {
-            "forNumberOne": 192
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
+          "badges": [],
           "parts": [
             {
               "key": "sa",
@@ -11327,7 +11118,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "score": 0,
+              "raw": 86.99,
+              "score": 100,
               "weight": 15,
               "share": 0.15
             }
@@ -11335,20 +11127,115 @@ window.SHOES = {
           "fitSource": "RunRepeat technical 89"
         },
         {
-          "shoe": "la-sportiva-prodigio-max",
-          "pos": 3,
-          "score": 51.1,
-          "coverage": 0.85,
-          "priceSource": "unknown",
+          "shoe": "topo-terraventure-5",
+          "pos": 2,
+          "score": 65.7,
+          "coverage": 1,
+          "price": 134.99,
+          "priceSource": "reading",
           "move": "NEW",
           "moveKind": "new",
           "target": {
-            "forNumberOne": 187
+            "forNumberOne": 126
           },
-          "badges": [
-            "no-price",
-            "data-gaps"
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 77,
+              "score": 20.833333333333336,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "energy",
+              "raw": 52.8,
+              "score": 20.138888888888882,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "weight",
+              "raw": 301,
+              "score": 38.88888888888889,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 2.6,
+              "score": 51.111111111111114,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "rocker",
+              "raw": 9.4,
+              "score": 48.69565217391305,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 1.07,
+              "score": 98.14814814814815,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "lugs",
+              "raw": 4,
+              "score": 53.846153846153854,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "rigidity",
+              "raw": 13.3,
+              "score": 28.070175438596497,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "lowStack",
+              "raw": 21.2,
+              "score": 76.35467980295567,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "terrain",
+              "raw": 75,
+              "score": 78.57142857142857,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "price",
+              "raw": 134.99,
+              "score": 70.84166666666665,
+              "weight": 15,
+              "share": 0.15
+            }
           ],
+          "fitSource": "RunRepeat technical 75"
+        },
+        {
+          "shoe": "la-sportiva-prodigio-max",
+          "pos": 3,
+          "score": 61.2,
+          "coverage": 1,
+          "price": 139.49,
+          "priceSource": "reading",
+          "move": "NEW",
+          "moveKind": "new",
+          "target": {},
+          "badges": [],
           "parts": [
             {
               "key": "sa",
@@ -11425,7 +11312,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "score": 0,
+              "raw": 139.49,
+              "score": 67.09166666666665,
               "weight": 15,
               "share": 0.15
             }
@@ -11433,15 +11321,496 @@ window.SHOES = {
           "fitSource": "RunRepeat technical 90"
         },
         {
-          "shoe": "mount-to-coast-m-1",
+          "shoe": "salomon-genesis-2",
           "pos": 4,
+          "score": 58.8,
+          "coverage": 1,
+          "price": 139.99,
+          "priceSource": "reading",
+          "move": "NEW",
+          "moveKind": "new",
+          "target": {},
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 94,
+              "score": 44.44444444444444,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "energy",
+              "raw": 51.9,
+              "score": 17.013888888888886,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "weight",
+              "raw": 286,
+              "score": 49.30555555555556,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 3.8,
+              "score": 75.55555555555556,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "rocker",
+              "raw": 9.7,
+              "score": 51.304347826086946,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.7,
+              "score": 29.629629629629612,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "lugs",
+              "raw": 3.9,
+              "score": 51.28205128205129,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "rigidity",
+              "raw": 16.6,
+              "score": 47.36842105263158,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "lowStack",
+              "raw": 24,
+              "score": 62.5615763546798,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "terrain",
+              "raw": 75,
+              "score": 78.57142857142857,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "price",
+              "raw": 139.99,
+              "score": 66.675,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat technical 75"
+        },
+        {
+          "shoe": "la-sportiva-prodigio-pro",
+          "pos": 5,
+          "score": 57.1,
+          "coverage": 1,
+          "price": 152.99,
+          "priceSource": "reading",
+          "move": "NEW",
+          "moveKind": "new",
+          "target": {},
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 98,
+              "score": 50,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "energy",
+              "raw": 72.1,
+              "score": 87.15277777777777,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "weight",
+              "raw": 272,
+              "score": 59.02777777777778,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 3.2,
+              "score": 64.44444444444444,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "rocker",
+              "raw": 10.1,
+              "score": 54.78260869565217,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.74,
+              "score": 37.037037037037024,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "lugs",
+              "raw": 3,
+              "score": 28.20512820512821,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "rigidity",
+              "raw": 14,
+              "score": 32.16374269005848,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "lowStack",
+              "raw": 25.3,
+              "score": 56.15763546798029,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "terrain",
+              "raw": 77,
+              "score": 81.42857142857143,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "price",
+              "raw": 152.99,
+              "score": 55.841666666666654,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat technical 77"
+        },
+        {
+          "shoe": "hoka-mafate-5",
+          "pos": 6,
+          "score": 54.5,
+          "coverage": 1,
+          "price": 101.99,
+          "priceSource": "reading",
+          "target": {},
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 117,
+              "score": 76.38888888888889,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "energy",
+              "raw": 63.1,
+              "score": 55.90277777777779,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "weight",
+              "raw": 315,
+              "score": 29.166666666666668,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 3.3,
+              "score": 66.66666666666667,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "rocker",
+              "raw": 11.5,
+              "score": 66.95652173913044,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.66,
+              "score": 22.22222222222222,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "lugs",
+              "raw": 4.4,
+              "score": 64.10256410256412,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "rigidity",
+              "raw": 20,
+              "score": 67.25146198830409,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "lowStack",
+              "raw": 33.9,
+              "score": 13.79310344827588,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "terrain",
+              "raw": 76,
+              "score": 80,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "price",
+              "raw": 101.99,
+              "score": 98.34166666666667,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat technical 76"
+        },
+        {
+          "shoe": "on-cloudultra-pro",
+          "pos": 7,
+          "score": 53,
+          "coverage": 1,
+          "price": 149.99,
+          "priceSource": "reading",
+          "target": {
+            "forChart": 116
+          },
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 120,
+              "score": 80.55555555555556,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "energy",
+              "raw": 72.7,
+              "score": 89.23611111111113,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "weight",
+              "raw": 266,
+              "score": 63.19444444444444,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 2.8,
+              "score": 55.55555555555555,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "rocker",
+              "raw": 10.4,
+              "score": 57.391304347826086,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.65,
+              "score": 20.370370370370367,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "lugs",
+              "raw": 4.3,
+              "score": 61.53846153846154,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "rigidity",
+              "raw": 17.3,
+              "score": 51.461988304093566,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "lowStack",
+              "raw": 31.1,
+              "score": 27.586206896551722,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "terrain",
+              "raw": 71,
+              "score": 72.85714285714285,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "price",
+              "raw": 149.99,
+              "score": 58.34166666666666,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat technical 71"
+        },
+        {
+          "shoe": "salomon-s-lab-genesis",
+          "pos": 8,
+          "score": 50.7,
+          "coverage": 1,
+          "price": 179.99,
+          "priceSource": "reading",
+          "target": {
+            "forChart": 128
+          },
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 87,
+              "score": 34.72222222222222,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "energy",
+              "raw": 59.4,
+              "score": 43.05555555555555,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "weight",
+              "raw": 249,
+              "score": 75,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 2,
+              "score": 40,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "rocker",
+              "raw": 10.6,
+              "score": 59.130434782608695,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.55,
+              "score": 1.8518518518518534,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "lugs",
+              "raw": 4.3,
+              "score": 61.53846153846154,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "rigidity",
+              "raw": 13.4,
+              "score": 28.654970760233915,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "lowStack",
+              "raw": 24.1,
+              "score": 62.06896551724137,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "terrain",
+              "raw": 75,
+              "score": 78.57142857142857,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "price",
+              "raw": 179.99,
+              "score": 33.34166666666666,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat technical 75"
+        },
+        {
+          "shoe": "mount-to-coast-m-1",
+          "pos": 9,
           "score": 48.9,
           "coverage": 0.85,
           "priceSource": "unknown",
-          "move": "NEW",
-          "moveKind": "new",
           "target": {
-            "forNumberOne": 169
+            "forChart": 153
           },
           "badges": [
             "no-price",
@@ -11533,213 +11902,13 @@ window.SHOES = {
           "fitSource": "RunRepeat technical 81"
         },
         {
-          "shoe": "salomon-genesis-2",
-          "pos": 5,
-          "score": 48.8,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "move": "NEW",
-          "moveKind": "new",
-          "target": {
-            "forNumberOne": 168
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 94,
-              "score": 44.44444444444444,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "energy",
-              "raw": 51.9,
-              "score": 17.013888888888886,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "weight",
-              "raw": 286,
-              "score": 49.30555555555556,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.8,
-              "score": 75.55555555555556,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "rocker",
-              "raw": 9.7,
-              "score": 51.304347826086946,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.7,
-              "score": 29.629629629629612,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 3.9,
-              "score": 51.28205128205129,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "rigidity",
-              "raw": 16.6,
-              "score": 47.36842105263158,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "lowStack",
-              "raw": 24,
-              "score": 62.5615763546798,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "terrain",
-              "raw": 75,
-              "score": 78.57142857142857,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat technical 75"
-        },
-        {
-          "shoe": "la-sportiva-prodigio-pro",
-          "pos": 6,
-          "score": 48.7,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 168,
-            "forChart": 219
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 98,
-              "score": 50,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "energy",
-              "raw": 72.1,
-              "score": 87.15277777777777,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "weight",
-              "raw": 272,
-              "score": 59.02777777777778,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.2,
-              "score": 64.44444444444444,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "rocker",
-              "raw": 10.1,
-              "score": 54.78260869565217,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.74,
-              "score": 37.037037037037024,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 3,
-              "score": 28.20512820512821,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "rigidity",
-              "raw": 14,
-              "score": 32.16374269005848,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "lowStack",
-              "raw": 25.3,
-              "score": 56.15763546798029,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "terrain",
-              "raw": 77,
-              "score": 81.42857142857143,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat technical 77"
-        },
-        {
           "shoe": "new-balance-fuel-cell-rebel-trail",
-          "pos": 7,
+          "pos": 10,
           "score": 46.4,
           "coverage": 0.85,
           "priceSource": "unknown",
           "target": {
-            "forNumberOne": 150,
-            "forChart": 200
+            "forChart": 134
           },
           "badges": [
             "no-price",
@@ -11832,13 +12001,12 @@ window.SHOES = {
         },
         {
           "shoe": "asics-trabuco-14",
-          "pos": 8,
+          "pos": 11,
           "score": 46.1,
           "coverage": 0.85,
           "priceSource": "unknown",
           "target": {
-            "forNumberOne": 147,
-            "forChart": 198
+            "forChart": 131
           },
           "badges": [
             "no-price",
@@ -11930,213 +12098,12 @@ window.SHOES = {
           "fitSource": "RunRepeat technical 70"
         },
         {
-          "shoe": "salomon-s-lab-genesis",
-          "pos": 9,
-          "score": 45.7,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 144,
-            "forChart": 194
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 87,
-              "score": 34.72222222222222,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "energy",
-              "raw": 59.4,
-              "score": 43.05555555555555,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "weight",
-              "raw": 249,
-              "score": 75,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2,
-              "score": 40,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "rocker",
-              "raw": 10.6,
-              "score": 59.130434782608695,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.55,
-              "score": 1.8518518518518534,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 4.3,
-              "score": 61.53846153846154,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "rigidity",
-              "raw": 13.4,
-              "score": 28.654970760233915,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "lowStack",
-              "raw": 24.1,
-              "score": 62.06896551724137,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "terrain",
-              "raw": 75,
-              "score": 78.57142857142857,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat technical 75"
-        },
-        {
-          "shoe": "on-cloudultra-pro",
-          "pos": 10,
-          "score": 44.2,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 132,
-            "forChart": 183
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 120,
-              "score": 80.55555555555556,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "energy",
-              "raw": 72.7,
-              "score": 89.23611111111113,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "weight",
-              "raw": 266,
-              "score": 63.19444444444444,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.8,
-              "score": 55.55555555555555,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "rocker",
-              "raw": 10.4,
-              "score": 57.391304347826086,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.65,
-              "score": 20.370370370370367,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 4.3,
-              "score": 61.53846153846154,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "rigidity",
-              "raw": 17.3,
-              "score": 51.461988304093566,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "lowStack",
-              "raw": 31.1,
-              "score": 27.586206896551722,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "terrain",
-              "raw": 71,
-              "score": 72.85714285714285,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat technical 71"
-        },
-        {
           "shoe": "adidas-terrex-agravic-tt",
-          "pos": 11,
+          "pos": 12,
           "score": 42,
           "coverage": 0.85,
           "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 114,
-            "forChart": 164
-          },
+          "target": {},
           "badges": [
             "no-price",
             "data-gaps"
@@ -12228,14 +12195,11 @@ window.SHOES = {
         },
         {
           "shoe": "icebug-jarv-rb-9-x",
-          "pos": 12,
+          "pos": 13,
           "score": 40.3,
           "coverage": 0.8,
           "priceSource": "unknown",
-          "target": {
-            "forNumberOne": 106,
-            "forChart": 154
-          },
+          "target": {},
           "badges": [
             "no-price",
             "data-gaps"
@@ -12322,112 +12286,14 @@ window.SHOES = {
           "fitSource": "RunRepeat technical 80"
         },
         {
-          "shoe": "hoka-mafate-5",
-          "pos": 13,
-          "score": 39.8,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forChart": 147
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 117,
-              "score": 76.38888888888889,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "energy",
-              "raw": 63.1,
-              "score": 55.90277777777779,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "weight",
-              "raw": 315,
-              "score": 29.166666666666668,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.3,
-              "score": 66.66666666666667,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "rocker",
-              "raw": 11.5,
-              "score": 66.95652173913044,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.66,
-              "score": 22.22222222222222,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 4.4,
-              "score": 64.10256410256412,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "rigidity",
-              "raw": 20,
-              "score": 67.25146198830409,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "lowStack",
-              "raw": 33.9,
-              "score": 13.79310344827588,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "terrain",
-              "raw": 76,
-              "score": 80,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat technical 76"
-        },
-        {
           "shoe": "salomon-speedcross-6",
           "pos": 14,
-          "score": 56.7,
-          "coverage": 0.65,
-          "priceSource": "unknown",
+          "score": 75.4,
+          "coverage": 0.8,
+          "price": 69.99,
+          "priceSource": "reading",
           "target": {},
           "badges": [
-            "no-price",
             "data-gaps",
             "thin-data"
           ],
@@ -12503,7 +12369,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "score": 0,
+              "raw": 69.99,
+              "score": 100,
               "weight": 15,
               "share": 0.1875
             }
@@ -12511,8 +12378,185 @@ window.SHOES = {
           "fitSource": "RunRepeat technical 89"
         },
         {
-          "shoe": "salomon-thundercross",
+          "shoe": "inov-8-trailtalon",
           "pos": 15,
+          "score": 68.7,
+          "coverage": 0.8,
+          "price": 116.99,
+          "priceSource": "reading",
+          "target": {},
+          "badges": [
+            "data-gaps",
+            "thin-data",
+            "unverified"
+          ],
+          "parts": [
+            {
+              "key": "sa",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "energy",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "weight",
+              "raw": 289,
+              "score": 47.22222222222222,
+              "weight": 20,
+              "share": 0.25
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 2.6,
+              "score": 51.111111111111114,
+              "weight": 10,
+              "share": 0.125
+            },
+            {
+              "key": "rocker",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "weight": 15,
+              "share": 0
+            },
+            {
+              "key": "lugs",
+              "raw": 5.4,
+              "score": 89.74358974358975,
+              "weight": 5,
+              "share": 0.0625
+            },
+            {
+              "key": "rigidity",
+              "weight": 5,
+              "share": 0
+            },
+            {
+              "key": "lowStack",
+              "raw": 26.4,
+              "score": 50.73891625615765,
+              "weight": 10,
+              "share": 0.125
+            },
+            {
+              "key": "terrain",
+              "raw": 83,
+              "score": 90,
+              "weight": 20,
+              "share": 0.25
+            },
+            {
+              "key": "price",
+              "raw": 116.99,
+              "score": 85.84166666666667,
+              "weight": 15,
+              "share": 0.1875
+            }
+          ],
+          "fitSource": "RunRepeat technical 83"
+        },
+        {
+          "shoe": "la-sportiva-mutant",
+          "pos": 16,
+          "score": 63.4,
+          "coverage": 0.8,
+          "price": 139.49,
+          "priceSource": "reading",
+          "target": {},
+          "badges": [
+            "data-gaps",
+            "thin-data"
+          ],
+          "parts": [
+            {
+              "key": "sa",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "energy",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "weight",
+              "raw": 323,
+              "score": 23.61111111111111,
+              "weight": 20,
+              "share": 0.25
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 2.8,
+              "score": 55.55555555555555,
+              "weight": 10,
+              "share": 0.125
+            },
+            {
+              "key": "rocker",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "weight": 15,
+              "share": 0
+            },
+            {
+              "key": "lugs",
+              "raw": 5,
+              "score": 79.48717948717949,
+              "weight": 5,
+              "share": 0.0625
+            },
+            {
+              "key": "rigidity",
+              "weight": 5,
+              "share": 0
+            },
+            {
+              "key": "lowStack",
+              "raw": 21.9,
+              "score": 72.9064039408867,
+              "weight": 10,
+              "share": 0.125
+            },
+            {
+              "key": "terrain",
+              "raw": 87,
+              "score": 95.71428571428572,
+              "weight": 20,
+              "share": 0.25
+            },
+            {
+              "key": "price",
+              "raw": 139.49,
+              "score": 67.09166666666665,
+              "weight": 15,
+              "share": 0.1875
+            }
+          ],
+          "fitSource": "RunRepeat technical 87"
+        },
+        {
+          "shoe": "salomon-thundercross",
+          "pos": 17,
           "score": 53.4,
           "coverage": 0.65,
           "priceSource": "unknown",
@@ -12600,181 +12644,6 @@ window.SHOES = {
             }
           ],
           "fitSource": "RunRepeat technical 75"
-        },
-        {
-          "shoe": "inov-8-trailtalon",
-          "pos": 16,
-          "score": 52.6,
-          "coverage": 0.65,
-          "priceSource": "unknown",
-          "target": {},
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "thin-data",
-            "unverified"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "energy",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "weight",
-              "raw": 289,
-              "score": 47.22222222222222,
-              "weight": 20,
-              "share": 0.25
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.6,
-              "score": 51.111111111111114,
-              "weight": 10,
-              "share": 0.125
-            },
-            {
-              "key": "rocker",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "weight": 15,
-              "share": 0
-            },
-            {
-              "key": "lugs",
-              "raw": 5.4,
-              "score": 89.74358974358975,
-              "weight": 5,
-              "share": 0.0625
-            },
-            {
-              "key": "rigidity",
-              "weight": 5,
-              "share": 0
-            },
-            {
-              "key": "lowStack",
-              "raw": 26.4,
-              "score": 50.73891625615765,
-              "weight": 10,
-              "share": 0.125
-            },
-            {
-              "key": "terrain",
-              "raw": 83,
-              "score": 90,
-              "weight": 20,
-              "share": 0.25
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.1875
-            }
-          ],
-          "fitSource": "RunRepeat technical 83"
-        },
-        {
-          "shoe": "la-sportiva-mutant",
-          "pos": 17,
-          "score": 50.9,
-          "coverage": 0.65,
-          "priceSource": "unknown",
-          "target": {},
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "thin-data"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "energy",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "weight",
-              "raw": 323,
-              "score": 23.61111111111111,
-              "weight": 20,
-              "share": 0.25
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 2.8,
-              "score": 55.55555555555555,
-              "weight": 10,
-              "share": 0.125
-            },
-            {
-              "key": "rocker",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "weight": 15,
-              "share": 0
-            },
-            {
-              "key": "lugs",
-              "raw": 5,
-              "score": 79.48717948717949,
-              "weight": 5,
-              "share": 0.0625
-            },
-            {
-              "key": "rigidity",
-              "weight": 5,
-              "share": 0
-            },
-            {
-              "key": "lowStack",
-              "raw": 21.9,
-              "score": 72.9064039408867,
-              "weight": 10,
-              "share": 0.125
-            },
-            {
-              "key": "terrain",
-              "raw": 87,
-              "score": 95.71428571428572,
-              "weight": 20,
-              "share": 0.25
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.1875
-            }
-          ],
-          "fitSource": "RunRepeat technical 87"
         }
       ],
       "fit": "technical",
@@ -12810,14 +12679,14 @@ window.SHOES = {
         {
           "shoe": "salomon-speedcross-6",
           "pos": 1,
-          "score": 73.1,
-          "coverage": 0.85,
-          "priceSource": "unknown",
+          "score": 83.7,
+          "coverage": 0.95,
+          "price": 69.99,
+          "priceSource": "reading",
           "move": "NEW",
           "moveKind": "new",
           "target": {},
           "badges": [
-            "no-price",
             "data-gaps"
           ],
           "parts": [
@@ -12890,7 +12759,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "score": 0,
+              "raw": 69.99,
+              "score": 100,
               "weight": 10,
               "share": 0.10526315789473684
             }
@@ -12900,16 +12770,14 @@ window.SHOES = {
         {
           "shoe": "inov-8-trailtalon",
           "pos": 2,
-          "score": 65.4,
-          "coverage": 0.85,
-          "priceSource": "unknown",
+          "score": 74.4,
+          "coverage": 0.95,
+          "price": 116.99,
+          "priceSource": "reading",
           "move": "NEW",
           "moveKind": "new",
-          "target": {
-            "forNumberOne": 131
-          },
+          "target": {},
           "badges": [
-            "no-price",
             "data-gaps",
             "unverified"
           ],
@@ -12979,7 +12847,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "score": 0,
+              "raw": 116.99,
+              "score": 85.84166666666667,
               "weight": 10,
               "share": 0.10526315789473684
             }
@@ -12989,16 +12858,14 @@ window.SHOES = {
         {
           "shoe": "merrell-agility-peak-6",
           "pos": 3,
-          "score": 62.3,
-          "coverage": 0.9,
-          "priceSource": "unknown",
+          "score": 72.3,
+          "coverage": 1,
+          "price": 86.99,
+          "priceSource": "reading",
           "move": "NEW",
           "moveKind": "new",
           "target": {},
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
+          "badges": [],
           "parts": [
             {
               "key": "sa",
@@ -13075,7 +12942,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "score": 0,
+              "raw": 86.99,
+              "score": 100,
               "weight": 10,
               "share": 0.1
             }
@@ -13085,14 +12953,14 @@ window.SHOES = {
         {
           "shoe": "la-sportiva-mutant",
           "pos": 4,
-          "score": 60,
-          "coverage": 0.85,
-          "priceSource": "unknown",
+          "score": 67.1,
+          "coverage": 0.95,
+          "price": 139.49,
+          "priceSource": "reading",
           "move": "NEW",
           "moveKind": "new",
           "target": {},
           "badges": [
-            "no-price",
             "data-gaps"
           ],
           "parts": [
@@ -13161,7 +13029,8 @@ window.SHOES = {
             },
             {
               "key": "price",
-              "score": 0,
+              "raw": 139.49,
+              "score": 67.09166666666665,
               "weight": 10,
               "share": 0.10526315789473684
             }
@@ -16390,18 +16259,33 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 159.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 159.99,
+        "median": 159.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/adi18980/terrex-agravic-speed-ultra-2-men's-trail-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "adidas-terrex-agravic-speed-ultra-2",
+          "date": "2026-12-22",
+          "gbp": 159.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/adi18980/terrex-agravic-speed-ultra-2-men's-trail-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [
           {
             "week": "2026-W52",
             "pos": 4,
-            "score": 58.4
+            "score": 65.9
           }
         ],
         "ultra": [],
@@ -16504,7 +16388,7 @@ window.SHOES = {
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 12,
+            "pos": 18,
             "score": 49.6
           }
         ],
@@ -16598,24 +16482,39 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 225,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 225,
+        "median": 225,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/bro3533/cascadia-elite-trail-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "brooks-cascadia-elite",
+          "date": "2026-12-22",
+          "gbp": 225,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/bro3533/cascadia-elite-trail-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 2,
+            "pos": 5,
             "score": 62
           }
         ],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 2,
+            "pos": 13,
             "score": 56.1
           }
         ],
@@ -16794,19 +16693,34 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 86.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 86.99,
+        "median": 86.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/hok3631/hoka-speedgoat-7-men's-trail-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "hoka-speedgoat-7",
+          "date": "2026-12-22",
+          "gbp": 86.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/hok3631/hoka-speedgoat-7-men's-trail-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 6,
-            "score": 52.9
+            "pos": 2,
+            "score": 67.9
           }
         ],
         "mountain-ultra": [],
@@ -16892,40 +16806,55 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 86.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 86.99,
+        "median": 86.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/mer3002/agility-peak-6-men's-trail-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "merrell-agility-peak-6",
+          "date": "2026-12-22",
+          "gbp": 86.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/mer3002/agility-peak-6-men's-trail-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 32,
-            "score": 35.9
+            "pos": 17,
+            "score": 50.9
           }
         ],
         "mountain-ultra": [
           {
             "week": "2026-W52",
-            "pos": 12,
-            "score": 41.9
+            "pos": 6,
+            "score": 56.9
           }
         ],
         "mountain": [
           {
             "week": "2026-W52",
-            "pos": 2,
-            "score": 51.7
+            "pos": 1,
+            "score": 66.7
           }
         ],
         "fell": [
           {
             "week": "2026-W52",
             "pos": 3,
-            "score": 62.3
+            "score": 72.3
           }
         ]
       },
@@ -17020,7 +16949,7 @@ window.SHOES = {
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 34,
+            "pos": 37,
             "score": 56.3
           }
         ],
@@ -17111,19 +17040,34 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 114.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 114.99,
+        "median": 114.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/sal6598/s/lab-ultra-glide-men's-trail-running-shoes---aw25"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "salomon-s-lab-ultra-glide",
+          "date": "2026-12-22",
+          "gbp": 114.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/sal6598/s/lab-ultra-glide-men's-trail-running-shoes---aw25",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 11,
-            "score": 49.7
+            "pos": 6,
+            "score": 62.8
           }
         ],
         "mountain-ultra": [],
@@ -17383,40 +17327,55 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 69.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 69.99,
+        "median": 69.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/sal6605/speedcross-6-men's-trail-running-shoes"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "salomon-speedcross-6",
+          "date": "2026-12-22",
+          "gbp": 69.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/sal6605/speedcross-6-men's-trail-running-shoes",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 46,
-            "score": 31.4
+            "pos": 38,
+            "score": 50.1
           }
         ],
         "mountain-ultra": [
           {
             "week": "2026-W52",
-            "pos": 17,
-            "score": 42
+            "pos": 16,
+            "score": 62
           }
         ],
         "mountain": [
           {
             "week": "2026-W52",
             "pos": 14,
-            "score": 56.7
+            "score": 75.4
           }
         ],
         "fell": [
           {
             "week": "2026-W52",
             "pos": 1,
-            "score": 73.1
+            "score": 83.7
           }
         ]
       },
@@ -17489,40 +17448,55 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 116.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 116.99,
+        "median": 116.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/ino2759/inov8-trailtalon-men's-trail-running-shoes-(standard-fit)---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "inov-8-trailtalon",
+          "date": "2026-12-22",
+          "gbp": 116.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/ino2759/inov8-trailtalon-men's-trail-running-shoes-(standard-fit)---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 44,
-            "score": 38.6
+            "pos": 35,
+            "score": 62
           }
         ],
         "mountain-ultra": [
           {
             "week": "2026-W52",
-            "pos": 15,
-            "score": 47.8
+            "pos": 14,
+            "score": 71.2
           }
         ],
         "mountain": [
           {
             "week": "2026-W52",
-            "pos": 16,
-            "score": 52.6
+            "pos": 15,
+            "score": 68.7
           }
         ],
         "fell": [
           {
             "week": "2026-W52",
             "pos": 2,
-            "score": 65.4
+            "score": 74.4
           }
         ]
       },
@@ -17610,21 +17584,21 @@ window.SHOES = {
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 19,
+            "pos": 23,
             "score": 45.5
           }
         ],
         "mountain-ultra": [
           {
             "week": "2026-W52",
-            "pos": 4,
+            "pos": 9,
             "score": 50.2
           }
         ],
         "mountain": [
           {
             "week": "2026-W52",
-            "pos": 12,
+            "pos": 13,
             "score": 40.3
           }
         ],
@@ -17719,33 +17693,48 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 139.49,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 139.49,
+        "median": 139.49,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/las466/prodigio-max-men's-trail-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "la-sportiva-prodigio-max",
+          "date": "2026-12-22",
+          "gbp": 139.49,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/las466/prodigio-max-men's-trail-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [],
         "ultra": [
           {
             "week": "2026-W52",
             "pos": 7,
-            "score": 52.1
+            "score": 62.2
           }
         ],
         "mountain-ultra": [
           {
             "week": "2026-W52",
             "pos": 1,
-            "score": 58.1
+            "score": 68.2
           }
         ],
         "mountain": [
           {
             "week": "2026-W52",
             "pos": 3,
-            "score": 51.1
+            "score": 61.2
           }
         ],
         "fell": []
@@ -17827,25 +17816,40 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 83.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 83.99,
+        "median": 83.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/adi19080/terrex-agravic-sl-men's-trail-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "adidas-terrex-agravic-sl",
+          "date": "2026-12-22",
+          "gbp": 83.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/adi19080/terrex-agravic-sl-men's-trail-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 3,
-            "score": 59.2
+            "pos": 2,
+            "score": 74.2
           }
         ],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 5,
-            "score": 53.6
+            "pos": 1,
+            "score": 68.6
           }
         ],
         "mountain-ultra": [],
@@ -17933,33 +17937,48 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 179.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 179.99,
+        "median": 179.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/sal6722/s/lab-genesis-men's-trail-running-shoes---ss26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "salomon-s-lab-genesis",
+          "date": "2026-12-22",
+          "gbp": 179.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/sal6722/s/lab-genesis-men's-trail-running-shoes---ss26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [],
         "ultra": [
           {
             "week": "2026-W52",
             "pos": 31,
-            "score": 36.3
+            "score": 41.3
           }
         ],
         "mountain-ultra": [
           {
             "week": "2026-W52",
             "pos": 13,
-            "score": 32.3
+            "score": 37.3
           }
         ],
         "mountain": [
           {
             "week": "2026-W52",
-            "pos": 9,
-            "score": 45.7
+            "pos": 8,
+            "score": 50.7
           }
         ],
         "fell": []
@@ -18046,28 +18065,28 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 12,
+            "pos": 15,
             "score": 48
           }
         ],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 14,
+            "pos": 19,
             "score": 47.8
           }
         ],
         "mountain-ultra": [
           {
             "week": "2026-W52",
-            "pos": 8,
+            "pos": 10,
             "score": 46.8
           }
         ],
         "mountain": [
           {
             "week": "2026-W52",
-            "pos": 8,
+            "pos": 11,
             "score": 46.1
           }
         ],
@@ -18164,7 +18183,7 @@ window.SHOES = {
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 18,
+            "pos": 22,
             "score": 45.8
           }
         ],
@@ -18256,14 +18275,14 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 11,
+            "pos": 14,
             "score": 48.6
           }
         ],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 20,
+            "pos": 24,
             "score": 45.3
           }
         ],
@@ -18444,7 +18463,7 @@ window.SHOES = {
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 43,
+            "pos": 46,
             "score": 38.7
           }
         ],
@@ -18526,18 +18545,33 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 121.49,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 121.49,
+        "median": 121.49,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/nik25734/acg-pegasus-men's-trail-running-shoes---ho26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "nike-acg-pegasus-trail",
+          "date": "2026-12-22",
+          "gbp": 121.49,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/nik25734/acg-pegasus-men's-trail-running-shoes---ho26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 17,
-            "score": 42.6
+            "pos": 11,
+            "score": 54.9
           }
         ],
         "ultra": [],
@@ -18630,7 +18664,7 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 8,
+            "pos": 12,
             "score": 52
           }
         ],
@@ -18725,7 +18759,7 @@ window.SHOES = {
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 15,
+            "pos": 20,
             "score": 46.4
           }
         ],
@@ -18814,18 +18848,33 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 83.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 83.99,
+        "median": 83.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/asi16902/blazeblast-men's-trail-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "asics-blazeblast",
+          "date": "2026-12-22",
+          "gbp": 83.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/asi16902/blazeblast-men's-trail-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [
           {
             "week": "2026-W52",
             "pos": 1,
-            "score": 64.5
+            "score": 79.5
           }
         ],
         "ultra": [],
@@ -18908,19 +18957,34 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 74.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 74.99,
+        "median": 74.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/alt1061/altra-lone-peak-9-men%27s-trail-running-shoes"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "altra-lone-peak-9",
+          "date": "2026-12-22",
+          "gbp": 74.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/alt1061/altra-lone-peak-9-men%27s-trail-running-shoes",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 42,
-            "score": 39
+            "pos": 36,
+            "score": 57.8
           }
         ],
         "mountain-ultra": [],
@@ -19012,21 +19076,21 @@ window.SHOES = {
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 26,
+            "pos": 28,
             "score": 43.3
           }
         ],
         "mountain-ultra": [
           {
             "week": "2026-W52",
-            "pos": 10,
+            "pos": 11,
             "score": 44.7
           }
         ],
         "mountain": [
           {
             "week": "2026-W52",
-            "pos": 7,
+            "pos": 10,
             "score": 46.4
           }
         ],
@@ -19113,33 +19177,48 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 101.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 101.99,
+        "median": 101.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/hok3306/hoka-mafate-5-men's-trail-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "hoka-mafate-5",
+          "date": "2026-12-22",
+          "gbp": 101.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/hok3306/hoka-mafate-5-men's-trail-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 8,
-            "score": 51.2
+            "pos": 3,
+            "score": 65.9
           }
         ],
         "mountain-ultra": [
           {
             "week": "2026-W52",
-            "pos": 3,
-            "score": 53
+            "pos": 2,
+            "score": 67.7
           }
         ],
         "mountain": [
           {
             "week": "2026-W52",
-            "pos": 13,
-            "score": 39.8
+            "pos": 6,
+            "score": 54.5
           }
         ],
         "fell": []
@@ -19218,33 +19297,48 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 139.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 139.99,
+        "median": 139.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/sal7175/genesis-2-men's-trail-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "salomon-genesis-2",
+          "date": "2026-12-22",
+          "gbp": 139.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/sal7175/genesis-2-men's-trail-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 22,
-            "score": 45
+            "pos": 14,
+            "score": 55
           }
         ],
         "mountain-ultra": [
           {
             "week": "2026-W52",
-            "pos": 7,
-            "score": 47.4
+            "pos": 4,
+            "score": 57.4
           }
         ],
         "mountain": [
           {
             "week": "2026-W52",
-            "pos": 5,
-            "score": 48.8
+            "pos": 4,
+            "score": 58.8
           }
         ],
         "fell": []
@@ -19332,14 +19426,14 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 6,
+            "pos": 9,
             "score": 56.3
           }
         ],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 4,
+            "pos": 15,
             "score": 53.9
           }
         ],
@@ -19422,25 +19516,40 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 86.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 86.99,
+        "median": 86.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/alt1082/timp-6-men's-trail-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "altra-timp-6",
+          "date": "2026-12-22",
+          "gbp": 86.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/alt1082/timp-6-men's-trail-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 14,
-            "score": 45.9
+            "pos": 6,
+            "score": 60.9
           }
         ],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 17,
-            "score": 45.9
+            "pos": 8,
+            "score": 60.9
           }
         ],
         "mountain-ultra": [],
@@ -19533,7 +19642,7 @@ window.SHOES = {
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 30,
+            "pos": 32,
             "score": 40.7
           }
         ],
@@ -19623,39 +19732,54 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 149.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 149.99,
+        "median": 149.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/onr892/on-cloudultra-pro-men's-trail-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "on-cloudultra-pro",
+          "date": "2026-12-22",
+          "gbp": 149.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/onr892/on-cloudultra-pro-men's-trail-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 9,
-            "score": 51.4
+            "pos": 7,
+            "score": 60.2
           }
         ],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 3,
-            "score": 55
+            "pos": 5,
+            "score": 63.7
           }
         ],
         "mountain-ultra": [
           {
             "week": "2026-W52",
-            "pos": 5,
-            "score": 49.6
+            "pos": 3,
+            "score": 58.3
           }
         ],
         "mountain": [
           {
             "week": "2026-W52",
-            "pos": 10,
-            "score": 44.2
+            "pos": 7,
+            "score": 53
           }
         ],
         "fell": []
@@ -19741,14 +19865,14 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 15,
+            "pos": 17,
             "score": 44.1
           }
         ],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 24,
+            "pos": 27,
             "score": 44.1
           }
         ],
@@ -19846,7 +19970,7 @@ window.SHOES = {
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 21,
+            "pos": 25,
             "score": 45.2
           }
         ],
@@ -19937,7 +20061,7 @@ window.SHOES = {
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 36,
+            "pos": 40,
             "score": 47.1
           }
         ],
@@ -20019,25 +20143,40 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 74.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 74.99,
+        "median": 74.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/adi17565/terrex-agravic-speed-men's-trail-running-shoes---aw25"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "adidas-terrex-agravic-speed",
+          "date": "2026-12-22",
+          "gbp": 74.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/adi17565/terrex-agravic-speed-men's-trail-running-shoes---aw25",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 7,
-            "score": 55.7
+            "pos": 3,
+            "score": 70.7
           }
         ],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 10,
-            "score": 50.1
+            "pos": 4,
+            "score": 65.1
           }
         ],
         "mountain-ultra": [],
@@ -20119,18 +20258,33 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 107.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 107.99,
+        "median": 107.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/onr888/on-cloudultra-3-men's-trail-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "on-cloudultra-3",
+          "date": "2026-12-22",
+          "gbp": 107.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/onr888/on-cloudultra-3-men's-trail-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 18,
-            "score": 42
+            "pos": 10,
+            "score": 56
           }
         ],
         "ultra": [],
@@ -20222,7 +20376,7 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 10,
+            "pos": 13,
             "score": 49.6
           }
         ],
@@ -20318,7 +20472,7 @@ window.SHOES = {
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 16,
+            "pos": 21,
             "score": 46.2
           }
         ],
@@ -20495,19 +20649,34 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 139.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 139.99,
+        "median": 139.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/las565/prodigio-2-men's-trail-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "la-sportiva-prodigio-2",
+          "date": "2026-12-22",
+          "gbp": 139.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/las565/prodigio-2-men's-trail-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 13,
-            "score": 49.2
+            "pos": 10,
+            "score": 59.2
           }
         ],
         "mountain-ultra": [],
@@ -20595,33 +20764,48 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 152.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 152.99,
+        "median": 152.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/las486/prodigio-pro-men's-trail-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "la-sportiva-prodigio-pro",
+          "date": "2026-12-22",
+          "gbp": 152.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/las486/prodigio-pro-men's-trail-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [],
         "ultra": [
           {
             "week": "2026-W52",
             "pos": 9,
-            "score": 51.1
+            "score": 59.4
           }
         ],
         "mountain-ultra": [
           {
             "week": "2026-W52",
-            "pos": 6,
-            "score": 49
+            "pos": 5,
+            "score": 57.3
           }
         ],
         "mountain": [
           {
             "week": "2026-W52",
-            "pos": 6,
-            "score": 48.7
+            "pos": 5,
+            "score": 57.1
           }
         ],
         "fell": []
@@ -20717,21 +20901,21 @@ window.SHOES = {
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 28,
+            "pos": 30,
             "score": 42.4
           }
         ],
         "mountain-ultra": [
           {
             "week": "2026-W52",
-            "pos": 11,
+            "pos": 12,
             "score": 43.1
           }
         ],
         "mountain": [
           {
             "week": "2026-W52",
-            "pos": 11,
+            "pos": 12,
             "score": 42
           }
         ],
@@ -20809,33 +20993,48 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 134.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 134.99,
+        "median": 134.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/top36/topo-terraventure-5-men's-trail-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "topo-terraventure-5",
+          "date": "2026-12-22",
+          "gbp": 134.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/top36/topo-terraventure-5-men's-trail-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 29,
-            "score": 41.4
+            "pos": 16,
+            "score": 52.1
           }
         ],
         "mountain-ultra": [
           {
             "week": "2026-W52",
-            "pos": 9,
-            "score": 46.2
+            "pos": 7,
+            "score": 56.9
           }
         ],
         "mountain": [
           {
             "week": "2026-W52",
-            "pos": 1,
-            "score": 55.1
+            "pos": 2,
+            "score": 65.7
           }
         ],
         "fell": []
@@ -21015,21 +21214,21 @@ window.SHOES = {
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 39,
+            "pos": 43,
             "score": 43
           }
         ],
         "mountain-ultra": [
           {
             "week": "2026-W52",
-            "pos": 16,
+            "pos": 17,
             "score": 46.2
           }
         ],
         "mountain": [
           {
             "week": "2026-W52",
-            "pos": 15,
+            "pos": 17,
             "score": 53.4
           }
         ],
@@ -21293,7 +21492,7 @@ window.SHOES = {
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 40,
+            "pos": 44,
             "score": 42.3
           }
         ],
@@ -21470,28 +21669,28 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 5,
+            "pos": 8,
             "score": 56.8
           }
         ],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 1,
+            "pos": 11,
             "score": 59
           }
         ],
         "mountain-ultra": [
           {
             "week": "2026-W52",
-            "pos": 2,
+            "pos": 8,
             "score": 56.5
           }
         ],
         "mountain": [
           {
             "week": "2026-W52",
-            "pos": 4,
+            "pos": 9,
             "score": 48.9
           }
         ],
@@ -21578,7 +21777,7 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 13,
+            "pos": 16,
             "score": 47.3
           }
         ],
@@ -21662,19 +21861,34 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 70,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 70,
+        "median": 70,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/bro3468/caldera-8-men's-trail-running-shoes---ss26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "brooks-caldera-8",
+          "date": "2026-12-22",
+          "gbp": 70,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/bro3468/caldera-8-men's-trail-running-shoes---ss26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 25,
-            "score": 43.6
+            "pos": 12,
+            "score": 58.6
           }
         ],
         "mountain-ultra": [],
@@ -21751,19 +21965,34 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 74.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 74.99,
+        "median": 74.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/sca538/spin-planet-men's-trail-running-shoes---ss26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "scarpa-spin-planet",
+          "date": "2026-12-22",
+          "gbp": 74.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/sca538/spin-planet-men's-trail-running-shoes---ss26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [],
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 45,
-            "score": 38.5
+            "pos": 34,
+            "score": 65.8
           }
         ],
         "mountain-ultra": [],
@@ -21852,7 +22081,7 @@ window.SHOES = {
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 38,
+            "pos": 42,
             "score": 44.3
           }
         ],
@@ -21949,7 +22178,7 @@ window.SHOES = {
         "trail-daily": [
           {
             "week": "2026-W52",
-            "pos": 16,
+            "pos": 18,
             "score": 43.9
           }
         ],
@@ -22044,7 +22273,7 @@ window.SHOES = {
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 27,
+            "pos": 29,
             "score": 42.7
           }
         ],
@@ -22124,34 +22353,49 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 139.49,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 139.49,
+        "median": 139.49,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/las562/mutant-men's-trail-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "la-sportiva-mutant",
+          "date": "2026-12-22",
+          "gbp": 139.49,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/las562/mutant-men's-trail-running-shoes---aw26",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [],
         "ultra": [],
         "mountain-ultra": [
           {
             "week": "2026-W52",
-            "pos": 14,
-            "score": 51.4
+            "pos": 15,
+            "score": 69.7
           }
         ],
         "mountain": [
           {
             "week": "2026-W52",
-            "pos": 17,
-            "score": 50.9
+            "pos": 16,
+            "score": 63.4
           }
         ],
         "fell": [
           {
             "week": "2026-W52",
             "pos": 4,
-            "score": 60
+            "score": 67.1
           }
         ]
       },
@@ -22235,7 +22479,7 @@ window.SHOES = {
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 35,
+            "pos": 39,
             "score": 48.9
           }
         ],
@@ -22313,25 +22557,40 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 69.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 69.99,
+        "median": 69.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/sau4878/endorphin-rift-trail-running-shoes"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "saucony-endorphin-rift",
+          "date": "2026-12-22",
+          "gbp": 69.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/sau4878/endorphin-rift-trail-running-shoes",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [
           {
             "week": "2026-W52",
             "pos": 21,
-            "score": 55.5
+            "score": 82.8
           }
         ],
         "ultra": [
           {
             "week": "2026-W52",
             "pos": 33,
-            "score": 57
+            "score": 84.3
           }
         ],
         "mountain-ultra": [],
@@ -22417,7 +22676,7 @@ window.SHOES = {
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 41,
+            "pos": 45,
             "score": 40.2
           }
         ],
@@ -22504,7 +22763,7 @@ window.SHOES = {
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 37,
+            "pos": 41,
             "score": 44.6
           }
         ],
@@ -22596,7 +22855,7 @@ window.SHOES = {
         "ultra": [
           {
             "week": "2026-W52",
-            "pos": 23,
+            "pos": 26,
             "score": 44.6
           }
         ],
@@ -23170,12 +23429,27 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 59.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-22",
+        "retailer": "SportsShoes",
+        "lowest": 59.99,
+        "median": 59.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/sca370/spin-st-trail-running-shoes"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "scarpa-spin-st",
+          "date": "2026-12-22",
+          "gbp": 59.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/sca370/spin-st-trail-running-shoes",
+          "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [],
         "ultra": [],
