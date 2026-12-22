@@ -41,12 +41,8 @@
     if (location.hash && location.hash.slice(1) !== d) history.replaceState(null, "", location.pathname + location.search);
     tabs.forEach(t => { const on = t.dataset.disc === d; t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1; });
     document.getElementById("disc-panel").setAttribute("aria-labelledby", `tab-${d}`);
-    // The header nav lists the lanes of one discipline: rebuild its lane links to match.
-    const nav = document.getElementById("site-nav"), other = d === "road" ? "trail" : "road";
-    nav.querySelectorAll("a.lane, a.switch").forEach(a => a.remove());
-    const charts = nav.querySelector('a[href="index.html"]');
-    charts.insertAdjacentHTML("afterend", catsIn(d).map(c => `<a class="lane" href="${c.key}.html">${esc(c.label)}</a>`).join("")
-      + `<a class="switch" href="index.html#${other}">${DISC[other]} →</a>`);
+    // Mark the tab you're on as the current discipline in the header menu.
+    document.querySelectorAll("#site-nav .drop").forEach(dr => dr.classList.toggle("cur", dr.dataset.disc === d));
     render(d);
   }
 

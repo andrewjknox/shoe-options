@@ -68,8 +68,26 @@ a:hover { text-decoration-thickness: 3px; }
 .nav a:hover { border-color: var(--ink); }
 .nav a[aria-current="page"] { background: var(--ink); color: var(--paper); }
 .nav .sep { width: 1.5px; background: var(--hair); margin: 4px 6px; }
-.nav a.switch { border-color: var(--ink); margin-left: 6px; }
-.nav a.switch:hover { background: var(--lime); }
+/* Road / Trail: a top link to that home tab, and a caret that opens its lanes. */
+.nav .drop { position: relative; display: flex; }
+.nav .drop .top-link { padding-right: 6px; }
+.nav .drop.cur .top-link { background: var(--ink); color: var(--paper); }
+.nav .caret {
+  background: none; border: 1.5px solid transparent; color: var(--ink); cursor: pointer; padding: 0 8px; margin-left: -1.5px;
+  font: 600 14px/1 var(--mono);
+}
+.nav .caret::before { content: "▾"; display: inline-block; transition: transform .15s; }
+.nav .drop.cur .caret { background: var(--ink); color: var(--paper); }
+.nav .caret:hover { border-color: var(--ink); }
+.nav .sub {
+  display: none; position: absolute; top: 100%; left: 0; z-index: 30; min-width: 190px; flex-direction: column;
+  background: var(--paper); border: 1.5px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); padding: 4px;
+}
+.nav .drop:hover:not(.shut) .sub, .nav .drop:focus-within:not(.shut) .sub, .nav .drop.open .sub { display: flex; }
+.nav .drop:hover:not(.shut) .caret::before, .nav .drop:focus-within:not(.shut) .caret::before, .nav .drop.open .caret::before { transform: rotate(180deg); }
+.nav .sub a { border: 0; padding: 9px 10px; white-space: nowrap; }
+.nav .sub a:hover { background: var(--lime); }
+.nav .sub a[aria-current="page"] { background: var(--ink); color: var(--paper); }
 
 /* Road | Trail: the home page's two charts. */
 .disc-tabs { display: flex; gap: 0; margin-top: 28px; border-bottom: 3px solid var(--ink); }
@@ -142,8 +160,14 @@ a:hover { text-decoration-thickness: 3px; }
   .nav a[aria-current="page"]::after { content: " ←"; font-family: var(--mono); font-size: 16px; font-weight: 600; }
   .nav .sep { width: auto; height: 0; margin: 6px 0 0; background: none; }
   .nav a.small { font-family: var(--mono); font-weight: 600; font-size: 14px; text-transform: uppercase; letter-spacing: .12em; padding: 12px 0; }
-  .nav a.switch { border: 0; margin: 0; }
-  .nav a.switch:hover { background: none; }
+  /* Menu open on a phone: both disciplines laid out, lanes listed under each. */
+  .nav .drop { flex-direction: column; position: static; }
+  .nav .drop .top-link, .nav .drop.cur .top-link { background: none; color: var(--ink); padding-right: 0; }
+  .nav .caret { display: none; }
+  .nav .sub, .nav .drop:hover .sub, .nav .drop:focus-within .sub { display: flex; position: static; border: 0; box-shadow: none; padding: 0 0 8px; min-width: 0; background: none; }
+  .nav .sub a { font-family: var(--mono); font-weight: 600; font-size: 15px; text-transform: uppercase; letter-spacing: .1em; padding: 11px 0 11px 18px; border-bottom: 1px solid var(--hair); }
+  .nav .sub a:hover { background: none; }
+  .nav .sub a[aria-current="page"] { background: none; color: var(--ink); }
 }
 @media (prefers-reduced-motion: reduce) { .burger i, .burger i::before, .burger i::after { transition: none; } }
 
