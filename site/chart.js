@@ -19,7 +19,7 @@
   const excludedCount = Object.values(D.shoes).filter(v => v.excluded && v.shoe.discipline === cat.discipline).length;
   // Lanes that bend a hard rule say so up front.
   const ruleNote = cat.discipline === "road" ? "" : !cat.foamRules
-    ? `Foam rules waived${cat.minForefootSa ? ` · forefoot SA ${cat.minForefootSa}+` : " · no SA floor"}`
+    ? `${cat.requireSuperfoam ? "Superfoam required" : "Foam rules waived"}${cat.minForefootSa ? ` · forefoot SA ${cat.minForefootSa}+` : " · no SA floor"}`
     : `Foam rules apply · forefoot SA ${cat.minForefootSa}+`;
   document.title = `${cat.label} top ${D.chartSize} · Foam Rules`;
 

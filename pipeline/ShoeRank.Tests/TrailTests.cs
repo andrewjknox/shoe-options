@@ -45,8 +45,21 @@ public class TrailTests
     {
         var eva = Trail("genesis", chem: "EVA", sa: 87);
         Assert.True(RuleEngine.Evaluate(eva, _c, Lane("trail-daily")).Excluded);
-        foreach (var k in new[] { "ultra", "mountain-ultra", "mountain", "fell" })
+        foreach (var k in new[] { "mountain-ultra", "mountain", "fell" })
             Assert.False(RuleEngine.Evaluate(eva, _c, Lane(k)).Excluded, k);
+    }
+
+    [Fact]
+    public void Ultra_wants_a_superfoam_under_the_foot_and_nothing_more()
+    {
+        var eva = Trail("speedgoat", chem: "EVA", sa: 87);
+        Assert.Contains(RuleEngine.Evaluate(eva, _c, Lane("ultra")).Failures, f => f.Rule == RuleEngine.Foam);
+        // A superfoam main foam gets in, even over an EVA layer and with a soft forefoot.
+        var xodus = Trail("xodus", sa: 90) with { Foam = [new("PWRRUN PB", "PEBA", "main"), new("PWRRUN", "EVA", "layer")] };
+        var ultra = RuleEngine.Evaluate(xodus, _c, Lane("ultra"));
+        Assert.False(ultra.Excluded);
+        Assert.DoesNotContain(ultra.Checks, c => c.Rule == RuleEngine.Layers || c.Rule == RuleEngine.ForefootSa);
+        Assert.Equal(CheckStatus.Unverified, RuleEngine.Evaluate(Trail("zoomx", chem: "Unknown"), _c, Lane("ultra")).Checks.First(c => c.Rule == RuleEngine.Foam).Status);
     }
 
     [Fact]

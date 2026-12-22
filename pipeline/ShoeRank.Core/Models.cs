@@ -80,11 +80,12 @@ public sealed record Weights(double Sa, double Energy, double Weight, double Sta
 /// <summary>
 /// One chart lane. Discipline keeps road and trail apart. The hard rules are the global ones unless a lane
 /// waives the foam rules (FoamRules false: fell shoes need grip, not cushion) or sets its own forefoot SA floor
-/// (0 = no floor). AllowUnstable lets a race lane take shoes under the training stability line.
+/// (0 = no floor). RequireSuperfoam keeps rule 1 (main foam PEBA, TPEE or A-TPU) in a lane that waives the
+/// other foam rules (Ultra). AllowUnstable lets a race lane take shoes under the training stability line.
 /// </summary>
 public sealed record CategoryConfig(string Label, string Blurb, string Fit, string Price, Weights Weights, double? MinFit = null,
     string Discipline = "road", bool FoamRules = true, double? MinForefootSa = null, bool AllowUnstable = false,
-    bool AllowCarbonPlate = true, bool ScaleAcrossDiscipline = false, double MinCoverage = 0);
+    bool AllowCarbonPlate = true, bool ScaleAcrossDiscipline = false, double MinCoverage = 0, bool RequireSuperfoam = false);
 
 public sealed record PriceScale(double Best, double Worst)
 {

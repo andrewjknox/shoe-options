@@ -6,7 +6,7 @@ public sealed record ChartEntry(
 
 public sealed record CategoryView(string Key, string Label, string Blurb, Weights Weights, PriceScale PriceScale, List<ChartEntry> Ranking,
     string Fit = "", double MinFit = 0, string Discipline = "road", bool FoamRules = true, double MinForefootSa = 0,
-    double MinCoverage = 0);
+    double MinCoverage = 0, bool RequireSuperfoam = false);
 
 public sealed record RankPoint(string Week, int Pos, double Score);
 
@@ -99,7 +99,7 @@ public static class Pipeline
                     Scoring.TargetPrice(s, ranked, scale, config.ChartSize, cat.MinCoverage), badges, s.Parts, fit);
             }).ToList();
             views.Add(new(key, cat.Label, cat.Blurb, cat.Weights, scale, entries, cat.Fit, cat.MinFit ?? config.Rules.MinCategoryFit,
-                cat.Discipline, cat.FoamRules, cat.MinForefootSa ?? config.Rules.MinForefootSa, cat.MinCoverage));
+                cat.Discipline, cat.FoamRules, cat.MinForefootSa ?? config.Rules.MinForefootSa, cat.MinCoverage, cat.RequireSuperfoam));
         }
 
         var snapshot = new Snapshot(week, today, charts);

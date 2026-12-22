@@ -1,5 +1,5 @@
 {
-  "_about": "Scoring weights and thresholds. Tune here; no code changes needed. Weights per category need not sum to 100: parts with missing data are dropped and the rest re-weighted. minFit: the RunRepeat sub-score (daily/tempo/race) a shoe needs to be scored in that chart; rules.minCategoryFit is the fallback. Trail lanes: discipline \"trail\"; foamRules false waives the foam rules for that lane; minForefootSa sets a lane's own SA floor (0 = none); fit \"hint\" means the catalogue's tags decide; terrain scores the lane's own RunRepeat rating (its fit score); trail-only parts: traction, lugs, rigidity (torsional, Nm), lowStack (lower forefoot stack scores higher). allowCarbonPlate false bans carbon-plated shoes from a lane (all trail lanes). scaleAcrossDiscipline scales a lane's lab parts against every lab-tested shoe in its discipline rather than just the lane's own shoes. minCoverage: a shoe whose lab numbers cover less than this share of the lab weighting (price aside, it has its own rule) ranks below every shoe that meets it (missing parts are still dropped and re-weighted, never filled).",
+  "_about": "Scoring weights and thresholds. Tune here; no code changes needed. Weights per category need not sum to 100: parts with missing data are dropped and the rest re-weighted. minFit: the RunRepeat sub-score (daily/tempo/race) a shoe needs to be scored in that chart; rules.minCategoryFit is the fallback. Trail lanes: discipline \"trail\"; foamRules false waives the foam rules for that lane; requireSuperfoam true keeps just the main-foam rule (PEBA, TPEE or A-TPU) in such a lane; minForefootSa sets a lane's own SA floor (0 = none); fit \"hint\" means the catalogue's tags decide; terrain scores the lane's own RunRepeat rating (its fit score); trail-only parts: traction, lugs, rigidity (torsional, Nm), lowStack (lower forefoot stack scores higher). allowCarbonPlate false bans carbon-plated shoes from a lane (all trail lanes). scaleAcrossDiscipline scales a lane's lab parts against every lab-tested shoe in its discipline rather than just the lane's own shoes. minCoverage: a shoe whose lab numbers cover less than this share of the lab weighting (price aside, it has its own rule) ranks below every shoe that meets it (missing parts are still dropped and re-weighted, never filled).",
   "runner": {
     "weightKg": 93,
     "heightCm": 191,
@@ -129,6 +129,7 @@
       "fit": "versatile",
       "price": "training",
       "minForefootSa": 0,
+      "requireSuperfoam": true,
       "weights": {
         "sa": 15,
         "energy": 10,

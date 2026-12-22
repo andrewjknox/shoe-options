@@ -33,6 +33,7 @@ public static class RuleEngine
         var r = config.Rules;
         var checks = new List<Check>();
         var foamRules = lane?.FoamRules ?? true;
+        var mainRule = foamRules || (lane?.RequireSuperfoam ?? false);
         var minSa = lane?.MinForefootSa ?? r.MinForefootSa;
 
         if (shoe.Exclusion is { } ex)
@@ -43,7 +44,7 @@ public static class RuleEngine
 
         // Rule 1: the foam under the foot is PEBA, TPEE or A-TPU.
         var main = shoe.Foam.Where(f => f.Role == "main").ToList();
-        if (!foamRules)
+        if (!mainRule)
             checks.Add(new(Foam, CheckStatus.Pass, $"Foam rules don't apply in {lane!.Label}"));
         else if (main.Count == 0)
             checks.Add(new(Foam, CheckStatus.Unverified, "Main foam not recorded"));
