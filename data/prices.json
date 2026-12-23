@@ -706,6 +706,249 @@
       "size": null,
       "url": "https://www.sportsshoes.com/product/sca370/spin-st-trail-running-shoes",
       "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "adidas-adizero-adios-pro-5",
+      "date": "2026-12-23",
+      "gbp": 219.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/adi19450/adizero-adios-pro-5-men's-running-shoes---ss27",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "adidas-adizero-evo-sl-2",
+      "date": "2026-12-23",
+      "gbp": 129.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/adi19802/adidas-adizero-evo-sl-2-men's-running-shoes---ss27",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "adidas-hyperboost-edge",
+      "date": "2026-12-23",
+      "gbp": 99.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/adi18932/adidas-hyperboost-edge-men's-running-shoes",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "saucony-endorphin-speed-6",
+      "date": "2026-12-23",
+      "gbp": 179.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/sau5753/saucony-endorphin-speed-6-men's-running-shoes---ss27",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "saucony-endorphin-speed-6",
+      "date": "2026-12-23",
+      "gbp": 171.95,
+      "retailer": "Alpinetrek",
+      "size": null,
+      "url": "https://www.alpinetrek.co.uk/saucony-endorphin-speed-6-running-shoes/",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "saucony-hurricane-26",
+      "date": "2026-12-23",
+      "gbp": 101.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/sau5678/saucony-hurricane-26-men's-running-shoes---aw26",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "saucony-triumph-24",
+      "date": "2026-12-23",
+      "gbp": 101.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/sau5668/saucony-triumph-24-men's-running-shoes---aw26",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "adidas-terrex-agravic-sl",
+      "date": "2026-12-23",
+      "gbp": 83.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/adi19080/terrex-agravic-sl-men's-trail-running-shoes---aw26",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "adidas-terrex-agravic-speed",
+      "date": "2026-12-23",
+      "gbp": 74.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/adi17565/terrex-agravic-speed-men's-trail-running-shoes---aw25",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "adidas-terrex-agravic-speed-ultra-2",
+      "date": "2026-12-23",
+      "gbp": 159.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/adi18980/terrex-agravic-speed-ultra-2-men's-trail-running-shoes---aw26",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "brooks-cascadia-elite",
+      "date": "2026-12-23",
+      "gbp": 225.0,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/bro3533/cascadia-elite-trail-running-shoes---aw26",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "hoka-mafate-5",
+      "date": "2026-12-23",
+      "gbp": 101.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/hok3306/hoka-mafate-5-men's-trail-running-shoes---aw26",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "inov-8-trailtalon",
+      "date": "2026-12-23",
+      "gbp": 116.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/ino2759/inov8-trailtalon-men's-trail-running-shoes-(standard-fit)---aw26",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "la-sportiva-mutant",
+      "date": "2026-12-23",
+      "gbp": 139.49,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/las562/mutant-men's-trail-running-shoes---aw26",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "la-sportiva-prodigio-max",
+      "date": "2026-12-23",
+      "gbp": 139.49,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/las466/prodigio-max-men's-trail-running-shoes---aw26",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "la-sportiva-prodigio-pro",
+      "date": "2026-12-23",
+      "gbp": 152.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/las486/prodigio-pro-men's-trail-running-shoes---aw26",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "merrell-agility-peak-6",
+      "date": "2026-12-23",
+      "gbp": 86.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/mer3002/agility-peak-6-men's-trail-running-shoes---aw26",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "on-cloudultra-pro",
+      "date": "2026-12-23",
+      "gbp": 149.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/onr892/on-cloudultra-pro-men's-trail-running-shoes---aw26",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "salomon-genesis-2",
+      "date": "2026-12-23",
+      "gbp": 139.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/sal7175/genesis-2-men's-trail-running-shoes---aw26",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "salomon-s-lab-genesis",
+      "date": "2026-12-23",
+      "gbp": 179.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/sal6722/s/lab-genesis-men's-trail-running-shoes---ss26",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "salomon-speedcross-6",
+      "date": "2026-12-23",
+      "gbp": 69.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/sal6605/speedcross-6-men's-trail-running-shoes",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "scarpa-spin-st",
+      "date": "2026-12-23",
+      "gbp": 59.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/sca370/spin-st-trail-running-shoes",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "topo-terraventure-5",
+      "date": "2026-12-23",
+      "gbp": 134.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/top36/topo-terraventure-5-men's-trail-running-shoes---aw26",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "nike-acg-pegasus-trail",
+      "date": "2026-12-23",
+      "gbp": 121.49,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/nik25734/acg-pegasus-men's-trail-running-shoes---ho26",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "salomon-thundercross",
+      "date": "2026-12-23",
+      "gbp": 69.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/sal6221/thundercross-trail-running-shoes",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "asics-trabuco-14",
+      "date": "2026-12-23",
+      "gbp": 83.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/asi16622/asics-trabuco-14-men%27s-trail-running-shoes---aw26",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+    },
+    {
+      "shoe": "saucony-xodus-ultra-4",
+      "date": "2026-12-23",
+      "gbp": 89.99,
+      "retailer": "SportsShoes",
+      "size": null,
+      "url": "https://www.sportsshoes.com/product/sau5565/xodus-ultra-4-men's-trail-running-shoes---aw26",
+      "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
     }
   ]
 }
