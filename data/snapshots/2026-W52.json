@@ -1,6 +1,6 @@
 {
   "week": "2026-W52",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "charts": {
     "easy": [
       {
@@ -180,60 +180,63 @@
         "price": 83.99
       },
       {
-        "shoe": "adidas-terrex-agravic-speed",
+        "shoe": "kiprun-kipsummit-max",
         "pos": 2,
+        "score": 71.2,
+        "price": 100.58
+      },
+      {
+        "shoe": "adidas-terrex-agravic-speed",
+        "pos": 3,
         "score": 70.7,
         "price": 74.99
       },
       {
         "shoe": "adidas-terrex-agravic-speed-ultra-2",
-        "pos": 3,
+        "pos": 4,
         "score": 65.9,
         "price": 159.99
       },
       {
+        "shoe": "saucony-peregrine-16",
+        "pos": 5,
+        "score": 63.6,
+        "price": 83.99
+      },
+      {
         "shoe": "brooks-cascadia-elite",
-        "pos": 4,
+        "pos": 6,
         "score": 62,
         "price": 225
       },
       {
         "shoe": "on-cloudultra-pro",
-        "pos": 5,
+        "pos": 7,
         "score": 60.2,
         "price": 149.99
       },
       {
         "shoe": "mount-to-coast-m-1",
-        "pos": 6,
+        "pos": 8,
         "score": 56.8
       },
       {
-        "shoe": "kiprun-kipsummit-max",
-        "pos": 7,
-        "score": 56.3
-      },
-      {
         "shoe": "on-cloudultra-3",
-        "pos": 8,
+        "pos": 9,
         "score": 56,
         "price": 107.99
       },
       {
         "shoe": "nike-acg-pegasus-trail",
-        "pos": 9,
+        "pos": 10,
         "score": 54.9,
         "price": 121.49
       },
       {
-        "shoe": "saucony-peregrine-16",
-        "pos": 10,
-        "score": 48.6
-      },
-      {
         "shoe": "adidas-terrex-agravic-4",
         "pos": 11,
-        "score": 39.1
+        "score": 54.1,
+        "price": 71.99
       },
       {
         "shoe": "saucony-endorphin-rift",
@@ -244,54 +247,57 @@
     ],
     "ultra": [
       {
-        "shoe": "adidas-terrex-agravic-sl",
+        "shoe": "kiprun-kipsummit-max",
         "pos": 1,
+        "score": 68.8,
+        "price": 100.58
+      },
+      {
+        "shoe": "adidas-terrex-agravic-sl",
+        "pos": 2,
         "score": 68.6,
         "price": 83.99
       },
       {
         "shoe": "adidas-terrex-agravic-speed",
-        "pos": 2,
+        "pos": 3,
         "score": 65.1,
         "price": 74.99
       },
       {
         "shoe": "saucony-xodus-ultra-4",
-        "pos": 3,
+        "pos": 4,
         "score": 64.6,
         "price": 89.99
       },
       {
         "shoe": "on-cloudultra-pro",
-        "pos": 4,
+        "pos": 5,
         "score": 63.7,
         "price": 149.99
       },
       {
+        "shoe": "nike-acg-zegama-trail",
+        "pos": 6,
+        "score": 60.8,
+        "price": 92.99
+      },
+      {
+        "shoe": "saucony-peregrine-16",
+        "pos": 7,
+        "score": 60.3,
+        "price": 83.99
+      },
+      {
         "shoe": "mount-to-coast-m-1",
-        "pos": 5,
+        "pos": 8,
         "score": 59
       },
       {
         "shoe": "brooks-cascadia-elite",
-        "pos": 6,
+        "pos": 9,
         "score": 56.1,
         "price": 225
-      },
-      {
-        "shoe": "kiprun-kipsummit-max",
-        "pos": 7,
-        "score": 53.9
-      },
-      {
-        "shoe": "nike-acg-zegama-trail",
-        "pos": 8,
-        "score": 45.8
-      },
-      {
-        "shoe": "saucony-peregrine-16",
-        "pos": 9,
-        "score": 45.3
       },
       {
         "shoe": "new-balance-fuel-cell-rebel-trail",
