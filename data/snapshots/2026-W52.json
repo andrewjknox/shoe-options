@@ -1,6 +1,6 @@
 {
   "week": "2026-W52",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "charts": {
     "easy": [
       {
@@ -43,7 +43,7 @@
         "shoe": "nike-vomero-plus",
         "pos": 7,
         "score": 42.9,
-        "price": 98.99
+        "price": 90
       },
       {
         "shoe": "saucony-endorphin-speed-6",
@@ -169,7 +169,7 @@
         "shoe": "nike-vomero-plus",
         "pos": 8,
         "score": 33.4,
-        "price": 98.99
+        "price": 90
       }
     ],
     "trail-daily": [
@@ -277,37 +277,38 @@
         "price": 149.99
       },
       {
-        "shoe": "nike-acg-zegama-trail",
-        "pos": 6,
-        "score": 60.8,
-        "price": 92.99
-      },
-      {
         "shoe": "saucony-peregrine-16",
-        "pos": 7,
+        "pos": 6,
         "score": 60.3,
         "price": 83.99
       },
       {
         "shoe": "mount-to-coast-m-1",
-        "pos": 8,
+        "pos": 7,
         "score": 59
       },
       {
-        "shoe": "brooks-cascadia-elite",
+        "shoe": "nike-acg-zegama-trail",
+        "pos": 8,
+        "score": 57.8,
+        "price": 123.99
+      },
+      {
+        "shoe": "adidas-terrex-agravic-tt",
         "pos": 9,
+        "score": 57.4,
+        "price": 95.99
+      },
+      {
+        "shoe": "brooks-cascadia-elite",
+        "pos": 10,
         "score": 56.1,
         "price": 225
       },
       {
         "shoe": "new-balance-fuel-cell-rebel-trail",
-        "pos": 10,
-        "score": 43.3
-      },
-      {
-        "shoe": "adidas-terrex-agravic-tt",
         "pos": 11,
-        "score": 42.4
+        "score": 43.3
       },
       {
         "shoe": "saucony-endorphin-rift",
@@ -342,48 +343,49 @@
         "price": 149.99
       },
       {
-        "shoe": "salomon-genesis-2",
+        "shoe": "adidas-terrex-agravic-tt",
         "pos": 5,
+        "score": 58.1,
+        "price": 95.99
+      },
+      {
+        "shoe": "salomon-genesis-2",
+        "pos": 6,
         "score": 57.4,
         "price": 139.99
       },
       {
         "shoe": "la-sportiva-prodigio-pro",
-        "pos": 6,
+        "pos": 7,
         "score": 57.3,
         "price": 152.99
       },
       {
         "shoe": "merrell-agility-peak-6",
-        "pos": 7,
+        "pos": 8,
         "score": 56.9,
         "price": 86.99
       },
       {
         "shoe": "topo-terraventure-5",
-        "pos": 8,
+        "pos": 9,
         "score": 56.9,
         "price": 134.99
       },
       {
         "shoe": "mount-to-coast-m-1",
-        "pos": 9,
+        "pos": 10,
         "score": 56.5
       },
       {
         "shoe": "icebug-jarv-rb-9-x",
-        "pos": 10,
+        "pos": 11,
         "score": 50.2
       },
       {
         "shoe": "new-balance-fuel-cell-rebel-trail",
-        "pos": 11,
-        "score": 44.7
-      },
-      {
-        "shoe": "adidas-terrex-agravic-tt",
         "pos": 12,
-        "score": 43.1
+        "score": 44.7
       },
       {
         "shoe": "salomon-s-lab-genesis",
@@ -454,37 +456,38 @@
         "price": 152.99
       },
       {
-        "shoe": "hoka-mafate-5",
+        "shoe": "adidas-terrex-agravic-tt",
         "pos": 7,
+        "score": 57,
+        "price": 95.99
+      },
+      {
+        "shoe": "hoka-mafate-5",
+        "pos": 8,
         "score": 54.5,
         "price": 101.99
       },
       {
         "shoe": "on-cloudultra-pro",
-        "pos": 8,
+        "pos": 9,
         "score": 53,
         "price": 149.99
       },
       {
         "shoe": "salomon-s-lab-genesis",
-        "pos": 9,
+        "pos": 10,
         "score": 50.7,
         "price": 179.99
       },
       {
         "shoe": "mount-to-coast-m-1",
-        "pos": 10,
+        "pos": 11,
         "score": 48.9
       },
       {
         "shoe": "new-balance-fuel-cell-rebel-trail",
-        "pos": 11,
-        "score": 46.4
-      },
-      {
-        "shoe": "adidas-terrex-agravic-tt",
         "pos": 12,
-        "score": 42
+        "score": 46.4
       },
       {
         "shoe": "icebug-jarv-rb-9-x",
