@@ -1,6 +1,6 @@
 {
   "week": "2026-W52",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "charts": {
     "easy": [
       {
@@ -43,7 +43,7 @@
         "shoe": "nike-vomero-plus",
         "pos": 7,
         "score": 42.9,
-        "price": 90
+        "price": 98.99
       },
       {
         "shoe": "saucony-endorphin-speed-6",
@@ -169,7 +169,7 @@
         "shoe": "nike-vomero-plus",
         "pos": 8,
         "score": 33.4,
-        "price": 90
+        "price": 98.99
       }
     ],
     "trail-daily": [
