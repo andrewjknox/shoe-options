@@ -3550,6 +3550,7 @@ window.SHOES = {
           "priceSource": "reading",
           "target": {},
           "badges": [
+            "lowest-seen",
             "unverified"
           ],
           "parts": [
@@ -4651,8 +4652,105 @@ window.SHOES = {
           "fitSource": "RunRepeat versatile 94"
         },
         {
-          "shoe": "nike-acg-zegama-trail",
+          "shoe": "new-balance-fuel-cell-rebel-trail",
           "pos": 8,
+          "score": 58.3,
+          "coverage": 1,
+          "price": 77.99,
+          "priceSource": "reading",
+          "target": {},
+          "badges": [
+            "unverified"
+          ],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 96,
+              "score": 47.22222222222222,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "energy",
+              "raw": 57.8,
+              "score": 37.49999999999999,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "weight",
+              "raw": 289,
+              "score": 47.22222222222222,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 3.1,
+              "score": 62.22222222222222,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "rocker",
+              "raw": 7.4,
+              "score": 31.30434782608696,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.76,
+              "score": 40.74074074074073,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lugs",
+              "raw": 4,
+              "score": 53.846153846153854,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 13.5,
+              "score": 29.239766081871345,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lowStack",
+              "raw": 25.3,
+              "score": 56.15763546798029,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 86,
+              "score": 82.6086956521739,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "price",
+              "raw": 77.99,
+              "score": 100,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat versatile 86"
+        },
+        {
+          "shoe": "nike-acg-zegama-trail",
+          "pos": 9,
           "score": 57.8,
           "coverage": 1,
           "price": 123.99,
@@ -4749,7 +4847,7 @@ window.SHOES = {
         },
         {
           "shoe": "adidas-terrex-agravic-tt",
-          "pos": 9,
+          "pos": 10,
           "score": 57.4,
           "coverage": 1,
           "price": 95.99,
@@ -4846,7 +4944,7 @@ window.SHOES = {
         },
         {
           "shoe": "brooks-cascadia-elite",
-          "pos": 10,
+          "pos": 11,
           "score": 56.1,
           "coverage": 1,
           "price": 225,
@@ -4943,103 +5041,6 @@ window.SHOES = {
             }
           ],
           "fitSource": "RunRepeat versatile 77"
-        },
-        {
-          "shoe": "new-balance-fuel-cell-rebel-trail",
-          "pos": 11,
-          "score": 43.3,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {},
-          "badges": [
-            "no-price",
-            "data-gaps",
-            "unverified"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 96,
-              "score": 47.22222222222222,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "energy",
-              "raw": 57.8,
-              "score": 37.49999999999999,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "weight",
-              "raw": 289,
-              "score": 47.22222222222222,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.1,
-              "score": 62.22222222222222,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "rocker",
-              "raw": 7.4,
-              "score": 31.30434782608696,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.76,
-              "score": 40.74074074074073,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lugs",
-              "raw": 4,
-              "score": 53.846153846153854,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 13.5,
-              "score": 29.239766081871345,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lowStack",
-              "raw": 25.3,
-              "score": 56.15763546798029,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 86,
-              "score": 82.6086956521739,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat versatile 86"
         },
         {
           "shoe": "saucony-endorphin-rift",
@@ -5458,14 +5459,112 @@ window.SHOES = {
           "fitSource": "RunRepeat technical 70"
         },
         {
-          "shoe": "on-cloudultra-pro",
+          "shoe": "new-balance-fuel-cell-rebel-trail",
           "pos": 4,
+          "score": 59.7,
+          "coverage": 1,
+          "price": 77.99,
+          "priceSource": "reading",
+          "move": "NEW",
+          "moveKind": "new",
+          "reason": "Up from #12",
+          "target": {},
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 96,
+              "score": 47.22222222222222,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "energy",
+              "raw": 57.8,
+              "score": 37.49999999999999,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "weight",
+              "raw": 289,
+              "score": 47.22222222222222,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 3.1,
+              "score": 62.22222222222222,
+              "weight": 25,
+              "share": 0.25
+            },
+            {
+              "key": "rocker",
+              "raw": 7.4,
+              "score": 31.30434782608696,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.76,
+              "score": 40.74074074074073,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "lugs",
+              "raw": 4,
+              "score": 53.846153846153854,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "rigidity",
+              "raw": 13.5,
+              "score": 29.239766081871345,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "lowStack",
+              "raw": 25.3,
+              "score": 56.15763546798029,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "terrain",
+              "raw": 72,
+              "score": 74.28571428571429,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "price",
+              "raw": 77.99,
+              "score": 100,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat technical 72"
+        },
+        {
+          "shoe": "on-cloudultra-pro",
+          "pos": 5,
           "score": 58.3,
           "coverage": 1,
           "price": 149.99,
           "priceSource": "reading",
-          "move": "=",
-          "moveKind": "same",
+          "move": "▼1",
+          "moveKind": "down",
           "target": {},
           "badges": [
             "lowest-seen"
@@ -5558,13 +5657,11 @@ window.SHOES = {
         },
         {
           "shoe": "adidas-terrex-agravic-tt",
-          "pos": 5,
+          "pos": 6,
           "score": 58.1,
           "coverage": 1,
           "price": 95.99,
           "priceSource": "reading",
-          "move": "=",
-          "moveKind": "same",
           "target": {},
           "badges": [
             "lowest-seen"
@@ -5657,13 +5754,13 @@ window.SHOES = {
         },
         {
           "shoe": "salomon-genesis-2",
-          "pos": 6,
+          "pos": 7,
           "score": 57.4,
           "coverage": 1,
           "price": 139.99,
           "priceSource": "reading",
           "target": {
-            "forChart": 133
+            "forChart": 132
           },
           "badges": [
             "lowest-seen"
@@ -5756,13 +5853,13 @@ window.SHOES = {
         },
         {
           "shoe": "la-sportiva-prodigio-pro",
-          "pos": 7,
+          "pos": 8,
           "score": 57.3,
           "coverage": 1,
           "price": 152.99,
           "priceSource": "reading",
           "target": {
-            "forChart": 146
+            "forChart": 144
           },
           "badges": [
             "lowest-seen"
@@ -5855,7 +5952,7 @@ window.SHOES = {
         },
         {
           "shoe": "merrell-agility-peak-6",
-          "pos": 8,
+          "pos": 9,
           "score": 56.9,
           "coverage": 1,
           "price": 86.99,
@@ -5952,13 +6049,13 @@ window.SHOES = {
         },
         {
           "shoe": "topo-terraventure-5",
-          "pos": 9,
+          "pos": 10,
           "score": 56.9,
           "coverage": 1,
           "price": 134.99,
           "priceSource": "reading",
           "target": {
-            "forChart": 124
+            "forChart": 122
           },
           "badges": [
             "lowest-seen"
@@ -6051,13 +6148,13 @@ window.SHOES = {
         },
         {
           "shoe": "mount-to-coast-m-1",
-          "pos": 10,
+          "pos": 11,
           "score": 56.5,
           "coverage": 0.85,
           "priceSource": "unknown",
           "target": {
             "forNumberOne": 125,
-            "forChart": 206
+            "forChart": 204
           },
           "badges": [
             "no-price",
@@ -6150,12 +6247,12 @@ window.SHOES = {
         },
         {
           "shoe": "icebug-jarv-rb-9-x",
-          "pos": 11,
+          "pos": 12,
           "score": 50.2,
           "coverage": 0.75,
           "priceSource": "unknown",
           "target": {
-            "forChart": 162
+            "forChart": 161
           },
           "badges": [
             "no-price",
@@ -6241,104 +6338,6 @@ window.SHOES = {
             }
           ],
           "fitSource": "RunRepeat technical 80"
-        },
-        {
-          "shoe": "new-balance-fuel-cell-rebel-trail",
-          "pos": 12,
-          "score": 44.7,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forChart": 112
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 96,
-              "score": 47.22222222222222,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "energy",
-              "raw": 57.8,
-              "score": 37.49999999999999,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "weight",
-              "raw": 289,
-              "score": 47.22222222222222,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.1,
-              "score": 62.22222222222222,
-              "weight": 25,
-              "share": 0.25
-            },
-            {
-              "key": "rocker",
-              "raw": 7.4,
-              "score": 31.30434782608696,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.76,
-              "score": 40.74074074074073,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 4,
-              "score": 53.846153846153854,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "rigidity",
-              "raw": 13.5,
-              "score": 29.239766081871345,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "lowStack",
-              "raw": 25.3,
-              "score": 56.15763546798029,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "terrain",
-              "raw": 72,
-              "score": 74.28571428571429,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat technical 72"
         },
         {
           "shoe": "salomon-s-lab-genesis",
@@ -7035,14 +7034,112 @@ window.SHOES = {
           "fitSource": "RunRepeat technical 75"
         },
         {
-          "shoe": "la-sportiva-prodigio-max",
+          "shoe": "new-balance-fuel-cell-rebel-trail",
           "pos": 3,
+          "score": 61.4,
+          "coverage": 1,
+          "price": 77.99,
+          "priceSource": "reading",
+          "move": "NEW",
+          "moveKind": "new",
+          "reason": "Up from #12",
+          "target": {},
+          "badges": [],
+          "parts": [
+            {
+              "key": "sa",
+              "raw": 96,
+              "score": 47.22222222222222,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "energy",
+              "raw": 57.8,
+              "score": 37.49999999999999,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "weight",
+              "raw": 289,
+              "score": 47.22222222222222,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "stability",
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "durability",
+              "raw": 3.1,
+              "score": 62.22222222222222,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "rocker",
+              "raw": 7.4,
+              "score": 31.30434782608696,
+              "weight": 0,
+              "share": 0
+            },
+            {
+              "key": "traction",
+              "raw": 0.76,
+              "score": 40.74074074074073,
+              "weight": 15,
+              "share": 0.15
+            },
+            {
+              "key": "lugs",
+              "raw": 4,
+              "score": 53.846153846153854,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "rigidity",
+              "raw": 13.5,
+              "score": 29.239766081871345,
+              "weight": 5,
+              "share": 0.05
+            },
+            {
+              "key": "lowStack",
+              "raw": 25.3,
+              "score": 56.15763546798029,
+              "weight": 10,
+              "share": 0.1
+            },
+            {
+              "key": "terrain",
+              "raw": 72,
+              "score": 74.28571428571429,
+              "weight": 20,
+              "share": 0.2
+            },
+            {
+              "key": "price",
+              "raw": 77.99,
+              "score": 100,
+              "weight": 15,
+              "share": 0.15
+            }
+          ],
+          "fitSource": "RunRepeat technical 72"
+        },
+        {
+          "shoe": "la-sportiva-prodigio-max",
+          "pos": 4,
           "score": 61.2,
           "coverage": 1,
           "price": 139.49,
           "priceSource": "reading",
-          "move": "=",
-          "moveKind": "same",
+          "move": "▼1",
+          "moveKind": "down",
           "target": {},
           "badges": [
             "lowest-seen"
@@ -7133,13 +7230,13 @@ window.SHOES = {
         },
         {
           "shoe": "asics-trabuco-14",
-          "pos": 4,
+          "pos": 5,
           "score": 61.1,
           "coverage": 1,
           "price": 83.99,
           "priceSource": "reading",
-          "move": "=",
-          "moveKind": "same",
+          "move": "▼1",
+          "moveKind": "down",
           "target": {},
           "badges": [
             "lowest-seen"
@@ -7232,14 +7329,14 @@ window.SHOES = {
         },
         {
           "shoe": "salomon-genesis-2",
-          "pos": 5,
+          "pos": 6,
           "score": 58.8,
           "coverage": 1,
           "price": 139.99,
           "priceSource": "reading",
-          "move": "=",
-          "moveKind": "same",
-          "target": {},
+          "target": {
+            "forChart": 120
+          },
           "badges": [
             "lowest-seen"
           ],
@@ -7331,13 +7428,13 @@ window.SHOES = {
         },
         {
           "shoe": "la-sportiva-prodigio-pro",
-          "pos": 6,
+          "pos": 7,
           "score": 57.1,
           "coverage": 1,
           "price": 152.99,
           "priceSource": "reading",
           "target": {
-            "forChart": 139
+            "forChart": 120
           },
           "badges": [
             "lowest-seen"
@@ -7430,7 +7527,7 @@ window.SHOES = {
         },
         {
           "shoe": "adidas-terrex-agravic-tt",
-          "pos": 7,
+          "pos": 8,
           "score": 57,
           "coverage": 1,
           "price": 95.99,
@@ -7527,7 +7624,7 @@ window.SHOES = {
         },
         {
           "shoe": "hoka-mafate-5",
-          "pos": 8,
+          "pos": 9,
           "score": 54.5,
           "coverage": 1,
           "price": 101.99,
@@ -7624,14 +7721,12 @@ window.SHOES = {
         },
         {
           "shoe": "on-cloudultra-pro",
-          "pos": 9,
+          "pos": 10,
           "score": 53,
           "coverage": 1,
           "price": 149.99,
           "priceSource": "reading",
-          "target": {
-            "forChart": 103
-          },
+          "target": {},
           "badges": [
             "lowest-seen"
           ],
@@ -7723,14 +7818,12 @@ window.SHOES = {
         },
         {
           "shoe": "salomon-s-lab-genesis",
-          "pos": 10,
+          "pos": 11,
           "score": 50.7,
           "coverage": 1,
           "price": 179.99,
           "priceSource": "reading",
-          "target": {
-            "forChart": 114
-          },
+          "target": {},
           "badges": [
             "lowest-seen"
           ],
@@ -7822,12 +7915,12 @@ window.SHOES = {
         },
         {
           "shoe": "mount-to-coast-m-1",
-          "pos": 11,
+          "pos": 12,
           "score": 48.9,
           "coverage": 0.85,
           "priceSource": "unknown",
           "target": {
-            "forChart": 140
+            "forChart": 121
           },
           "badges": [
             "no-price",
@@ -7917,104 +8010,6 @@ window.SHOES = {
             }
           ],
           "fitSource": "RunRepeat technical 81"
-        },
-        {
-          "shoe": "new-balance-fuel-cell-rebel-trail",
-          "pos": 12,
-          "score": 46.4,
-          "coverage": 0.85,
-          "priceSource": "unknown",
-          "target": {
-            "forChart": 120
-          },
-          "badges": [
-            "no-price",
-            "data-gaps"
-          ],
-          "parts": [
-            {
-              "key": "sa",
-              "raw": 96,
-              "score": 47.22222222222222,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "energy",
-              "raw": 57.8,
-              "score": 37.49999999999999,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "weight",
-              "raw": 289,
-              "score": 47.22222222222222,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "stability",
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "durability",
-              "raw": 3.1,
-              "score": 62.22222222222222,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "rocker",
-              "raw": 7.4,
-              "score": 31.30434782608696,
-              "weight": 0,
-              "share": 0
-            },
-            {
-              "key": "traction",
-              "raw": 0.76,
-              "score": 40.74074074074073,
-              "weight": 15,
-              "share": 0.15
-            },
-            {
-              "key": "lugs",
-              "raw": 4,
-              "score": 53.846153846153854,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "rigidity",
-              "raw": 13.5,
-              "score": 29.239766081871345,
-              "weight": 5,
-              "share": 0.05
-            },
-            {
-              "key": "lowStack",
-              "raw": 25.3,
-              "score": 56.15763546798029,
-              "weight": 10,
-              "share": 0.1
-            },
-            {
-              "key": "terrain",
-              "raw": 72,
-              "score": 74.28571428571429,
-              "weight": 20,
-              "share": 0.2
-            },
-            {
-              "key": "price",
-              "score": 0,
-              "weight": 15,
-              "share": 0.15
-            }
-          ],
-          "fitSource": "RunRepeat technical 72"
         },
         {
           "shoe": "icebug-jarv-rb-9-x",
@@ -9139,11 +9134,11 @@ window.SHOES = {
       "price": {
         "current": 101.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 101.99,
         "median": 101.99,
-        "readings": 9,
+        "readings": 10,
         "goodDeal": false,
         "lowestSeen": true,
         "offRrpPct": 40,
@@ -9215,6 +9210,13 @@ window.SHOES = {
         {
           "shoe": "saucony-triumph-24",
           "date": "2026-12-27",
+          "gbp": 101.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/sau5668/saucony-triumph-24-men's-running-shoes---aw26"
+        },
+        {
+          "shoe": "saucony-triumph-24",
+          "date": "2026-12-28",
           "gbp": 101.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/sau5668/saucony-triumph-24-men's-running-shoes---aw26"
@@ -9341,11 +9343,11 @@ window.SHOES = {
       "price": {
         "current": 101.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 101.99,
         "median": 101.99,
-        "readings": 8,
+        "readings": 9,
         "goodDeal": false,
         "lowestSeen": true,
         "offRrpPct": 40,
@@ -9409,6 +9411,13 @@ window.SHOES = {
         {
           "shoe": "saucony-hurricane-26",
           "date": "2026-12-27",
+          "gbp": 101.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/sau5678/saucony-hurricane-26-men's-running-shoes---aw26"
+        },
+        {
+          "shoe": "saucony-hurricane-26",
+          "date": "2026-12-28",
           "gbp": 101.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/sau5678/saucony-hurricane-26-men's-running-shoes---aw26"
@@ -9528,11 +9537,11 @@ window.SHOES = {
       "price": {
         "current": 98.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 90,
         "median": 98.99,
-        "readings": 11,
+        "readings": 12,
         "goodDeal": false,
         "lowestSeen": false,
         "offRrpPct": 40,
@@ -9621,6 +9630,13 @@ window.SHOES = {
           "retailer": "JD Sports",
           "url": "https://www.jdsports.co.uk/men/mens-footwear/collection/nike-vomero/brand/nike/sale/",
           "note": "Black colourway; page doesn't confirm UK 12"
+        },
+        {
+          "shoe": "nike-vomero-plus",
+          "date": "2026-12-28",
+          "gbp": 98.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/nik26734/nike-vomero-plus-men's-running-shoes---ho26"
         }
       ],
       "rankHistory": {
@@ -9739,11 +9755,11 @@ window.SHOES = {
       "price": {
         "current": 171.95,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "Alpinetrek",
         "lowest": 171.95,
         "median": 175.97,
-        "readings": 16,
+        "readings": 18,
         "goodDeal": false,
         "lowestSeen": true,
         "offRrpPct": 4,
@@ -9868,6 +9884,20 @@ window.SHOES = {
         {
           "shoe": "saucony-endorphin-speed-6",
           "date": "2026-12-27",
+          "gbp": 171.95,
+          "retailer": "Alpinetrek",
+          "url": "https://www.alpinetrek.co.uk/saucony-endorphin-speed-6-running-shoes/"
+        },
+        {
+          "shoe": "saucony-endorphin-speed-6",
+          "date": "2026-12-28",
+          "gbp": 179.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/sau5753/saucony-endorphin-speed-6-men's-running-shoes---ss27"
+        },
+        {
+          "shoe": "saucony-endorphin-speed-6",
+          "date": "2026-12-28",
           "gbp": 171.95,
           "retailer": "Alpinetrek",
           "url": "https://www.alpinetrek.co.uk/saucony-endorphin-speed-6-running-shoes/"
@@ -10017,11 +10047,11 @@ window.SHOES = {
       "price": {
         "current": 129.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 129.99,
         "median": 129.99,
-        "readings": 8,
+        "readings": 9,
         "goodDeal": false,
         "lowestSeen": true,
         "offRrpPct": 0,
@@ -10085,6 +10115,13 @@ window.SHOES = {
         {
           "shoe": "adidas-adizero-evo-sl-2",
           "date": "2026-12-27",
+          "gbp": 129.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/adi19802/adidas-adizero-evo-sl-2-men's-running-shoes---ss27"
+        },
+        {
+          "shoe": "adidas-adizero-evo-sl-2",
+          "date": "2026-12-28",
           "gbp": 129.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/adi19802/adidas-adizero-evo-sl-2-men's-running-shoes---ss27"
@@ -10378,11 +10415,11 @@ window.SHOES = {
       "price": {
         "current": 99.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 99.99,
         "median": 99.99,
-        "readings": 11,
+        "readings": 12,
         "goodDeal": false,
         "lowestSeen": true,
         "offRrpPct": 41,
@@ -10471,6 +10508,13 @@ window.SHOES = {
         {
           "shoe": "adidas-hyperboost-edge",
           "date": "2026-12-27",
+          "gbp": 99.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/adi18932/adidas-hyperboost-edge-men's-running-shoes"
+        },
+        {
+          "shoe": "adidas-hyperboost-edge",
+          "date": "2026-12-28",
           "gbp": 99.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/adi18932/adidas-hyperboost-edge-men's-running-shoes"
@@ -10908,11 +10952,11 @@ window.SHOES = {
       "price": {
         "current": 219.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 198,
         "median": 219.99,
-        "readings": 10,
+        "readings": 11,
         "goodDeal": false,
         "lowestSeen": false,
         "offRrpPct": 0,
@@ -10991,6 +11035,13 @@ window.SHOES = {
         {
           "shoe": "adidas-adizero-adios-pro-5",
           "date": "2026-12-27",
+          "gbp": 219.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/adi19450/adizero-adios-pro-5-men's-running-shoes---ss27"
+        },
+        {
+          "shoe": "adidas-adizero-adios-pro-5",
+          "date": "2026-12-28",
           "gbp": 219.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/adi19450/adizero-adios-pro-5-men's-running-shoes---ss27"
@@ -12560,11 +12611,11 @@ window.SHOES = {
       "price": {
         "current": 159.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 159.99,
         "median": 159.99,
-        "readings": 6,
+        "readings": 7,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/adi18980/terrex-agravic-speed-ultra-2-men's-trail-running-shoes---aw26"
@@ -12611,6 +12662,13 @@ window.SHOES = {
         {
           "shoe": "adidas-terrex-agravic-speed-ultra-2",
           "date": "2026-12-27",
+          "gbp": 159.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/adi18980/terrex-agravic-speed-ultra-2-men's-trail-running-shoes---aw26"
+        },
+        {
+          "shoe": "adidas-terrex-agravic-speed-ultra-2",
+          "date": "2026-12-28",
           "gbp": 159.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/adi18980/terrex-agravic-speed-ultra-2-men's-trail-running-shoes---aw26"
@@ -12720,11 +12778,11 @@ window.SHOES = {
       "price": {
         "current": 89.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 89.99,
         "median": 89.99,
-        "readings": 5,
+        "readings": 6,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/sau5565/xodus-ultra-4-men's-trail-running-shoes---aw26"
@@ -12763,6 +12821,13 @@ window.SHOES = {
         {
           "shoe": "saucony-xodus-ultra-4",
           "date": "2026-12-27",
+          "gbp": 89.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/sau5565/xodus-ultra-4-men's-trail-running-shoes---aw26"
+        },
+        {
+          "shoe": "saucony-xodus-ultra-4",
+          "date": "2026-12-28",
           "gbp": 89.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/sau5565/xodus-ultra-4-men's-trail-running-shoes---aw26"
@@ -12874,11 +12939,11 @@ window.SHOES = {
       "price": {
         "current": 225,
         "currentSource": "reading",
-        "currentDate": "2026-12-24",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 225,
         "median": 225,
-        "readings": 3,
+        "readings": 4,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/bro3533/cascadia-elite-trail-running-shoes---aw26"
@@ -12907,6 +12972,13 @@ window.SHOES = {
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/bro3533/cascadia-elite-trail-running-shoes---aw26",
           "note": "price on product page; UK 12 listed in size selector, stock not confirmed"
+        },
+        {
+          "shoe": "brooks-cascadia-elite",
+          "date": "2026-12-28",
+          "gbp": 225,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/bro3533/cascadia-elite-trail-running-shoes---aw26"
         }
       ],
       "rankHistory": {
@@ -12930,7 +13002,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 10,
+            "pos": 11,
             "score": 56.1
           }
         ],
@@ -13213,11 +13285,11 @@ window.SHOES = {
       "price": {
         "current": 86.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 86.99,
         "median": 86.99,
-        "readings": 6,
+        "readings": 7,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/mer3002/agility-peak-6-men's-trail-running-shoes---aw26"
@@ -13267,6 +13339,13 @@ window.SHOES = {
           "gbp": 86.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/mer3002/agility-peak-6-men's-trail-running-shoes---aw26"
+        },
+        {
+          "shoe": "merrell-agility-peak-6",
+          "date": "2026-12-28",
+          "gbp": 86.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/mer3002/agility-peak-6-men's-trail-running-shoes---aw26"
         }
       ],
       "rankHistory": {
@@ -13280,7 +13359,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 8,
+            "pos": 9,
             "score": 56.9
           }
         ],
@@ -13754,11 +13833,11 @@ window.SHOES = {
       "price": {
         "current": 69.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 69.99,
         "median": 69.99,
-        "readings": 6,
+        "readings": 7,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/sal6605/speedcross-6-men's-trail-running-shoes"
@@ -13805,6 +13884,13 @@ window.SHOES = {
         {
           "shoe": "salomon-speedcross-6",
           "date": "2026-12-27",
+          "gbp": 69.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/sal6605/speedcross-6-men's-trail-running-shoes"
+        },
+        {
+          "shoe": "salomon-speedcross-6",
+          "date": "2026-12-28",
           "gbp": 69.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/sal6605/speedcross-6-men's-trail-running-shoes"
@@ -13922,11 +14008,11 @@ window.SHOES = {
       "price": {
         "current": 116.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 116.99,
         "median": 116.99,
-        "readings": 6,
+        "readings": 7,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/ino2759/inov8-trailtalon-men's-trail-running-shoes-(standard-fit)---aw26"
@@ -13973,6 +14059,13 @@ window.SHOES = {
         {
           "shoe": "inov-8-trailtalon",
           "date": "2026-12-27",
+          "gbp": 116.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/ino2759/inov8-trailtalon-men's-trail-running-shoes-(standard-fit)---aw26"
+        },
+        {
+          "shoe": "inov-8-trailtalon",
+          "date": "2026-12-28",
           "gbp": 116.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/ino2759/inov8-trailtalon-men's-trail-running-shoes-(standard-fit)---aw26"
@@ -14109,7 +14202,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 11,
+            "pos": 12,
             "score": 50.2
           }
         ],
@@ -14224,11 +14317,11 @@ window.SHOES = {
       "price": {
         "current": 139.49,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 139.49,
         "median": 139.49,
-        "readings": 6,
+        "readings": 7,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/las466/prodigio-max-men's-trail-running-shoes---aw26"
@@ -14278,6 +14371,13 @@ window.SHOES = {
           "gbp": 139.49,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/las466/prodigio-max-men's-trail-running-shoes---aw26"
+        },
+        {
+          "shoe": "la-sportiva-prodigio-max",
+          "date": "2026-12-28",
+          "gbp": 139.49,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/las466/prodigio-max-men's-trail-running-shoes---aw26"
         }
       ],
       "rankHistory": {
@@ -14303,7 +14403,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 3,
+            "pos": 4,
             "score": 61.2
           }
         ],
@@ -14389,11 +14489,11 @@ window.SHOES = {
       "price": {
         "current": 83.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 83.99,
         "median": 83.99,
-        "readings": 6,
+        "readings": 7,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/adi19080/terrex-agravic-sl-men's-trail-running-shoes---aw26"
@@ -14440,6 +14540,13 @@ window.SHOES = {
         {
           "shoe": "adidas-terrex-agravic-sl",
           "date": "2026-12-27",
+          "gbp": 83.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/adi19080/terrex-agravic-sl-men's-trail-running-shoes---aw26"
+        },
+        {
+          "shoe": "adidas-terrex-agravic-sl",
+          "date": "2026-12-28",
           "gbp": 83.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/adi19080/terrex-agravic-sl-men's-trail-running-shoes---aw26"
@@ -14557,11 +14664,11 @@ window.SHOES = {
       "price": {
         "current": 179.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 179.99,
         "median": 179.99,
-        "readings": 6,
+        "readings": 7,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/sal6722/s/lab-genesis-men's-trail-running-shoes---ss26"
@@ -14611,6 +14718,13 @@ window.SHOES = {
           "gbp": 179.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/sal6722/s/lab-genesis-men's-trail-running-shoes---ss26"
+        },
+        {
+          "shoe": "salomon-s-lab-genesis",
+          "date": "2026-12-28",
+          "gbp": 179.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/sal6722/s/lab-genesis-men's-trail-running-shoes---ss26"
         }
       ],
       "rankHistory": {
@@ -14636,7 +14750,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 10,
+            "pos": 11,
             "score": 50.7
           }
         ],
@@ -14717,11 +14831,11 @@ window.SHOES = {
       "price": {
         "current": 83.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 83.99,
         "median": 83.99,
-        "readings": 5,
+        "readings": 6,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/asi16622/asics-trabuco-14-men%27s-trail-running-shoes---aw26"
@@ -14763,6 +14877,13 @@ window.SHOES = {
           "gbp": 83.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/asi16622/asics-trabuco-14-men%27s-trail-running-shoes---aw26"
+        },
+        {
+          "shoe": "asics-trabuco-14",
+          "date": "2026-12-28",
+          "gbp": 83.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/asi16622/asics-trabuco-14-men%27s-trail-running-shoes---aw26"
         }
       ],
       "rankHistory": {
@@ -14788,7 +14909,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 4,
+            "pos": 5,
             "score": 61.1
           }
         ],
@@ -14921,7 +15042,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 8,
+            "pos": 9,
             "score": 57.8
           }
         ],
@@ -15005,11 +15126,11 @@ window.SHOES = {
       "price": {
         "current": 83.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 83.99,
         "median": 83.99,
-        "readings": 4,
+        "readings": 5,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/sau5568/peregrine-16-men's-trail-running-shoes---aw26"
@@ -15040,6 +15161,13 @@ window.SHOES = {
         {
           "shoe": "saucony-peregrine-16",
           "date": "2026-12-27",
+          "gbp": 83.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/sau5568/peregrine-16-men's-trail-running-shoes---aw26"
+        },
+        {
+          "shoe": "saucony-peregrine-16",
+          "date": "2026-12-28",
           "gbp": 83.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/sau5568/peregrine-16-men's-trail-running-shoes---aw26"
@@ -15814,12 +15942,26 @@ window.SHOES = {
         }
       ],
       "price": {
-        "currentSource": "unknown",
-        "readings": 0,
+        "current": 77.99,
+        "currentSource": "reading",
+        "currentDate": "2026-12-28",
+        "retailer": "SportsShoes",
+        "lowest": 77.99,
+        "median": 77.99,
+        "readings": 1,
         "goodDeal": false,
-        "lowestSeen": false
+        "lowestSeen": false,
+        "url": "https://www.sportsshoes.com/product/new697137/fuelcell-rebel-men's-trail-running-shoes---aw26"
       },
-      "priceHistory": [],
+      "priceHistory": [
+        {
+          "shoe": "new-balance-fuel-cell-rebel-trail",
+          "date": "2026-12-28",
+          "gbp": 77.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/new697137/fuelcell-rebel-men's-trail-running-shoes---aw26"
+        }
+      ],
       "rankHistory": {
         "trail-daily": [],
         "ultra": [
@@ -15830,8 +15972,8 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 11,
-            "score": 43.3
+            "pos": 8,
+            "score": 58.3
           }
         ],
         "mountain-ultra": [
@@ -15842,8 +15984,8 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 12,
-            "score": 44.7
+            "pos": 4,
+            "score": 59.7
           }
         ],
         "mountain": [
@@ -15854,8 +15996,8 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 12,
-            "score": 46.4
+            "pos": 3,
+            "score": 61.4
           }
         ],
         "fell": []
@@ -15943,11 +16085,11 @@ window.SHOES = {
       "price": {
         "current": 101.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 101.99,
         "median": 101.99,
-        "readings": 6,
+        "readings": 7,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/hok3306/hoka-mafate-5-men's-trail-running-shoes---aw26"
@@ -15997,6 +16139,13 @@ window.SHOES = {
           "gbp": 101.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/hok3306/hoka-mafate-5-men's-trail-running-shoes---aw26"
+        },
+        {
+          "shoe": "hoka-mafate-5",
+          "date": "2026-12-28",
+          "gbp": 101.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/hok3306/hoka-mafate-5-men's-trail-running-shoes---aw26"
         }
       ],
       "rankHistory": {
@@ -16022,7 +16171,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 8,
+            "pos": 9,
             "score": 54.5
           }
         ],
@@ -16105,11 +16254,11 @@ window.SHOES = {
       "price": {
         "current": 139.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 139.99,
         "median": 139.99,
-        "readings": 6,
+        "readings": 7,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/sal7175/genesis-2-men's-trail-running-shoes---aw26"
@@ -16159,6 +16308,13 @@ window.SHOES = {
           "gbp": 139.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/sal7175/genesis-2-men's-trail-running-shoes---aw26"
+        },
+        {
+          "shoe": "salomon-genesis-2",
+          "date": "2026-12-28",
+          "gbp": 139.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/sal7175/genesis-2-men's-trail-running-shoes---aw26"
         }
       ],
       "rankHistory": {
@@ -16172,7 +16328,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 6,
+            "pos": 7,
             "score": 57.4
           }
         ],
@@ -16184,7 +16340,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 5,
+            "pos": 6,
             "score": 58.8
           }
         ],
@@ -16266,11 +16422,11 @@ window.SHOES = {
       "price": {
         "current": 100.58,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "Alpinetrek",
         "lowest": 100.58,
         "median": 100.58,
-        "readings": 4,
+        "readings": 5,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.alpinetrek.co.uk/kiprun-kipsummit-max-trail-running-shoes/"
@@ -16301,6 +16457,13 @@ window.SHOES = {
         {
           "shoe": "kiprun-kipsummit-max",
           "date": "2026-12-27",
+          "gbp": 100.58,
+          "retailer": "Alpinetrek",
+          "url": "https://www.alpinetrek.co.uk/kiprun-kipsummit-max-trail-running-shoes/"
+        },
+        {
+          "shoe": "kiprun-kipsummit-max",
+          "date": "2026-12-28",
           "gbp": 100.58,
           "retailer": "Alpinetrek",
           "url": "https://www.alpinetrek.co.uk/kiprun-kipsummit-max-trail-running-shoes/"
@@ -16601,11 +16764,11 @@ window.SHOES = {
       "price": {
         "current": 149.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 149.99,
         "median": 149.99,
-        "readings": 6,
+        "readings": 7,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/onr892/on-cloudultra-pro-men's-trail-running-shoes---aw26"
@@ -16655,6 +16818,13 @@ window.SHOES = {
           "gbp": 149.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/onr892/on-cloudultra-pro-men's-trail-running-shoes---aw26"
+        },
+        {
+          "shoe": "on-cloudultra-pro",
+          "date": "2026-12-28",
+          "gbp": 149.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/onr892/on-cloudultra-pro-men's-trail-running-shoes---aw26"
         }
       ],
       "rankHistory": {
@@ -16690,7 +16860,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 4,
+            "pos": 5,
             "score": 58.3
           }
         ],
@@ -16702,7 +16872,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 9,
+            "pos": 10,
             "score": 53
           }
         ],
@@ -17026,11 +17196,11 @@ window.SHOES = {
       "price": {
         "current": 74.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 74.99,
         "median": 74.99,
-        "readings": 6,
+        "readings": 7,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/adi17565/terrex-agravic-speed-men's-trail-running-shoes---aw25"
@@ -17077,6 +17247,13 @@ window.SHOES = {
         {
           "shoe": "adidas-terrex-agravic-speed",
           "date": "2026-12-27",
+          "gbp": 74.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/adi17565/terrex-agravic-speed-men's-trail-running-shoes---aw25"
+        },
+        {
+          "shoe": "adidas-terrex-agravic-speed",
+          "date": "2026-12-28",
           "gbp": 74.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/adi17565/terrex-agravic-speed-men's-trail-running-shoes---aw25"
@@ -17188,13 +17365,13 @@ window.SHOES = {
       "price": {
         "current": 107.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-22",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 107.99,
         "median": 107.99,
-        "readings": 1,
+        "readings": 2,
         "goodDeal": false,
-        "lowestSeen": false,
+        "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/onr888/on-cloudultra-3-men's-trail-running-shoes---aw26"
       },
       "priceHistory": [
@@ -17205,6 +17382,13 @@ window.SHOES = {
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/onr888/on-cloudultra-3-men's-trail-running-shoes---aw26",
           "note": "SportsShoes product page; UK 12 listed in size selector, stock not confirmed"
+        },
+        {
+          "shoe": "on-cloudultra-3",
+          "date": "2026-12-28",
+          "gbp": 107.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/onr888/on-cloudultra-3-men's-trail-running-shoes---aw26"
         }
       ],
       "rankHistory": {
@@ -17693,11 +17877,11 @@ window.SHOES = {
       "price": {
         "current": 152.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 152.99,
         "median": 152.99,
-        "readings": 6,
+        "readings": 7,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/las486/prodigio-pro-men's-trail-running-shoes---aw26"
@@ -17747,6 +17931,13 @@ window.SHOES = {
           "gbp": 152.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/las486/prodigio-pro-men's-trail-running-shoes---aw26"
+        },
+        {
+          "shoe": "la-sportiva-prodigio-pro",
+          "date": "2026-12-28",
+          "gbp": 152.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/las486/prodigio-pro-men's-trail-running-shoes---aw26"
         }
       ],
       "rankHistory": {
@@ -17760,7 +17951,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 7,
+            "pos": 8,
             "score": 57.3
           }
         ],
@@ -17772,7 +17963,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 6,
+            "pos": 7,
             "score": 57.1
           }
         ],
@@ -17861,11 +18052,11 @@ window.SHOES = {
       "price": {
         "current": 95.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 95.99,
         "median": 95.99,
-        "readings": 3,
+        "readings": 4,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/adi19072/adidas-terrex-agravic-tt-men's-trail-running-shoes---aw26"
@@ -17891,6 +18082,13 @@ window.SHOES = {
           "gbp": 95.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/adi19072/adidas-terrex-agravic-tt-men's-trail-running-shoes---aw26"
+        },
+        {
+          "shoe": "adidas-terrex-agravic-tt",
+          "date": "2026-12-28",
+          "gbp": 95.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/adi19072/adidas-terrex-agravic-tt-men's-trail-running-shoes---aw26"
         }
       ],
       "rankHistory": {
@@ -17903,7 +18101,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 9,
+            "pos": 10,
             "score": 57.4
           }
         ],
@@ -17915,7 +18113,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 5,
+            "pos": 6,
             "score": 58.1
           }
         ],
@@ -17927,7 +18125,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 7,
+            "pos": 8,
             "score": 57
           }
         ],
@@ -18007,11 +18205,11 @@ window.SHOES = {
       "price": {
         "current": 134.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 134.99,
         "median": 134.99,
-        "readings": 6,
+        "readings": 7,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/top36/topo-terraventure-5-men's-trail-running-shoes---aw26"
@@ -18061,6 +18259,13 @@ window.SHOES = {
           "gbp": 134.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/top36/topo-terraventure-5-men's-trail-running-shoes---aw26"
+        },
+        {
+          "shoe": "topo-terraventure-5",
+          "date": "2026-12-28",
+          "gbp": 134.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/top36/topo-terraventure-5-men's-trail-running-shoes---aw26"
         }
       ],
       "rankHistory": {
@@ -18074,7 +18279,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 9,
+            "pos": 10,
             "score": 56.9
           }
         ],
@@ -18259,11 +18464,11 @@ window.SHOES = {
       "price": {
         "current": 69.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 69.99,
         "median": 69.99,
-        "readings": 5,
+        "readings": 6,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/sal6221/thundercross-trail-running-shoes"
@@ -18302,6 +18507,13 @@ window.SHOES = {
         {
           "shoe": "salomon-thundercross",
           "date": "2026-12-27",
+          "gbp": 69.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/sal6221/thundercross-trail-running-shoes"
+        },
+        {
+          "shoe": "salomon-thundercross",
+          "date": "2026-12-28",
           "gbp": 69.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/sal6221/thundercross-trail-running-shoes"
@@ -18795,7 +19007,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 10,
+            "pos": 11,
             "score": 56.5
           }
         ],
@@ -18807,7 +19019,7 @@ window.SHOES = {
           },
           {
             "week": "2026-W53",
-            "pos": 11,
+            "pos": 12,
             "score": 48.9
           }
         ],
@@ -19406,11 +19618,11 @@ window.SHOES = {
       "price": {
         "current": 139.49,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 139.49,
         "median": 139.49,
-        "readings": 6,
+        "readings": 7,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/las562/mutant-men's-trail-running-shoes---aw26"
@@ -19457,6 +19669,13 @@ window.SHOES = {
         {
           "shoe": "la-sportiva-mutant",
           "date": "2026-12-27",
+          "gbp": 139.49,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/las562/mutant-men's-trail-running-shoes---aw26"
+        },
+        {
+          "shoe": "la-sportiva-mutant",
+          "date": "2026-12-28",
           "gbp": 139.49,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/las562/mutant-men's-trail-running-shoes---aw26"
@@ -20315,11 +20534,11 @@ window.SHOES = {
       "price": {
         "current": 79.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 79.99,
         "median": 79.99,
-        "readings": 4,
+        "readings": 5,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/nno15/tomir-2.0-trail-running-shoes"
@@ -20350,6 +20569,13 @@ window.SHOES = {
         {
           "shoe": "nnormal-tomir-2",
           "date": "2026-12-27",
+          "gbp": 79.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/nno15/tomir-2.0-trail-running-shoes"
+        },
+        {
+          "shoe": "nnormal-tomir-2",
+          "date": "2026-12-28",
           "gbp": 79.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/nno15/tomir-2.0-trail-running-shoes"
@@ -20411,11 +20637,11 @@ window.SHOES = {
       "price": {
         "current": 124.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 124.99,
         "median": 124.99,
-        "readings": 4,
+        "readings": 5,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/nod6/001-men's-trail-running-shoes"
@@ -20446,6 +20672,13 @@ window.SHOES = {
         {
           "shoe": "norda-001",
           "date": "2026-12-27",
+          "gbp": 124.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/nod6/001-men's-trail-running-shoes"
+        },
+        {
+          "shoe": "norda-001",
+          "date": "2026-12-28",
           "gbp": 124.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/nod6/001-men's-trail-running-shoes"
@@ -20507,11 +20740,11 @@ window.SHOES = {
       "price": {
         "current": 129.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 129.99,
         "median": 129.99,
-        "readings": 4,
+        "readings": 5,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/nod11/002-men's-trail-running-shoes"
@@ -20542,6 +20775,13 @@ window.SHOES = {
         {
           "shoe": "norda-002",
           "date": "2026-12-27",
+          "gbp": 129.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/nod11/002-men's-trail-running-shoes"
+        },
+        {
+          "shoe": "norda-002",
+          "date": "2026-12-28",
           "gbp": 129.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/nod11/002-men's-trail-running-shoes"
@@ -20604,11 +20844,11 @@ window.SHOES = {
       "price": {
         "current": 59.99,
         "currentSource": "reading",
-        "currentDate": "2026-12-27",
+        "currentDate": "2026-12-28",
         "retailer": "SportsShoes",
         "lowest": 59.99,
         "median": 59.99,
-        "readings": 6,
+        "readings": 7,
         "goodDeal": false,
         "lowestSeen": true,
         "url": "https://www.sportsshoes.com/product/sca370/spin-st-trail-running-shoes"
@@ -20655,6 +20895,13 @@ window.SHOES = {
         {
           "shoe": "scarpa-spin-st",
           "date": "2026-12-27",
+          "gbp": 59.99,
+          "retailer": "SportsShoes",
+          "url": "https://www.sportsshoes.com/product/sca370/spin-st-trail-running-shoes"
+        },
+        {
+          "shoe": "scarpa-spin-st",
+          "date": "2026-12-28",
           "gbp": 59.99,
           "retailer": "SportsShoes",
           "url": "https://www.sportsshoes.com/product/sca370/spin-st-trail-running-shoes"
