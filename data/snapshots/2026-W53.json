@@ -1,6 +1,6 @@
 {
   "week": "2026-W53",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "charts": {
     "easy": [
       {
@@ -30,8 +30,8 @@
       {
         "shoe": "saucony-endorphin-azura",
         "pos": 5,
-        "score": 54.3,
-        "price": 96.89
+        "score": 52.3,
+        "price": 111.99
       },
       {
         "shoe": "adidas-adizero-evo-sl-2",
@@ -72,16 +72,16 @@
         "price": 129.99
       },
       {
-        "shoe": "saucony-endorphin-azura",
-        "pos": 4,
-        "score": 47,
-        "price": 96.89
-      },
-      {
         "shoe": "adidas-adizero-adios-pro-5",
-        "pos": 5,
+        "pos": 4,
         "score": 46.3,
         "price": 219.99
+      },
+      {
+        "shoe": "saucony-endorphin-azura",
+        "pos": 5,
+        "score": 44.5,
+        "price": 111.99
       },
       {
         "shoe": "hoka-cielo-x1-3",
@@ -162,8 +162,8 @@
       {
         "shoe": "saucony-endorphin-azura",
         "pos": 7,
-        "score": 50.3,
-        "price": 96.89
+        "score": 48.8,
+        "price": 111.99
       },
       {
         "shoe": "nike-vomero-plus",
