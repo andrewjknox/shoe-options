@@ -17,6 +17,34 @@ const pageDisc = () => {
   if (DISC[location.hash.slice(1)]) return location.hash.slice(1);
   return savedDisc();
 };
+// A Road | Trail tab bar and its panel, appended to host. onShow(d) fills the panel.
+// Starts on the page's discipline (hash, else the last one picked); a pick is remembered.
+function discTabs(host, onShow) {
+  host.insertAdjacentHTML("beforeend", `
+  <div class="wrap"><div class="disc-tabs" role="tablist" aria-label="Road or trail">${Object.entries(DISC).map(([k, l]) =>
+    `<button type="button" role="tab" id="tab-${k}" aria-controls="disc-panel" data-disc="${k}">${l}</button>`).join("")}</div></div>
+  <div id="disc-panel" role="tabpanel"></div>`);
+  const tabs = [...host.querySelectorAll(".disc-tabs [role=tab]")];
+  const panel = document.getElementById("disc-panel");
+  const show = (d, picked) => {
+    if (picked) saveDisc(d);
+    if (location.hash && location.hash.slice(1) !== d) history.replaceState(null, "", location.pathname + location.search);
+    tabs.forEach(t => { const on = t.dataset.disc === d; t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1; });
+    panel.setAttribute("aria-labelledby", `tab-${d}`);
+    onShow(d, panel);
+  };
+  tabs.forEach(t => {
+    t.addEventListener("click", () => show(t.dataset.disc, true));
+    t.addEventListener("keydown", e => {
+      const i = tabs.indexOf(t), j = e.key === "ArrowRight" ? i + 1 : e.key === "ArrowLeft" ? i - 1 : null;
+      if (j == null) return;
+      const n = tabs[(j + tabs.length) % tabs.length];
+      n.focus(); show(n.dataset.disc, true);
+    });
+  });
+  addEventListener("hashchange", () => { if (DISC[location.hash.slice(1)]) show(location.hash.slice(1), true); });
+  show(pageDisc(), false);
+}
 // The forefoot SA floor a discipline's foam-ruled lanes apply (trail lanes set their own).
 const saFloor = d => Math.max(0, ...catsIn(d).filter(c => c.foamRules).map(c => c.minForefootSa));
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -134,7 +162,7 @@ function ticker(el) {
       <a class="top-link" href="index.html#${d}">${DISC[d]}</a><button class="caret" type="button" aria-expanded="false" aria-controls="sub-${d}" aria-label="${DISC[d]} charts"></button>
       <div class="sub" id="sub-${d}">${catsIn(d).map(c => `<a href="${c.key}.html"${`${c.key}.html` === here ? ' aria-current="page"' : ""}>${esc(c.label)}</a>`).join("")}</div>
     </div>`;
-  const pages = [["excluded.html", "Excluded"], ["rules.html", "Rules"], ["foams.html", "Foams"]];
+  const pages = [["rules.html", "Rules"], ["foams.html", "Foams"]];
   const head = document.createElement("header");
   head.innerHTML = `
     <a class="skip" href="#main">Skip to the chart</a>

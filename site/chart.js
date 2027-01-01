@@ -16,7 +16,6 @@
   const untested = Object.entries(D.shoes)
     .filter(([, v]) => v.shoe.untested && v.shoe.discipline === cat.discipline && v.shoe.categoryHints.includes(key))
     .map(([id, v]) => ({ id, v }));
-  const excludedCount = Object.values(D.shoes).filter(v => v.excluded && v.shoe.discipline === cat.discipline).length;
   // Lanes that bend a hard rule say so up front.
   const ruleNote = cat.discipline === "road" ? "" : !cat.foamRules
     ? `${cat.requireSuperfoam ? "Superfoam required" : "Foam rules waived"}${cat.minForefootSa ? ` · forefoot SA ${cat.minForefootSa}+` : " · no SA floor"}`
@@ -60,7 +59,7 @@
   </div></section>` : ""}
 
   <section class="sec"><div class="wrap">
-    <div class="sec-head"><h2>Not in this chart</h2><p>${cat.discipline === "road" ? `Shoes that pass every hard rule but don't fit ${esc(cat.label.toLowerCase())} running.` : `${DISC[cat.discipline]} shoes charted elsewhere: the wrong kind of running, or a rule this lane keeps.`} ${excludedCount} more are <a href="excluded.html">excluded outright</a>.</p></div>
+    <div class="sec-head"><h2>Not in this chart</h2><p>${cat.discipline === "road" ? `Shoes that pass every hard rule but don't fit ${esc(cat.label.toLowerCase())} running.` : `${DISC[cat.discipline]} shoes charted elsewhere: the wrong kind of running, or a rule this lane keeps.`}</p></div>
     ${notIn.length ? `<ol class="list">${notIn.map(n => `<li><span class="n">—</span>
       <span class="nm"><a href="${link(n.id)}">${esc(n.v.shoe.brand)} ${esc(n.v.shoe.model)}</a></span>
       <span class="r">${esc(n.why)}</span></li>`).join("")}</ol>` : `<p class="empty">Every eligible shoe is in this chart</p>`}

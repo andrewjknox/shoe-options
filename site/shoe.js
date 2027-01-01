@@ -56,7 +56,7 @@
   </div></section>
 
   <section class="sec" style="padding-top:0"><div class="wrap">${v.excluded
-    ? `<a class="excluded-banner" href="excluded.html"><span class="eyebrow">Never charted</span><b>Excluded</b><span>${v.checks.filter(c => c.status === "fail").map(c => esc(c.detail)).join(" · ")}</span></a>`
+    ? `<a class="excluded-banner" href="rules.html"><span class="eyebrow">Never charted</span><b>Excluded</b><span>${v.checks.filter(c => c.status === "fail").map(c => esc(c.detail)).join(" · ")}</span></a>`
     : `<div class="placings" style="--n:${lanes.length}">${placings}</div>`}</div></section>
 
   <section class="sec"><div class="wrap split">

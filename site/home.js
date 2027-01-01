@@ -2,9 +2,10 @@
 // Road first; the last tab picked is remembered.
 (function () {
   const main = document.getElementById("main");
-  const LEDE = {
-    road: `The five best road shoes in each lane for one ${D.runner.weightKg} kg ${esc(D.runner.strike)} runner. Lab numbers from RunRepeat meet the best UK price. A shoe climbs when it gets cheaper; it never gets in by being cheap if its foam breaks the rules.`,
-    trail: `Off-road the ground does more of the cushioning. Daily trail miles on paths, gravel and grass keep the foam rules. In the mountains and on the fell, grip, precision and durability matter more than foam, so each shoe is scored on RunRepeat’s rating for that terrain.`,
+  // One bouncer, two doors: the same question, a different answer off-road.
+  const STRAP = {
+    road: { pass: false, line: "Your foam’s not down,<br>you’re not coming in." },
+    trail: { pass: true, line: "Fine on the fell.<br>Not on the flat." },
   };
   let disc = pageDisc();
 
@@ -13,34 +14,15 @@
     <p class="eyebrow" id="eyebrow"></p>
     <div class="hero-grid stack-facts">
       <h1 class="title">Foam<br><span class="out">Rules</span></h1>
-      <p class="strap"><span class="no">EVA?</span> Your foam’s not down,<br>you’re not coming in.<span class="door" id="door"></span></p>
+      <p class="strap"><span class="no" id="stamp">EVA?</span> <span id="strap-line"></span><span class="door" id="door"></span></p>
       <div class="hero-facts" id="facts"></div>
     </div>
-    <p class="lede" id="lede"></p>
-  </div></section>
-  <div class="wrap"><div class="disc-tabs" role="tablist" aria-label="Road or trail">${Object.entries(DISC).map(([k, l]) =>
-    `<button type="button" role="tab" id="tab-${k}" aria-controls="disc-panel" data-disc="${k}">${l}</button>`).join("")}</div></div>
-  <div id="disc-panel" role="tabpanel"></div>`;
+  </div></section>`;
 
-  const tabs = [...main.querySelectorAll(".disc-tabs [role=tab]")];
-  tabs.forEach(t => {
-    t.addEventListener("click", () => show(t.dataset.disc, true));
-    t.addEventListener("keydown", e => {
-      const i = tabs.indexOf(t), j = e.key === "ArrowRight" ? i + 1 : e.key === "ArrowLeft" ? i - 1 : null;
-      if (j == null) return;
-      const n = tabs[(j + tabs.length) % tabs.length];
-      n.focus(); show(n.dataset.disc, true);
-    });
-  });
-  addEventListener("hashchange", () => { if (DISC[location.hash.slice(1)]) show(location.hash.slice(1), true); });
-  show(disc, false);
+  discTabs(main, show);
 
-  function show(d, picked) {
+  function show(d) {
     disc = d;
-    if (picked) saveDisc(d);
-    if (location.hash && location.hash.slice(1) !== d) history.replaceState(null, "", location.pathname + location.search);
-    tabs.forEach(t => { const on = t.dataset.disc === d; t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1; });
-    document.getElementById("disc-panel").setAttribute("aria-labelledby", `tab-${d}`);
     // Mark the tab you're on as the current discipline in the header menu.
     document.querySelectorAll("#site-nav .drop").forEach(dr => dr.classList.toggle("cur", dr.dataset.disc === d));
     render(d);
@@ -65,7 +47,8 @@
         <div><b>${eligible}</b> ${DISC[disc].toLowerCase()} shoes eligible</div>
         <div><b>${excluded}</b> excluded by the rules</div>
         <div><b>${cats.length}</b> charts · top ${D.chartSize}</div>`;
-  document.getElementById("lede").innerHTML = LEDE[disc];
+  document.getElementById("strap-line").innerHTML = STRAP[disc].line;
+  document.getElementById("stamp").classList.toggle("pass", STRAP[disc].pass);
 
   document.getElementById("disc-panel").innerHTML = `
   <section class="sec"><div class="wrap">
