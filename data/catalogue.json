@@ -1419,14 +1419,15 @@
         "gravel": 47,
         "versatile": 77,
         "technical": 83,
-        "lugDepthMm": 5.4
+        "lugDepthMm": 5.4,
+        "forefootRockerAreaCm2": 6.5
       },
       "durability": {
         "outsoleWearMm": 0.9,
         "toebox": 1,
         "heelPadding": 4
       },
-      "labSource": "RunRepeat review, read 2026-12-21 (page dated Apr 8, 2025, updated Apr 16, 2026)",
+      "labSource": "RunRepeat review, read 2027-01-01 (page dated Apr 8, 2025, updated Apr 16, 2026)",
       "notes": [
         "5.4 mm lugs in a mixed pattern.",
         "Toebox durability 1/5."
@@ -1462,14 +1463,15 @@
         "versatile": 87,
         "technical": 80,
         "forefootTraction": 0.7,
-        "lugDepthMm": 5.0
+        "lugDepthMm": 5.0,
+        "forefootRockerAreaCm2": 11.8
       },
       "durability": {
         "outsoleWearMm": 1.1,
         "toebox": 4,
         "heelPadding": 3
       },
-      "labSource": "RunRepeat review, read 2026-12-21 (page dated Dec 4, 2025)",
+      "labSource": "RunRepeat review, read 2027-01-01 (page dated Dec 4, 2025)",
       "notes": [
         "5 mm lugs; RunRepeat's best-traction mud pick."
       ]
