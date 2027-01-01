@@ -6289,6 +6289,8 @@ window.SHOES = {
             },
             {
               "key": "rocker",
+              "raw": 11.8,
+              "score": 69.56521739130434,
               "weight": 0,
               "share": 0
             },
@@ -6477,6 +6479,8 @@ window.SHOES = {
             },
             {
               "key": "rocker",
+              "raw": 6.5,
+              "score": 23.47826086956522,
               "weight": 0,
               "share": 0
             },
@@ -8055,6 +8059,8 @@ window.SHOES = {
             },
             {
               "key": "rocker",
+              "raw": 11.8,
+              "score": 69.56521739130434,
               "weight": 0,
               "share": 0
             },
@@ -8332,6 +8338,8 @@ window.SHOES = {
             },
             {
               "key": "rocker",
+              "raw": 6.5,
+              "score": 23.47826086956522,
               "weight": 0,
               "share": 0
             },
@@ -8636,6 +8644,8 @@ window.SHOES = {
             },
             {
               "key": "rocker",
+              "raw": 6.5,
+              "score": 23.47826086956522,
               "weight": 0,
               "share": 0
             },
@@ -9004,6 +9014,8 @@ window.SHOES = {
             },
             {
               "key": "rocker",
+              "raw": 11.8,
+              "score": 69.56521739130434,
               "weight": 0,
               "share": 0
             },
@@ -14357,6 +14369,7 @@ window.SHOES = {
           "heelStackMm": 34.2,
           "forefootStackMm": 26.4,
           "overall": 81,
+          "forefootRockerAreaCm2": 6.5,
           "gravel": 47,
           "versatile": 77,
           "technical": 83,
@@ -14367,7 +14380,7 @@ window.SHOES = {
           "toebox": 1,
           "heelPadding": 4
         },
-        "labSource": "RunRepeat review, read 2026-12-21 (page dated Apr 8, 2025, updated Apr 16, 2026)",
+        "labSource": "RunRepeat review, read 2027-01-01 (page dated Apr 8, 2025, updated Apr 16, 2026)",
         "notes": [
           "5.4 mm lugs in a mixed pattern.",
           "Toebox durability 1/5."
@@ -14564,6 +14577,7 @@ window.SHOES = {
           "forefootSa": 111,
           "forefootEnergyReturnPct": 62.5,
           "overall": 86,
+          "forefootRockerAreaCm2": 11.8,
           "gravel": 56,
           "versatile": 87,
           "technical": 80,
@@ -14575,7 +14589,7 @@ window.SHOES = {
           "toebox": 4,
           "heelPadding": 3
         },
-        "labSource": "RunRepeat review, read 2026-12-21 (page dated Dec 4, 2025)",
+        "labSource": "RunRepeat review, read 2027-01-01 (page dated Dec 4, 2025)",
         "notes": [
           "5 mm lugs; RunRepeat's best-traction mud pick."
         ],
