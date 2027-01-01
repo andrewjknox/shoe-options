@@ -63,8 +63,12 @@ public static class RuleEngine
             var banned = shoe.Foam.FirstOrDefault(f => f.Role != "main" && Is(f, r.BannedLayerFoams)
                                                         && !(f.Role == "frame" && Is(f, r.AllowedFrameFoams)));
             var frame = shoe.Foam.FirstOrDefault(f => f.Role == "frame");
+            // A layer or frame of unknown chemistry could be EVA: never a pass, but it doesn't exclude either.
+            var unknown = shoe.Foam.FirstOrDefault(f => f.Role != "main" && f.Chemistry == "Unknown");
             if (banned is not null)
                 checks.Add(new(Layers, CheckStatus.Fail, $"{Chem(banned)} {banned.Role}: {banned.Name}"));
+            else if (unknown is not null)
+                checks.Add(new(Layers, CheckStatus.Unverified, $"{unknown.Name}: chemistry not confirmed"));
             else if (frame is not null)
                 checks.Add(new(Layers, CheckStatus.Pass, $"{Chem(frame)} frame only ({frame.Name}), allowed"));
             else

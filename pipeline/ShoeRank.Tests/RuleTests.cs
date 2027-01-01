@@ -29,6 +29,19 @@ public class RuleTests
     }
 
     [Fact]
+    public void A_layer_of_unknown_chemistry_is_unchecked_not_a_pass()
+    {
+        var s = F.Shoe("cascadia", chem: "PEBA") with
+        { Foam = [new("DNA Gold", "PEBA", "main"), new("Second foam", "Unknown", "layer")] };
+        var e = Eval(s);
+        Assert.False(e.Excluded);
+        Assert.Equal(CheckStatus.Unverified, e.Checks.First(c => c.Rule == RuleEngine.Layers).Status);
+        // A known EVA layer still fails, whatever else is unknown.
+        var both = s with { Foam = [.. s.Foam, new("Blast", "EVA", "layer")] };
+        Assert.Contains(Eval(both).Failures, f => f.Rule == RuleEngine.Layers);
+    }
+
+    [Fact]
     public void An_eva_frame_around_good_foam_is_allowed()
     {
         var s = F.Shoe("hurricane", chem: "ATPU") with

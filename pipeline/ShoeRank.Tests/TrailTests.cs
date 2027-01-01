@@ -2,7 +2,7 @@ using ShoeRank.Core;
 
 namespace ShoeRank.Tests;
 
-/// <summary>Trail lanes: their own discipline, per-lane rules (only Daily keeps the foam and cushioning rules), trail scoring parts.</summary>
+/// <summary>Trail lanes: their own discipline, per-lane rules (only Daily and Ultra keep the foam and cushioning rules), trail scoring parts.</summary>
 public class TrailTests
 {
     private readonly Config _c = F.Config;
@@ -41,25 +41,36 @@ public class TrailTests
     }
 
     [Fact]
-    public void Only_daily_keeps_the_foam_and_cushioning_rules_on_the_trail()
+    public void Only_daily_and_ultra_keep_the_foam_and_cushioning_rules_on_the_trail()
     {
         var eva = Trail("genesis", chem: "EVA", sa: 87);
-        Assert.True(RuleEngine.Evaluate(eva, _c, Lane("trail-daily")).Excluded);
+        foreach (var k in new[] { "trail-daily", "ultra" })
+            Assert.True(RuleEngine.Evaluate(eva, _c, Lane(k)).Excluded, k);
         foreach (var k in new[] { "mountain-ultra", "mountain", "fell" })
             Assert.False(RuleEngine.Evaluate(eva, _c, Lane(k)).Excluded, k);
     }
 
     [Fact]
-    public void Ultra_wants_a_superfoam_under_the_foot_and_nothing_more()
+    public void Ultra_keeps_every_foam_rule_and_the_daily_floor()
     {
-        var eva = Trail("speedgoat", chem: "EVA", sa: 87);
-        Assert.Contains(RuleEngine.Evaluate(eva, _c, Lane("ultra")).Failures, f => f.Rule == RuleEngine.Foam);
-        // A superfoam main foam gets in, even over an EVA layer and with a soft forefoot.
+        // A superfoam over an EVA layer, or with a soft forefoot, is out of Ultra now, as in Daily.
+        var xodus = Trail("xodus", sa: 110) with { Foam = [new("PWRRUN PB", "PEBA", "main"), new("PWRRUN", "EVA", "layer")] };
+        Assert.Contains(RuleEngine.Evaluate(xodus, _c, Lane("ultra")).Failures, f => f.Rule == RuleEngine.Layers);
+        Assert.Contains(RuleEngine.Evaluate(Trail("soft", sa: 95), _c, Lane("ultra")).Failures, f => f.Rule == RuleEngine.ForefootSa);
+        Assert.False(RuleEngine.Evaluate(Trail("tecton", sa: 116), _c, Lane("ultra")).Excluded);
+    }
+
+    [Fact]
+    public void RequireSuperfoam_keeps_rule_1_and_nothing_more()
+    {
+        // No lane uses it today (Ultra did until 1 Jan 2027); a foam-waived lane with it set.
+        var lane = Lane("mountain") with { RequireSuperfoam = true };
+        Assert.Contains(RuleEngine.Evaluate(Trail("speedgoat", chem: "EVA", sa: 87), _c, lane).Failures, f => f.Rule == RuleEngine.Foam);
         var xodus = Trail("xodus", sa: 90) with { Foam = [new("PWRRUN PB", "PEBA", "main"), new("PWRRUN", "EVA", "layer")] };
-        var ultra = RuleEngine.Evaluate(xodus, _c, Lane("ultra"));
-        Assert.False(ultra.Excluded);
-        Assert.DoesNotContain(ultra.Checks, c => c.Rule == RuleEngine.Layers || c.Rule == RuleEngine.ForefootSa);
-        Assert.Equal(CheckStatus.Unverified, RuleEngine.Evaluate(Trail("zoomx", chem: "Unknown"), _c, Lane("ultra")).Checks.First(c => c.Rule == RuleEngine.Foam).Status);
+        var r = RuleEngine.Evaluate(xodus, _c, lane);
+        Assert.False(r.Excluded);
+        Assert.DoesNotContain(r.Checks, c => c.Rule == RuleEngine.Layers || c.Rule == RuleEngine.ForefootSa);
+        Assert.Equal(CheckStatus.Unverified, RuleEngine.Evaluate(Trail("zoomx", chem: "Unknown"), _c, lane).Checks.First(c => c.Rule == RuleEngine.Foam).Status);
     }
 
     [Fact]
@@ -74,10 +85,11 @@ public class TrailTests
     public void Trail_lanes_set_their_own_forefoot_sa_floor()
     {
         var s = Trail("tecton", sa: 116);
-        Assert.False(RuleEngine.Evaluate(s, _c, Lane("trail-daily")).Excluded); // daily trail floor 100
+        Assert.False(RuleEngine.Evaluate(s, _c, Lane("trail-daily")).Excluded); // daily trail floor 110
         Assert.True(RuleEngine.Evaluate(s, _c).Excluded);                       // global (road) floor 120
         Assert.True(RuleEngine.Evaluate(Trail("soft", sa: 95), _c, Lane("trail-daily")).Excluded);
-        foreach (var k in new[] { "ultra", "mountain-ultra", "mountain", "fell" })                // no floor at all
+        Assert.True(RuleEngine.Evaluate(Trail("soft", sa: 95), _c, Lane("ultra")).Excluded);        // ultra shares it
+        foreach (var k in new[] { "mountain-ultra", "mountain", "fell" })                          // no floor at all
             Assert.DoesNotContain(RuleEngine.Evaluate(Trail("bare", sa: null, chem: "EVA"), _c, Lane(k)).Checks,
                 c => c.Rule == RuleEngine.ForefootSa);
     }
